@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T16:47:54.852072+02:00",
+  "updatedAt": "2026-11-28T15:57:45.489948+02:00",
   "season": "English Premier League Season 2026/2027",
   "teams": [
     {
@@ -897,9 +897,9 @@
     {
       "home": "Nottingham Forest",
       "away": "Chelsea",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false
+      "homeScore": 3,
+      "awayScore": 2,
+      "played": true
     },
     {
       "home": "Leeds United",

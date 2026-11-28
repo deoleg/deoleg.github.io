@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T16:47:54.852072+02:00",
+  "updatedAt": "2026-11-28T15:57:45.489948+02:00",
   "season": "English Premier League Season 2026/2027",
   "standings": [
     {
@@ -120,13 +120,13 @@
       "shortName": "Chelsea",
       "abbr": "CHE",
       "crest": "t8",
-      "played": 11,
+      "played": 12,
       "won": 5,
       "drawn": 1,
-      "lost": 5,
-      "gf": 20,
-      "ga": 20,
-      "gd": 0,
+      "lost": 6,
+      "gf": 22,
+      "ga": 23,
+      "gd": -1,
       "points": 16,
       "qualification": null
     },
@@ -212,6 +212,22 @@
     },
     {
       "position": 14,
+      "team": "Nottingham Forest",
+      "shortName": "Nott'm Forest",
+      "abbr": "NFO",
+      "crest": "t17",
+      "played": 12,
+      "won": 3,
+      "drawn": 3,
+      "lost": 6,
+      "gf": 12,
+      "ga": 17,
+      "gd": -5,
+      "points": 12,
+      "qualification": null
+    },
+    {
+      "position": 15,
       "team": "Coventry City",
       "shortName": "Coventry",
       "abbr": "COV",
@@ -227,7 +243,7 @@
       "qualification": null
     },
     {
-      "position": 15,
+      "position": 16,
       "team": "Fulham",
       "shortName": "Fulham",
       "abbr": "FUL",
@@ -243,7 +259,7 @@
       "qualification": null
     },
     {
-      "position": 16,
+      "position": 17,
       "team": "Ipswich Town",
       "shortName": "Ipswich",
       "abbr": "IPS",
@@ -256,22 +272,6 @@
       "ga": 22,
       "gd": -7,
       "points": 11,
-      "qualification": null
-    },
-    {
-      "position": 17,
-      "team": "Nottingham Forest",
-      "shortName": "Nott'm Forest",
-      "abbr": "NFO",
-      "crest": "t17",
-      "played": 11,
-      "won": 2,
-      "drawn": 3,
-      "lost": 6,
-      "gf": 9,
-      "ga": 15,
-      "gd": -6,
-      "points": 9,
       "qualification": null
     },
     {
@@ -324,17 +324,6 @@
     }
   ],
   "fixtures": [
-    {
-      "gameweek": 12.0,
-      "kickoff": "2026-11-27T22:00:00+02:00",
-      "kickoffLabel": "Пт, 27 ноября, 22:00",
-      "home": "Nottingham Forest",
-      "homeCrest": "t17",
-      "away": "Chelsea",
-      "awayCrest": "t8",
-      "ground": "The City Ground",
-      "status": "U"
-    },
     {
       "gameweek": 12.0,
       "kickoff": "2026-11-28T17:00:00+02:00",
@@ -542,6 +531,17 @@
       "away": "Fulham",
       "awayCrest": "t54",
       "ground": "Tottenham Hotspur Stadium",
+      "status": "U"
+    },
+    {
+      "gameweek": 14.0,
+      "kickoff": "2026-12-05T14:30:00+02:00",
+      "kickoffLabel": "Сб, 5 декабря, 14:30",
+      "home": "Chelsea",
+      "homeCrest": "t8",
+      "away": "Liverpool",
+      "awayCrest": "t14",
+      "ground": "Stamford Bridge",
       "status": "U"
     }
   ],
