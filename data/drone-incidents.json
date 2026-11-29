@@ -5270,6 +5270,46 @@
     "detected_at": "2026-11-28T07:00:53.773109+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "На подлете к Москве с вечера сбили 105 БПЛА07:14",
+    "url": "https://ria.ru/20261129/bpla-2134682719.html",
+    "excerpt": "",
+    "confidence": "low",
+    "detected_at": "2026-11-29T07:00:58.890001+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Силы ПВО уничтожили 1017 украинских дронов за ночь08:36",
+    "url": "https://ria.ru/20261129/pvo--2134687116.html?rcmd_alg=slotter",
+    "excerpt": "",
+    "confidence": "low",
+    "detected_at": "2026-11-29T07:00:58.890001+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Над Молдовой вновь пролетел беспилотник. Сообщение минобороны",
+    "url": "https://newsmaker.md/ru/nad-moldovoi-vnov-proletel-bespilotnik-soobshenie-minoborony",
+    "excerpt": "",
+    "confidence": "high",
+    "detected_at": "2026-11-29T07:00:58.890001+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Неопознанные беспилотники перехвачены над британской военной базой",
+    "url": "https://ipn.md/ru/neopoznannye-bespilotniki-perehvacheny-nad-britanskoj-voennoj-bazoj/",
+    "excerpt": "Неопознанные беспилотники перехвачены над британской военной базой10:31",
+    "confidence": "low",
+    "detected_at": "2026-11-29T07:00:58.890001+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Informează!",
+    "url": "https://www.army.md/ro/comunicate-de-presa/informeaza-44",
+    "excerpt": "În contextul atacurilor masive ale Federației Ruse asupra Ucrainei, Centrul Operații Aeriene al Armatei Naționale informează despre un zbor neautorizat în spațiul aerian național, la ora 14:58, în proximitatea localității Crocmaz, raionul Ștefan Vodă. La ora 15:00, aparatul de zbor fără pilot a pără",
+    "confidence": "high",
+    "detected_at": "2026-11-29T07:00:58.890001+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
