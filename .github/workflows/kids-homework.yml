@@ -1,0 +1,51 @@
+name: Kids homework from Agenda electronică
+
+on:
+  schedule:
+    # Каждый час. Данные шифруются ключом KIDS_TOKEN, файл меняется только при новых заданиях/оценках.
+    - cron: '17 * * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kids-homework
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - run: pip install --quiet cryptography
+
+      - name: Fetch homework and grades
+        env:
+          AGENDA_USER: ${{ secrets.AGENDA_USER }}
+          AGENDA_PASS: ${{ secrets.AGENDA_PASS }}
+          KIDS_TOKEN: ${{ secrets.KIDS_TOKEN }}
+        run: |
+          if [ -z "$AGENDA_USER" ] || [ -z "$AGENDA_PASS" ] || [ -z "$KIDS_TOKEN" ]; then
+            echo "::notice::Секреты AGENDA_USER / AGENDA_PASS / KIDS_TOKEN не заданы — сбор пропущен"
+            exit 0
+          fi
+          python3 scripts/kids_fetch.py
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- kids/data.json; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add kids/data.json
+          git commit -m "kids: обновление заданий и оценок"
+          git pull --rebase
+          git push
