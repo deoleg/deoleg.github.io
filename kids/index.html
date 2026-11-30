@@ -320,7 +320,7 @@ const fromTeacher = (k, d) => !!(D.kids[k].teacher || {})[d];
 const hwKey = (k, d, i, t) => `${k}|${d}|${i}|${t.subject}|${t.task}`.slice(0, 300);
 function openTasks(k){
   const t = todayIso(); let n = 0;
-  Object.entries(hwOf(k)).forEach(([d, tasks]) => { if (d >= t) tasks.forEach((x, i) => { if (!S.hw[hwKey(k, d, i, x)]) n++; }); });
+  Object.entries(hwOf(k)).forEach(([d, tasks]) => { if (d > t) tasks.forEach((x, i) => { if (!S.hw[hwKey(k, d, i, x)]) n++; }); });
   return n;
 }
 function dayHtml(k, d, tasks){
@@ -334,7 +334,8 @@ function dayHtml(k, d, tasks){
 function renderHomework(k){
   const hw = hwOf(k), t = todayIso();
   const days = Object.keys(hw).sort();
-  const coming = days.filter(d => d >= t), past = days.filter(d => d < t).reverse();
+  // задания на сегодня уже сделаны к урокам — показываем со следующего дня, сегодняшние уходят в «Прошлые»
+  const coming = days.filter(d => d > t), past = days.filter(d => d <= t).reverse();
   const p = $("#panel-" + k);
   p.innerHTML = (coming.length ? coming.map(d => dayHtml(k, d, hw[d])).join("") : `<p class="empty">Новых заданий пока нет.</p>`)
     + (past.length ? `<details class="past"><summary>Прошлые задания (${past.length} дн.)</summary>${past.map(d => dayHtml(k, d, hw[d])).join("")}</details>` : "");
