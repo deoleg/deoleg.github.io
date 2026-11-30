@@ -110,6 +110,70 @@ details.past summary{cursor:pointer;color:var(--muted);font-weight:700;padding:6
 .btn{border:0;border-radius:10px;padding:10px 16px;font-weight:800;cursor:pointer;background:var(--c);color:#fff}
 .btn.ghost{background:none;color:var(--muted);border:1.5px solid var(--line)}
 .prog-empty{background:var(--soft);border-radius:12px;padding:14px;color:var(--ink)}
+.lesson .pg{font-size:13px;color:var(--muted);font-weight:600;white-space:nowrap}
+.book{font-size:13px;color:var(--muted);padding:0 14px 6px}
+.ans{margin:4px 0 12px}
+.ans summary{cursor:pointer;color:var(--c);font-weight:700;font-size:14px}
+.ans ol{margin:6px 0 0;padding-left:20px;color:var(--done)}
+.lesson .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+
+/* Illustrated examples */
+.exv{background:var(--soft);border-radius:14px;padding:12px 14px;margin-bottom:10px}
+.exv .cap{margin-top:8px;white-space:pre-wrap}
+.colop{display:inline-grid;font:800 26px/1.15 ui-monospace,"SF Mono",Menlo,monospace;background:#fff;border-radius:12px;padding:10px 16px;gap:0}
+.colop .r{display:grid;grid-auto-flow:column;justify-content:end}
+.colop .c{width:1.1em;text-align:center}
+.colop .carry{font-size:14px;color:#D9822B;height:16px;line-height:16px}
+.colop .op{color:var(--c)}
+.colop .line{border-top:3px solid var(--ink);margin:2px 0 4px}
+.colop .res .c{color:var(--done)}
+.colop .lbl{font:600 12px var(--ui);color:var(--muted);text-align:right;margin-top:4px}
+.blocks{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-end;background:#fff;border-radius:12px;padding:12px}
+.blocks .grp{text-align:center}
+.blocks .grp .lbl{font-size:13px;color:var(--muted);font-weight:700;margin-top:4px}
+.blocks svg{display:block}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}
+.tile{background:#fff;border-radius:12px;padding:10px;text-align:center}
+.tile .e{font-size:34px;line-height:1.1}
+.tile .t{font-size:14px;margin-top:4px}
+.tile .ro{font-weight:800;color:var(--c)}
+.tile .ru{color:var(--muted);font-size:13px}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.group{background:#fff;border-radius:12px;padding:10px;border-top:4px solid var(--gc,var(--c))}
+.group h6{margin:0 0 6px;font-size:14px;display:flex;gap:6px;align-items:center}
+.group h6 .e{font-size:22px}
+.group ul{margin:0;padding-left:18px;font-size:14px}
+.dialog{display:flex;flex-direction:column;gap:8px}
+.bub{max-width:85%;background:#fff;border-radius:14px;padding:8px 12px}
+.bub.b{align-self:flex-end;background:var(--c);color:#fff}
+.bub .who{font-size:12px;font-weight:800;opacity:.75}
+.bub .ru{font-size:13px;opacity:.75}
+.steps{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.step{flex:1 1 120px;background:#fff;border-radius:12px;padding:10px;text-align:center;position:relative}
+.step .n{position:absolute;top:6px;left:8px;font-size:12px;font-weight:800;color:var(--c)}
+.step .e{font-size:30px}
+.step .t{font-size:14px;margin-top:4px}
+.lesson .le{font-size:20px;flex:0 0 auto}
+
+/* Schedule */
+.today{margin:0 18px 10px;padding:10px 12px;border-radius:12px;background:var(--soft)}
+.today .tl{font-weight:800;font-size:14px;color:var(--c);margin-bottom:4px}
+.today ol{margin:0;padding-left:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.today li{background:#fff;border-radius:8px;padding:2px 8px;font-size:14px}
+.today li.now{background:var(--c);color:#fff;font-weight:700}
+.today li.past{opacity:.55}
+.week{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.wday{border:1px solid var(--line);border-radius:12px;padding:8px 8px 10px;min-width:0}
+.wday h4{margin:0 0 6px;font-size:14px;display:flex;justify-content:space-between;gap:4px}
+.wday.is-today{border:2px solid var(--c);background:var(--soft)}
+.wday.is-today h4{color:var(--c)}
+.wday h4 .badge-today{font-size:11px;background:var(--c);color:#fff;border-radius:6px;padding:0 6px}
+.wday ol{margin:0;padding-left:18px;font-size:14px}
+.wday li{margin:2px 0;overflow-wrap:anywhere}
+.wday li .t{color:var(--muted);font-size:12px;display:block}
+.wday li.now{font-weight:800;color:var(--c)}
+@media (max-width:1180px){ .week{grid-template-columns:1fr 1fr} }
+@media (max-width:860px){ .week{grid-template-columns:1fr} .wday:not(.is-today){order:2} }
 
 footer.tools{max-width:1400px;margin:0 auto;padding:0 20px 30px;color:var(--muted);font-size:13px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 footer.tools button{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:4px 10px;cursor:pointer;color:var(--muted)}
@@ -151,7 +215,7 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } };
 
-let D = null, P = { lev: { subjects: [] }, arina: { subjects: [] } }, S = loadState();
+let D = null, P = { lev: { subjects: [] }, arina: { subjects: [] } }, SCH = null, S = loadState();
 function loadState(){
   try { return Object.assign({ hw:{}, lessons:{}, view:"lev", tab:{} }, JSON.parse(ls(STATE_KEY) || "{}")); }
   catch (e) { return { hw:{}, lessons:{}, view:"lev", tab:{} }; }
@@ -179,6 +243,10 @@ async function boot(){
   try { D = await decrypt(enc, token); }
   catch (e) { ls(TOKEN_KEY, null); return showLock("Ключ не подошёл."); }
   try { P = await (await fetch("program.json?t=" + Date.now(), { cache:"no-store" })).json(); } catch (e) {}
+  try {   // расписание: kids/schedule.json, зашифровано тем же ключом; файла может не быть
+    const r = await fetch("schedule.json?t=" + Date.now(), { cache:"no-store" });
+    if (r.ok) SCH = await decrypt(await r.json(), token);
+  } catch (e) { SCH = null; }
   render();
 }
 function showLock(err){
@@ -217,10 +285,11 @@ function renderHalf(k){
     <div class="tabs" role="tablist">
       <button role="tab" data-t="hw" aria-selected="${tab === "hw"}">Домашка${open ? `<span class="cnt">${open}</span>` : ""}</button>
       <button role="tab" data-t="grades" aria-selected="${tab === "grades"}">Оценки</button>
+      <button role="tab" data-t="sched" aria-selected="${tab === "sched"}">Расписание</button>
       <button role="tab" data-t="prog" aria-selected="${tab === "prog"}">Программа</button>
-    </div><div class="panel" id="panel-${k}"></div>`;
+    </div>${todayStrip(k)}<div class="panel" id="panel-${k}"></div>`;
   el.querySelectorAll("[data-t]").forEach(b => b.onclick = () => { S.tab[k] = b.dataset.t; save(); renderHalf(k); });
-  ({ hw:renderHomework, grades:renderGrades, prog:renderProgram })[tab](k);
+  ({ hw:renderHomework, grades:renderGrades, sched:renderSchedule, prog:renderProgram })[tab](k);
 }
 
 /* Домашка */
@@ -268,6 +337,87 @@ function renderGrades(k){
     : `<p class="empty">Оценок пока нет.</p>`;
 }
 
+/* Расписание: SCH[k] = { bells:[["08:00","08:45"],…], days:{ "1":["Математика",…], … "5":[…] } } (1 = понедельник) */
+const WD = ["Понедельник","Вторник","Среда","Четверг","Пятница"];
+const nowMin = () => { const d = new Date(); return d.getHours() * 60 + d.getMinutes(); };
+const toMin = t => { const [h, m] = String(t).split(":").map(Number); return h * 60 + m; };
+function lessonState(sch, i){
+  const b = (sch.bells || [])[i]; if (!b) return "";
+  const n = nowMin(); return n >= toMin(b[1]) ? "past" : n >= toMin(b[0]) ? "now" : "";
+}
+function todayStrip(k){
+  const sch = SCH && SCH[k]; if (!sch) return "";
+  const wd = new Date().getDay(); const list = (sch.days || {})[wd];
+  if (!list || !list.length) return "";
+  return `<div class="today"><div class="tl">Сегодня, ${WD[wd - 1].toLowerCase()}</div><ol>${list.map((x, i) =>
+    `<li class="${lessonState(sch, i)}">${i + 1}. ${esc(x)}</li>`).join("")}</ol></div>`;
+}
+function renderSchedule(k){
+  const sch = SCH && SCH[k], p = $("#panel-" + k);
+  if (!sch){ p.innerHTML = `<p class="empty">Расписание ещё не добавлено.</p>`; return; }
+  const wd = new Date().getDay();
+  p.innerHTML = `<div class="week">${[1,2,3,4,5].map(d => { const list = (sch.days || {})[d] || [], isT = d === wd;
+    return `<div class="wday ${isT ? "is-today" : ""}"><h4><span>${WD[d - 1]}</span>${isT ? `<span class="badge-today">сегодня</span>` : ""}</h4>
+      ${list.length ? `<ol>${list.map((x, i) => { const b = (sch.bells || [])[i];
+        return `<li class="${isT && lessonState(sch, i) === "now" ? "now" : ""}">${esc(x)}${b ? `<span class="t">${esc(b[0])}–${esc(b[1])}</span>` : ""}</li>`; }).join("")}</ol>` : `<p class="empty">Нет уроков</p>`}
+    </div>`; }).join("")}</div>`;
+}
+
+/* Наглядные примеры. Пример — строка или { text, visual }, visual.type:
+   column {op:"+"|"-", a, b}        — запись в столбик, перенос/заём считаются сами
+   blocks {n}                        — число сотнями/десятками/единицами
+   emoji  {items:[{e, t}]}           — плитки с картинкой и подписью
+   vocab  {words:[{ro, ru, e}]}      — словарные карточки
+   groups {groups:[{title, e, items:[…]}]} — распределение по группам
+   dialog {lines:[{who, ro, ru}]}    — диалог облачками (вторая реплика справа)
+   steps  {steps:[{e, t}]}           — шаги процесса */
+function columnHtml(v){
+  const a = Math.trunc(Number(v.a)), b = Math.trunc(Number(v.b)), plus = v.op !== "-";
+  const res = plus ? a + b : a - b;
+  const w = Math.max(String(a).length, String(b).length, String(res).length);
+  const pad = x => String(x).padStart(w, " ").split("");
+  const A = pad(a), B = pad(b), R = pad(res), marks = Array(w).fill("");
+  let c = 0;
+  for (let i = w - 1; i >= 0; i--){
+    const da = +A[i] || 0, db = +B[i] || 0;
+    if (plus){ const sum = da + db + c; c = sum >= 10 ? 1 : 0; if (c && i > 0) marks[i - 1] = "+1"; }
+    else { const dif = da - c - db; c = dif < 0 ? 1 : 0; if (c && i > 0) marks[i - 1] = "−1"; if (c) marks[i] = marks[i] || ""; }
+  }
+  const row = (cells, cls = "") => `<div class="r ${cls}"><span class="c"></span>${cells.map(x => `<span class="c">${x === " " ? "" : esc(x)}</span>`).join("")}</div>`;
+  return `<div class="colop">${row(marks, "carry")}${row(A)}<div class="r"><span class="c op">${plus ? "+" : "−"}</span>${B.map(x => `<span class="c">${x === " " ? "" : x}</span>`).join("")}</div>
+    <div class="line"></div>${row(R, "res")}${marks.some(Boolean) ? `<div class="lbl">${plus ? "+1 — запомнили и перенесли" : "−1 — заняли у соседа"}</div>` : ""}</div>`;
+}
+function blocksHtml(v){
+  const n = Math.max(0, Math.trunc(Number(v.n))), h = Math.floor(n / 100), t = Math.floor(n % 100 / 10), u = n % 10;
+  const sq = (x, y) => `<rect x="${x}" y="${y}" width="40" height="40" rx="3" fill="#7FB3F0" stroke="#2F6FD6"/>`;
+  const rod = (x) => `<rect x="${x}" y="0" width="8" height="40" rx="2" fill="#F5B971" stroke="#D9822B"/>`;
+  const cube = (x, y) => `<rect x="${x}" y="${y}" width="8" height="8" rx="1.5" fill="#86D0A0" stroke="#2E8B57"/>`;
+  const svg = (w, inner) => `<svg width="${w}" height="40" viewBox="0 0 ${w} 40" aria-hidden="true">${inner}</svg>`;
+  const parts = [];
+  if (h) parts.push(`<div class="grp">${svg(h * 46, Array.from({length:h}, (_, i) => sq(i * 46, 0)).join(""))}<div class="lbl">${h} сот.</div></div>`);
+  if (t) parts.push(`<div class="grp">${svg(t * 12, Array.from({length:t}, (_, i) => rod(i * 12)).join(""))}<div class="lbl">${t} дес.</div></div>`);
+  if (u) parts.push(`<div class="grp">${svg(Math.ceil(u / 4) * 12, Array.from({length:u}, (_, i) => cube(Math.floor(i / 4) * 12, 32 - (i % 4) * 10)).join(""))}<div class="lbl">${u} ед.</div></div>`);
+  return `<div class="blocks" role="img" aria-label="${n}: ${h} сотен, ${t} десятков, ${u} единиц">${parts.join("") || "0"}</div>`;
+}
+const GCOL = ["#2F6FD6", "#D9822B", "#2E8B57", "#8E44AD", "#C0392B"];
+function visualHtml(v){
+  switch (v && v.type){
+    case "column": return columnHtml(v);
+    case "blocks": return blocksHtml(v);
+    case "emoji": return `<div class="tiles">${(v.items || []).map(x => `<div class="tile"><div class="e">${esc(x.e)}</div><div class="t">${esc(x.t)}</div></div>`).join("")}</div>`;
+    case "vocab": return `<div class="tiles">${(v.words || []).map(x => `<div class="tile"><div class="e">${esc(x.e || "")}</div><div class="ro">${esc(x.ro)}</div><div class="ru">${esc(x.ru)}</div></div>`).join("")}</div>`;
+    case "groups": return `<div class="groups">${(v.groups || []).map((g, i) => `<div class="group" style="--gc:${GCOL[i % GCOL.length]}"><h6><span class="e">${esc(g.e || "")}</span>${esc(g.title)}</h6><ul>${(g.items || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("")}</div>`;
+    case "dialog": { const first = (v.lines || [])[0]?.who;
+      return `<div class="dialog">${(v.lines || []).map(x => `<div class="bub ${x.who !== first ? "b" : ""}"><div class="who">${esc(x.who)}</div><div>${esc(x.ro)}</div>${x.ru ? `<div class="ru">${esc(x.ru)}</div>` : ""}</div>`).join("")}</div>`; }
+    case "steps": return `<div class="steps">${(v.steps || []).map((x, i) => `<div class="step"><span class="n">${i + 1}</span><div class="e">${esc(x.e || "")}</div><div class="t">${esc(x.t)}</div></div>`).join("")}</div>`;
+    default: return "";
+  }
+}
+function exampleHtml(e){
+  if (typeof e === "string") return `<div class="ex">${esc(e)}</div>`;
+  return `<div class="exv">${visualHtml(e.visual)}${e.text ? `<div class="cap">${esc(e.text)}</div>` : ""}</div>`;
+}
+
 /* Программа */
 const lessonsOf = s => (s.units || []).flatMap(u => u.lessons || []);
 const paras = t => String(t || "").split(/\n\s*\n/).map(x => `<p>${esc(x).replace(/\n/g, "<br>")}</p>`).join("");
@@ -284,15 +434,17 @@ function renderProgram(k){
     const pc = all.length ? Math.round(done / all.length * 100) : 0;
     return `<details class="subj-card" ${S.openSubj?.[k] === s.id ? "open" : ""} data-subj="${esc(s.id)}">
       <summary><span class="nm">${esc(s.name)}</span><span class="bar"><i style="width:${pc}%"></i></span><span class="pc">${pc}%</span></summary>
+      ${s.book ? `<div class="book">Учебник: ${esc(s.book)}</div>` : ""}
       ${(s.units || []).map(u => `<div class="unit"><h4>${esc(u.title)}</h4>${(u.lessons || []).map(l => {
         const isDone = !!S.lessons[k + "|" + l.id], isNext = next && next.id === l.id;
         return `<details class="lesson ${isDone ? "done" : ""} ${isNext ? "next" : ""}" data-l="${esc(l.id)}" ${openId === l.id ? "open" : ""}>
-          <summary><span class="st">${isDone ? "✓" : ""}</span><span class="lt">${esc(l.title)}</span>${isNext ? `<span class="tag">следующий</span>` : ""}</summary>
+          <summary><span class="st">${isDone ? "✓" : ""}</span>${l.emoji ? `<span class="le">${esc(l.emoji)}</span>` : ""}<span class="lt">${esc(l.title)}</span>${isNext ? `<span class="tag">следующий</span>` : ""}${l.pages ? `<span class="pg">${esc(l.pages)}</span>` : ""}</summary>
           <div class="body">${paras(l.explain)}
-            ${(l.examples || []).length ? `<h5>Примеры</h5>${l.examples.map(e => `<div class="ex">${esc(e)}</div>`).join("")}` : ""}
-            ${(l.tasks || []).length ? `<h5>Проверь себя</h5><ol>${l.tasks.map(t => `<li>${esc(t)}</li>`).join("")}</ol>` : ""}
-            ${isDone ? `<button class="btn ghost" data-undo="${esc(l.id)}">Отметить как непройденный</button>`
-                     : `<button class="btn" data-done="${esc(l.id)}">Понял, урок пройден</button>`}
+            ${(l.examples || []).length ? `<h5>Примеры</h5>${l.examples.map(exampleHtml).join("")}` : ""}
+            ${(l.tasks || []).length ? `<h5>Проверь себя</h5><ol>${l.tasks.map(t => `<li>${esc(t).replace(/\n/g, "<br>")}</li>`).join("")}</ol>` : ""}
+            ${(l.answers || []).length ? `<details class="ans"><summary>Показать ответы</summary><ol>${l.answers.map(a => `<li>${esc(a).replace(/\n/g, "<br>")}</li>`).join("")}</ol></details>` : ""}
+            <div class="acts">${isDone ? `<button class="btn ghost" data-undo="${esc(l.id)}">Отметить как непройденный</button>`
+                     : `<button class="btn" data-done="${esc(l.id)}">Понял, урок пройден</button>`}</div>
           </div></details>`; }).join("")}</div>`).join("")}
     </details>`;
   }).join("");
