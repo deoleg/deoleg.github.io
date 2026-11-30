@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Забирает домашние задания и оценки детей из «Agenda electronică» (agenda.sime.md)
+"""Забирает домашние задания, оценки и расписание детей из «Agenda electronică» (agenda.sime.md)
 и сохраняет их зашифрованными в kids/data.json для страницы /kids/.
 
     AGENDA_USER=… AGENDA_PASS=… KIDS_TOKEN=… python3 scripts/kids_fetch.py
@@ -130,6 +130,31 @@ def parse_child(page: str) -> dict:
     return {"class": item(page, "P1_CLASS_NAME").strip(), "homework": homework, "grades": grades}
 
 
+def fetch_schedule(ag: "Agenda", page: str) -> list:
+    """Уроки текущей и следующей недели из календаря «Agenda» (APEX fullCalendar, x01=GET)."""
+    h = html.unescape(page)
+    m = re.search(r'"defaultView":"month".*?"ajaxIdentifier":"([^"]+)"', h, re.S)
+    if not m:
+        return []
+    monday = date.today() - timedelta(days=date.today().weekday())
+    fmt = lambda d: d.strftime("%Y%m%d") + "000000"
+    raw = ag.get("/ords/wwv_flow.ajax?p_context=" + item(page, "pContext"), {
+        "p_flow_id": item(page, "pFlowId"), "p_flow_step_id": item(page, "pFlowStepId"),
+        "p_instance": item(page, "pInstance"), "p_debug": "", "p_request": "PLUGIN=" + m.group(1).replace("\\u002F", "/"),
+        "x01": "GET", "x02": fmt(monday), "x03": fmt(monday + timedelta(days=14)),
+    })
+    lessons = []
+    for ev in json.loads(raw or "[]"):
+        t = ev.get("title", "")
+        get = lambda cls: text((re.search(r'class="%s"[^>]*>(.*?)</span>' % cls, t, re.S) or [None, ""])[1])
+        order = text((re.search(r'class="lesson-order"[^>]*>(.*?)</div>', t, re.S) or [None, ""])[1])
+        lessons.append({"date": ev["start"][:10], "n": int(order) if order.isdigit() else None,
+                        "start": ev["start"][11:16], "end": (ev.get("end") or "")[11:16],
+                        "subject": get("lesson-text-wrap"), "room": get("lesson-room")})
+    uniq = {(x["date"], x["n"], x["start"], x["subject"]): x for x in lessons}   # дубли (урок по группам)
+    return sorted(uniq.values(), key=lambda x: (x["date"], x["start"]))
+
+
 def children(main: str) -> list:
     """[(ключ, имя, страница ребёнка)] — первая страница после входа уже открыта на одном из детей."""
     out = {}
@@ -167,6 +192,11 @@ def main():
         slug, name = NAMES[key]
         page = ag.get(href)
         kids[slug] = {"name": name, **merge(old.get("kids", {}).get(slug, {}), parse_child(page))}
+        try:
+            kids[slug]["schedule"] = fetch_schedule(ag, page)
+        except Exception as e:      # расписание — не главное; без него задания всё равно сохраняем
+            print(f"Расписание для {name} не получено: {e}")
+            kids[slug]["schedule"] = old.get("kids", {}).get(slug, {}).get("schedule", [])
     if not kids:
         sys.exit("Не нашёл детей на странице дневника — разметка сайта изменилась?")
 
@@ -177,7 +207,7 @@ def main():
     content["updated"] = datetime.now(timezone.utc).isoformat(timespec="minutes")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(encrypt(content, token)) + "\n", encoding="utf-8")
-    print("Обновлено:", {k: (v["class"], len(v["homework"]), len(v["grades"])) for k, v in kids.items()})
+    print("Обновлено:", {k: (v["class"], len(v["homework"]), len(v["grades"]), len(v["schedule"])) for k, v in kids.items()})
 
 
 if __name__ == "__main__":

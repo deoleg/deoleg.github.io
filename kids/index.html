@@ -100,6 +100,7 @@ details.past summary{cursor:pointer;color:var(--muted);font-weight:700;padding:6
 .lesson.next{border-color:var(--c);box-shadow:0 0 0 2px var(--soft)}
 .lesson.next .st{border-color:var(--c);color:var(--c)}
 .lesson .lt{flex:1;font-weight:700}
+.lo{display:block;font-size:12px;color:var(--muted);font-weight:600}
 .lesson .tag{font-size:12px;font-weight:800;color:var(--c);background:var(--soft);border-radius:8px;padding:1px 8px}
 .lesson .body{padding:0 14px 14px}
 .lesson .body p{margin:0 0 10px}
@@ -162,18 +163,19 @@ details.past summary{cursor:pointer;color:var(--muted);font-weight:700;padding:6
 .today li{background:#fff;border-radius:8px;padding:2px 8px;font-size:14px}
 .today li.now{background:var(--c);color:#fff;font-weight:700}
 .today li.past{opacity:.55}
-.week{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.wknav{display:flex;gap:8px;margin-bottom:10px}
+.wknav .btn[disabled]{background:var(--c);color:#fff;border-color:var(--c);cursor:default}
+.week{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:8px}
 .wday{border:1px solid var(--line);border-radius:12px;padding:8px 8px 10px;min-width:0}
-.wday h4{margin:0 0 6px;font-size:14px;display:flex;justify-content:space-between;gap:4px}
+.wday h4{margin:0 0 6px;font-size:14px;display:flex;justify-content:space-between;align-items:flex-start;gap:6px;flex-wrap:wrap}
 .wday.is-today{border:2px solid var(--c);background:var(--soft)}
 .wday.is-today h4{color:var(--c)}
 .wday h4 .badge-today{font-size:11px;background:var(--c);color:#fff;border-radius:6px;padding:0 6px}
 .wday ol{margin:0;padding-left:18px;font-size:14px}
-.wday li{margin:2px 0;overflow-wrap:anywhere}
+.wday li{margin:2px 0;overflow-wrap:break-word;hyphens:auto}
 .wday li .t{color:var(--muted);font-size:12px;display:block}
 .wday li.now{font-weight:800;color:var(--c)}
-@media (max-width:1180px){ .week{grid-template-columns:1fr 1fr} }
-@media (max-width:860px){ .week{grid-template-columns:1fr} .wday:not(.is-today){order:2} }
+@media (max-width:860px){ .week{grid-template-columns:1fr} }
 
 footer.tools{max-width:1400px;margin:0 auto;padding:0 20px 30px;color:var(--muted);font-size:13px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 footer.tools button{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:4px 10px;cursor:pointer;color:var(--muted)}
@@ -215,7 +217,7 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } };
 
-let D = null, P = { lev: { subjects: [] }, arina: { subjects: [] } }, SCH = null, S = loadState();
+let D = null, P = { lev: { subjects: [] }, arina: { subjects: [] } }, S = loadState();
 function loadState(){
   try { return Object.assign({ hw:{}, lessons:{}, view:"lev", tab:{} }, JSON.parse(ls(STATE_KEY) || "{}")); }
   catch (e) { return { hw:{}, lessons:{}, view:"lev", tab:{} }; }
@@ -243,10 +245,6 @@ async function boot(){
   try { D = await decrypt(enc, token); }
   catch (e) { ls(TOKEN_KEY, null); return showLock("Ключ не подошёл."); }
   try { P = await (await fetch("program.json?t=" + Date.now(), { cache:"no-store" })).json(); } catch (e) {}
-  try {   // расписание: kids/schedule.json, зашифровано тем же ключом; файла может не быть
-    const r = await fetch("schedule.json?t=" + Date.now(), { cache:"no-store" });
-    if (r.ok) SCH = await decrypt(await r.json(), token);
-  } catch (e) { SCH = null; }
   render();
 }
 function showLock(err){
@@ -292,6 +290,24 @@ function renderHalf(k){
   ({ hw:renderHomework, grades:renderGrades, sched:renderSchedule, prog:renderProgram })[tab](k);
 }
 
+/* Названия предметов из дневника (по-румынски) → по-русски */
+const SUBJ_RU = {
+  "matematica":"Математика", "limba si literatura romana":"Румынский язык", "limba si literatura romana, alolingvi":"Румынский язык",
+  "limba romana":"Румынский язык", "limba si literatura rusa":"Русский язык и литература", "limba rusa":"Русский язык",
+  "limba engleza":"Английский язык", "stiinte":"Познание мира", "dezvoltare personala":"Личностное развитие",
+  "dezvoltarea personala":"Личностное развитие", "educatie fizica":"Физкультура", "educatia fizica":"Физкультура",
+  "educatie tehnologica":"Технология", "educatia tehnologica":"Технология", "educatie muzicala":"Музыка", "educatia muzicala":"Музыка",
+  "educatie plastica":"ИЗО", "educatia plastica":"ИЗО", "educatie moral-spirituala":"Духовно-нравственное воспитание",
+  "educatia moral-spirituala":"Духовно-нравственное воспитание", "istoria, cultura si traditiile poporului rus":"История, культура и традиции русского народа",
+  "istoria romanilor si universala":"История румын и всемирная история", "geografie":"География", "geografia":"География",
+  "educatie pentru societate":"Воспитание для общества", "educatia pentru societate":"Воспитание для общества",
+  "informatica":"Информатика", "coregrafie":"Хореография", "dans clasic":"Классический танец", "dans popular":"Народный танец", "ritmica":"Ритмика", "dirigentie":"Классный час", "ora de dirigentie":"Классный час"
+};
+const subjRu = name => {
+  const k = String(name || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
+  return SUBJ_RU[k] || name;
+};
+
 /* Домашка */
 const hwKey = (k, d, i, t) => `${k}|${d}|${i}|${t.subject}|${t.task}`.slice(0, 300);
 function openTasks(k){
@@ -305,7 +321,7 @@ function dayHtml(k, d, tasks){
     ${done === tasks.length && tasks.length ? `<div class="alldone">Всё сделано — молодец!</div>` : ""}
     ${tasks.map((x, i) => { const key = hwKey(k, d, i, x), on = !!S.hw[key];
       return `<label class="task ${on ? "done" : ""}"><input type="checkbox" data-key="${esc(key)}" ${on ? "checked" : ""}>
-        <span><span class="subj">${esc(x.subject)}</span><br><span class="txt">${esc(x.task)}</span></span></label>`; }).join("")}</div>`;
+        <span><span class="subj" title="${esc(x.subject)}">${esc(subjRu(x.subject))}</span><br><span class="txt">${esc(x.task)}</span></span></label>`; }).join("")}</div>`;
 }
 function renderHomework(k){
   const hw = D.kids[k].homework || {}, t = todayIso();
@@ -332,35 +348,45 @@ const GRADE_RU = { "Excelent":"Отлично", "Foarte bine":"Очень хор
 function renderGrades(k){
   const g = D.kids[k].grades || [];
   $("#panel-" + k).innerHTML = g.length
-    ? `<ul class="grades">${g.map(x => `<li><span class="d">${esc(shortDate(x.date))}</span><span>${esc(x.subject)}</span>
+    ? `<ul class="grades">${g.map(x => `<li><span class="d">${esc(shortDate(x.date))}</span><span title="${esc(x.subject)}">${esc(subjRu(x.subject))}</span>
         <span class="badge ${gradeClass(x.grade)}" title="${esc(x.grade)}">${esc(GRADE_RU[x.grade] || x.grade)}</span></li>`).join("")}</ul>`
     : `<p class="empty">Оценок пока нет.</p>`;
 }
 
-/* Расписание: SCH[k] = { bells:[["08:00","08:45"],…], days:{ "1":["Математика",…], … "5":[…] } } (1 = понедельник) */
-const WD = ["Понедельник","Вторник","Среда","Четверг","Пятница"];
+/* Расписание: D.kids[k].schedule = [{date, n, start, end, subject, room}] — текущая и следующая неделя из дневника */
+const WD = ["Воскресенье","Понедельник","Вторник","Среда","Четверг","Пятница","Суббота"];
 const nowMin = () => { const d = new Date(); return d.getHours() * 60 + d.getMinutes(); };
 const toMin = t => { const [h, m] = String(t).split(":").map(Number); return h * 60 + m; };
-function lessonState(sch, i){
-  const b = (sch.bells || [])[i]; if (!b) return "";
-  const n = nowMin(); return n >= toMin(b[1]) ? "past" : n >= toMin(b[0]) ? "now" : "";
+const isoOf = d => new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+const byDay = k => (D.kids[k].schedule || []).reduce((m, l) => ((m[l.date] ||= []).push(l), m), {});
+function lessonState(l, iso){
+  const t = todayIso(); if (iso < t) return "past"; if (iso > t || !l.start) return "";
+  const n = nowMin(); return n >= toMin(l.end || l.start) ? "past" : n >= toMin(l.start) ? "now" : "";
 }
 function todayStrip(k){
-  const sch = SCH && SCH[k]; if (!sch) return "";
-  const wd = new Date().getDay(); const list = (sch.days || {})[wd];
-  if (!list || !list.length) return "";
-  return `<div class="today"><div class="tl">Сегодня, ${WD[wd - 1].toLowerCase()}</div><ol>${list.map((x, i) =>
-    `<li class="${lessonState(sch, i)}">${i + 1}. ${esc(x)}</li>`).join("")}</ol></div>`;
+  const t = todayIso(), days = byDay(k);
+  // сегодня; после уроков или в выходной — ближайший следующий учебный день
+  let iso = days[t] && days[t].some(l => lessonState(l, t) !== "past") ? t : Object.keys(days).sort().find(d => d > t);
+  if (!iso) return "";
+  const [y, m, d] = iso.split("-").map(Number), wd = new Date(y, m - 1, d).getDay();
+  const label = iso === t ? "Сегодня" : (Math.round((new Date(iso) - new Date(t)) / 864e5) === 1 ? "Завтра" : WD[wd]);
+  return `<div class="today"><div class="tl">${label}${iso === t ? ", " + WD[wd].toLowerCase() : ""}</div><ol>${days[iso].map(l =>
+    `<li class="${lessonState(l, iso)}" title="${esc(l.start)}–${esc(l.end)}${l.room ? ", каб. " + esc(l.room) : ""}">${l.n ?? ""}. ${esc(subjRu(l.subject))}</li>`).join("")}</ol></div>`;
 }
 function renderSchedule(k){
-  const sch = SCH && SCH[k], p = $("#panel-" + k);
-  if (!sch){ p.innerHTML = `<p class="empty">Расписание ещё не добавлено.</p>`; return; }
-  const wd = new Date().getDay();
-  p.innerHTML = `<div class="week">${[1,2,3,4,5].map(d => { const list = (sch.days || {})[d] || [], isT = d === wd;
-    return `<div class="wday ${isT ? "is-today" : ""}"><h4><span>${WD[d - 1]}</span>${isT ? `<span class="badge-today">сегодня</span>` : ""}</h4>
-      ${list.length ? `<ol>${list.map((x, i) => { const b = (sch.bells || [])[i];
-        return `<li class="${isT && lessonState(sch, i) === "now" ? "now" : ""}">${esc(x)}${b ? `<span class="t">${esc(b[0])}–${esc(b[1])}</span>` : ""}</li>`; }).join("")}</ol>` : `<p class="empty">Нет уроков</p>`}
+  const p = $("#panel-" + k), days = byDay(k), t = todayIso();
+  if (!Object.keys(days).length){ p.innerHTML = `<p class="empty">Расписание пока не загружено.</p>`; return; }
+  const now = new Date(); const mon = new Date(now); mon.setDate(now.getDate() - ((now.getDay() + 6) % 7));
+  if (now.getDay() === 6 || now.getDay() === 0) mon.setDate(mon.getDate() + 7);   // в выходные показываем следующую неделю
+  const week = [0,1,2,3,4].map(i => { const d = new Date(mon); d.setDate(mon.getDate() + i); return isoOf(d); });
+  const wkOffset = S.week?.[k] || 0;
+  const shown = week.map(iso => { const [y, m, d] = iso.split("-").map(Number); return isoOf(new Date(y, m - 1, d + 7 * wkOffset)); });
+  p.innerHTML = `<div class="wknav"><button class="btn ghost" data-wk="0" ${wkOffset === 0 ? "disabled" : ""}>Эта неделя</button><button class="btn ghost" data-wk="1" ${wkOffset === 1 ? "disabled" : ""}>Следующая</button></div>
+  <div class="week">${shown.map((iso, i) => { const list = days[iso] || [], isT = iso === t;
+    return `<div class="wday ${isT ? "is-today" : ""}"><h4><span>${WD[i + 1]}, ${esc(shortDate(iso))}</span>${isT ? `<span class="badge-today">сегодня</span>` : ""}</h4>
+      ${list.length ? `<ol>${list.map(l => `<li class="${isT && lessonState(l, iso) === "now" ? "now" : ""}" value="${l.n || ""}">${esc(subjRu(l.subject))}<span class="t">${esc(l.start)}–${esc(l.end)}${l.room ? " · каб. " + esc(l.room) : ""}</span></li>`).join("")}</ol>` : `<p class="empty">Нет уроков</p>`}
     </div>`; }).join("")}</div>`;
+  p.querySelectorAll("[data-wk]").forEach(b => b.onclick = () => { (S.week ||= {})[k] = +b.dataset.wk; save(); renderSchedule(k); });
 }
 
 /* Наглядные примеры. Пример — строка или { text, visual }, visual.type:
@@ -435,10 +461,10 @@ function renderProgram(k){
     return `<details class="subj-card" ${S.openSubj?.[k] === s.id ? "open" : ""} data-subj="${esc(s.id)}">
       <summary><span class="nm">${esc(s.name)}</span><span class="bar"><i style="width:${pc}%"></i></span><span class="pc">${pc}%</span></summary>
       ${s.book ? `<div class="book">Учебник: ${esc(s.book)}</div>` : ""}
-      ${(s.units || []).map(u => `<div class="unit"><h4>${esc(u.title)}</h4>${(u.lessons || []).map(l => {
+      ${(s.units || []).map(u => `<div class="unit"><h4>${esc(u.title)}${u.orig ? `<span class="lo">${esc(u.orig)}</span>` : ""}</h4>${(u.lessons || []).map(l => {
         const isDone = !!S.lessons[k + "|" + l.id], isNext = next && next.id === l.id;
         return `<details class="lesson ${isDone ? "done" : ""} ${isNext ? "next" : ""}" data-l="${esc(l.id)}" ${openId === l.id ? "open" : ""}>
-          <summary><span class="st">${isDone ? "✓" : ""}</span>${l.emoji ? `<span class="le">${esc(l.emoji)}</span>` : ""}<span class="lt">${esc(l.title)}</span>${isNext ? `<span class="tag">следующий</span>` : ""}${l.pages ? `<span class="pg">${esc(l.pages)}</span>` : ""}</summary>
+          <summary><span class="st">${isDone ? "✓" : ""}</span>${l.emoji ? `<span class="le">${esc(l.emoji)}</span>` : ""}<span class="lt">${esc(l.title)}${l.orig ? `<span class="lo">${esc(l.orig)}</span>` : ""}</span>${isNext ? `<span class="tag">следующий</span>` : ""}${l.pages ? `<span class="pg">${esc(l.pages)}</span>` : ""}</summary>
           <div class="body">${paras(l.explain)}
             ${(l.examples || []).length ? `<h5>Примеры</h5>${l.examples.map(exampleHtml).join("")}` : ""}
             ${(l.tasks || []).length ? `<h5>Проверь себя</h5><ol>${l.tasks.map(t => `<li>${esc(t).replace(/\n/g, "<br>")}</li>`).join("")}</ol>` : ""}

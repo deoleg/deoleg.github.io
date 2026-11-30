@@ -5,7 +5,7 @@
   "subjects": [
    {
     "id": "sci",
-    "name": "Познание мира (Științe)",
+    "name": "Познание мира",
     "book": "Познание мира, 5 класс (2023)",
     "units": [
      {
@@ -530,12 +530,12 @@
     "book": "Limba română, alolingvi, 5 класс (2023)",
     "units": [
      {
-      "title": "Copilul în societate (Ребёнок в обществе)",
+      "title": "Ребёнок в обществе",
       "note": "Модуль занимает с. 37–72 учебника (с. 37 — титульная страница модуля «Calea ta spre succes»). Домашнее задание 01.12 (с. 58, упр. 20) относится к уроку о возвратных глаголах. Заголовок «Strugurii salvatori» есть только в оглавлении — в самом тексте на с. 69 заголовка нет. Цифры цен в упражнениях на с. 60 взяты из учебника; загадки об овощах на с. 66 в учебнике сопровождаются картинками вперемешку (так задумано для упражнения).",
       "lessons": [
        {
         "id": "l-ro-p038",
-        "title": "Eu și prietenii mei (Я и мои друзья)",
+        "title": "Я и мои друзья",
         "pages": "с. 38–40",
         "explain": "Новая большая тема — «Copilul în societate» (Ребёнок в обществе). Первый урок — о дружбе. Девиз урока: «Prietenia crește fericirea și alungă tristețea» (Дружба умножает счастье и прогоняет грусть) — слова Цицерона. В стихотворении: «Prieteni să-ți găsești nu-i greu, / Mai greu e să-i păstrezi mereu» (Найти друзей нетрудно, труднее сохранить их навсегда).\n\nСлова: prieten — друг, prietenă — подруга, amic — приятель, dușman — враг, adevărat — настоящий, fals — фальшивый, prietenos — дружелюбный, amabil — любезный, credincios / devotat / fidel — верный, преданный, înțelegător — понимающий, iubitor — любящий.\n\nПравило: прилагательное меняется вместе с существительным — 4 формы: el este prietenos, ea este prietenoasă, ei sunt prietenoși, ele sunt prietenoase. Так же: adevărat — adevărată — adevărați — adevărate.\n\nTot / toată / toți / toate (весь / вся / все): tot timpul (всё время), toată vremea, toți colegii, toate costumele. Tot — м.р. ед.ч., toată — ж.р. ед.ч., toți — м.р. мн.ч., toate — ж.р. мн.ч.\n\nСинонимы и антонимы (с. 39): trist = posomorât (грустный, мрачный), ciudat = straniu (странный), mirat = uimit (удивлённый), amuzant = hazliu (забавный), a se întoarce = a reveni (вернуться); a se îmbolnăvi — a se însănătoși (заболеть — выздороветь), a apărea — a dispărea (появиться — исчезнуть), a râde — a plânge (смеяться — плакать). Семьи слов: veselie, vesel, a înveseli, a se veseli; sănătate, sănătos, a se însănătoși; boală, a se îmbolnăvi, bolnav.",
         "examples": [
@@ -667,11 +667,12 @@
          "a zice = a spune; mirat = uimit; a se întoarce = a reveni.",
          "magic — волшебный, magician — волшебник (фокусник)."
         ],
-        "emoji": "🤝"
+        "emoji": "🤝",
+        "orig": "Eu și prietenii mei"
        },
        {
         "id": "l-ro-p040",
-        "title": "Fereastra magică (Волшебное окно)",
+        "title": "Волшебное окно",
         "pages": "с. 40–41",
         "explain": "Текст «Fereastra magică» (из прессы). Андрей заболел (s-a îmbolnăvit) и всё время лежал в постели. Одноклассникам нельзя было его навещать, и ему было всё грустнее. Он смотрел в окно и однажды увидел странную тень — пингвина, который ел мороженое и сказал ему «Salut!». Потом появились весёлая обезьянка, щенок в солнечных очках и слон, который кувыркался во все стороны.\n\nАндрей быстро выздоровел (s-a însănătoșit) и вернулся в школу. Когда он рассказывал о чудесах, он заметил в портфеле одного одноклассника костюм — тот самый, в который наряжались ребята, чтобы его развеселить. Так мальчик понял, что «prietenii adevărați la nevoie se cunosc» — настоящие друзья познаются в беде.\n\nСловарик: a avea voie — иметь разрешение (= a avea permisiune), a suferi — страдать, umbră — тень, zilnic — ежедневно (= în fiecare zi), poftă — здесь: удовольствие, a se rostogoli — кувыркаться, катиться, direcție — сторона, направление, a se masca — наряжаться в маску, a înveseli — развеселить.\n\nКак благодарить (Structuri de exprimare a mulțumirii): Îți / vă sunt recunoscător (Я тебе / вам благодарен); Îți / vă mulțumesc anticipat (Заранее спасибо); E drăguț din partea ta / dumneavoastră (Это мило с твоей / вашей стороны). Ответ на спасибо: Pentru puțin (Не за что), Cu plăcere (Пожалуйста, с удовольствием).",
         "examples": [
@@ -775,11 +776,12 @@
          "Colegii lui, care s-au mascat ca să-l înveselească.",
          "Cu plăcere! / Pentru puțin."
         ],
-        "emoji": "🪟"
+        "emoji": "🪟",
+        "orig": "Fereastra magică"
        },
        {
         "id": "l-ro-p042",
-        "title": "Verbul. Timpul trecut. Perfectul compus (Глагол. Прошедшее время. Perfectul compus)",
+        "title": "Глагол. Прошедшее время (Perfectul compus)",
         "pages": "с. 42–44",
         "explain": "Perfectul compus — прошедшее время для действия, которое было в прошлом и уже закончилось. Оно отвечает на вопросы: Eu ce am făcut? Tu ce ai făcut? El / ea ce a făcut? Noi ce am făcut? Voi ce ați făcut? Ei / ele ce au făcut?\n\nФормула: вспомогательный глагол a avea + participiu (причастие).\nEu am, tu ai, el / ea a, noi am, voi ați, ei / ele au + ajutat.\nВозвратные глаголы (a se îmbolnăvi, a se însănătoși, a se întoarce): eu m-am, tu te-ai, el / ea s-a, noi ne-am, voi v-ați, ei / ele s-au + bucurat.\n\nКак образовать причастие: -a → -at (a lucra — lucrat, a cumpăra — cumpărat); -ea → -ut (a putea — putut, a bea — băut, a vedea — văzut, a cădea — căzut); -e → -ut (a face — făcut, a începe — început) или -s (a merge — mers, a pune — pus); -i → -it (a ieși — ieșit, a iubi — iubit); -î → -ât (a hotărî — hotărât, a coborî — coborât). Исключения: a coace — copt, a susține — susținut, a rupe — rupt, a pierde — pierdut. Также: a fi → am fost, a avea → am avut.\n\nМестоимения: Îl vede pe el → l-a văzut pe el; Îl cheamă pe el → l-a chemat; Îi duce lui → i-a dus lui; Îi dăruiește lui → i-a dăruit. Слова-ориентиры прошлого: ieri (вчера), alaltăieri (позавчера), săptămâna trecută (на прошлой неделе), luna trecută (в прошлом месяце), acum zece ani (десять лет назад), acum cinci minute (пять минут назад).",
         "examples": [
@@ -909,11 +911,12 @@
          "pierdut ← a pierde; scris ← a scrie.",
          "L-a ajutat pe el."
         ],
-        "emoji": "⏪"
+        "emoji": "⏪",
+        "orig": "Verbul. Timpul trecut. Perfectul compus"
        },
        {
         "id": "l-ro-p045",
-        "title": "Regulile de circulație (Правила дорожного движения)",
+        "title": "Правила дорожного движения",
         "pages": "с. 45–47",
         "explain": "Девиз темы: «Securitatea la trafic înseamnă viață!» (Безопасность на дороге — это жизнь!). В стихотворении Ольги Парасхив светофор назван «пуговкой»: зелёный — можно переходить по зебре, красный — надо стоять, потому что опасно.\n\nСлова: pieton — пешеход (orice persoană care merge pe jos pe un drum public), drum public — дорога общего пользования, carosabil — проезжая часть (часть дороги для машин), semafor — светофор, piste pentru bicicliști — велодорожки, echipament de protecție: cotiere, genunchiere, cască — защита: налокотники, наколенники, шлем, centură de siguranță — ремень безопасности, indicatoare rutiere — дорожные знаки, brățară reflectorizantă — светоотражающий браслет, a exclama — воскликнуть (произнести что-то громким тоном), siguranță — безопасность, a se asigura — удостовериться.\n\nПравила: Când traversezi strada, trebuie să fii foarte atent! (Когда переходишь улицу, нужно быть очень внимательным!) Când traversezi strada, trebuie să te uiți mai întâi la stânga, apoi la dreapta. (…сначала посмотреть налево, потом направо.)\n\nСинонимы: a chema = a invita (позвать, пригласить), nespus de = extraordinar de / foarte (невероятно, очень), a primi = a obține (получить), permisiune = acord (разрешение), datorită = mulțumită = grație (благодаря) — после них ставим «кому?»: datorită mie, mulțumită mamei, grație prietenului. Антонимы: nouă — veche (новая — старая), întuneric — lumină (темнота — свет), întunecat la culoare — deschis la culoare (тёмного — светлого цвета), a se opri — a se porni (остановиться — тронуться), a apărea — a dispărea.",
         "examples": [
@@ -1008,11 +1011,12 @@
          "întuneric — lumină; a se opri — a se porni; veche — nouă.",
          "centură de siguranță; brățară reflectorizantă."
         ],
-        "emoji": "🚦"
+        "emoji": "🚦",
+        "orig": "Regulile de circulație"
        },
        {
         "id": "l-ro-p048",
-        "title": "Procedează corect! (Поступай правильно!)",
+        "title": "Поступай правильно!",
         "pages": "с. 48–50",
         "explain": "Текст «Procedează corect!» (из прессы). Анишоару пригласили на праздник к подруге. Она надела новое чёрное элегантное платье и чёрные туфли. Папа сказал, что ей нужно надеть светоотражающий браслет (brățara reflectorizantă), чтобы водители видели её в темноте. Анишоара возразила (a ripostat), что браслет не подходит к наряду, но в конце концов последовала папиному примеру.\n\nБыл густой туман (ceață densă). По дороге они услышали голоса друзей — Санду и Петру, одетых в тёмную одежду. Из двора выезжала машина, и мама мальчиков в последний момент оттащила их. Водитель сказал: «Îmi pare foarte rău, dar nu v-am văzut!» (Мне очень жаль, но я вас не видел!). На следующий день Анишоара надела яркую одежду и куртку с жёлтыми светоотражающими полосками, и папа её похвалил: «Ce decizie înțeleaptă!» (Какое мудрое решение!).\n\nСловарик: siguranță — безопасность, a urma exemplul — следовать примеру, ținută — наряд, a riposta — возразить, a întinde — протянуть, indignat — возмущённый, a se asigura — удостовериться, soluție / decizie — решение, a lăuda — похвалить. Синонимы: curte = ogradă (двор), a se uita = a privi, a trece = a traversa, a se teme = a-i fi frică (бояться), într-o zi = odată (однажды), a vedea = a observa, mașină = automobil, neliniștit = panicat.\n\nКак выразить мнение: În opinia mea, … / După părerea mea, … / După mine, … / Cred că … / Consider că … Как выразить сожаление: Mă scuzați! Cer iertare! Regret! Păcat! Îmi pare rău! Nu vă supărați!\n\nÎn spatele (cui?) — позади (кого?), în fața (cui?) — перед (кем?): în spatele meu, în spatele mașinii, în fața casei, în fața mea. Антонимы: în spatele — în fața, panicat — liniștit, imposibil — posibil.",
         "examples": [
@@ -1104,11 +1108,12 @@
          "Pentru că era întuneric și băieții purtau haine de culoare neagră (întunecate).",
          "Mă scuzați! / Îmi pare rău! (также: Cer iertare! Nu vă supărați!)"
         ],
-        "emoji": "🦺"
+        "emoji": "🦺",
+        "orig": "Procedează corect!"
        },
        {
         "id": "l-ro-p051",
-        "title": "Verbul. Timpul prezent (Глагол. Настоящее время)",
+        "title": "Глагол. Настоящее время",
         "pages": "с. 51–52",
         "explain": "Настоящее время (timpul prezent) — действие, которое происходит сейчас или всегда. Правила пешехода записаны в настоящем времени: Dacă ești un pieton responsabil, tu traversezi strada numai prin locurile special amenajate, mergi numai pe trotuare, aștepți culoarea verde, nu alergi prin fața autovehiculelor, porți centura de siguranță, cobori din mașină doar pe partea trotuarului.\n\nГлаголы на -a: a aștepta — aștept, aștepți, așteaptă, așteptăm, așteptați, așteaptă; a traversa — traversez, traversezi, traversează, traversăm, traversați, traversează. Здесь форма el / ea = ei / ele.\n\nГлаголы на -ea / -e: a vedea — văd, vezi, vede, vedem, vedeți, văd; a merge — merg, mergi, merge, mergem, mergeți, merg. Здесь eu = ei / ele.\nГлаголы на -i: a găsi — găsesc, găsești, găsește, găsim, găsiți, găsesc; a fugi — fug, fugi, fuge, fugim, fugiți, fug (eu = ei / ele).\n\nГлаголы на -î: a coborî — cobor, cobori, coboară, coborâm, coborâți, coboară (el = ei); a urî — urăsc, urăști, urăște, urâm, urâți, urăsc (eu = ei).\nАлгоритм перехода: «Găsește cel mai sigur loc pentru a traversa drumul, oprește-te, privește, ascultă, apoi traversează strada» (Найди самое безопасное место, остановись, посмотри, послушай, потом переходи).",
         "examples": [
@@ -1243,11 +1248,12 @@
          "Ei găsesc cel mai sigur loc.",
          "Voi coborâți din autobuz."
         ],
-        "emoji": "🚸"
+        "emoji": "🚸",
+        "orig": "Verbul. Timpul prezent"
        },
        {
         "id": "l-ro-p053",
-        "title": "Evaluare. Test complex (Оценивание. Комплексный тест)",
+        "title": "Оценивание. Комплексный тест",
         "pages": "с. 53",
         "explain": "Это контрольная страница по первой половине модуля. В ней текст «Prietenii» (по Думитру Матковскому): кошка Эка дружит с собакой Добря. Кошка трогает его лапкой, прыгает ему на голову, а Добря делает вид, что не чувствует, и сбрасывает её. Иногда кошка спит в будке Добри, а дедушка смеётся: «Să mai zică cineva că pisica și câinele nu se înțeleg» (Пусть кто-нибудь ещё скажет, что кошка с собакой не ладят).\n\nЧто нужно уметь для теста: подбирать антонимы; составлять предложения; задавать вопросы к предложениям; характеризовать героя и высказывать мнение (Cred că…, După mine…); благодарить (Îți sunt recunoscător…).\n\nВторая часть — безопасность: 5 шагов перехода улицы по порядку: găsesc cel mai sigur loc → mă opresc → privesc → ascult → traversez. Правила в машине: пристёгиваться ремнём, выходить со стороны тротуара, не трогать ручку двери во время движения, не высовывать голову в окно. Третья часть — прокомментировать мысль «Siguranța în trafic este responsabilitatea tuturor» (Безопасность на дороге — ответственность всех).",
         "examples": [
@@ -1346,11 +1352,12 @@
          "Nu, nu este în siguranță, pentru că poate fi lovit(ă).",
          "Îți sunt recunoscător pentru prietenie, Eca! (или: Îți mulțumesc pentru prietenie!)"
         ],
-        "emoji": "📝"
+        "emoji": "📝",
+        "orig": "Evaluare. Test complex"
        },
        {
         "id": "l-ro-p054",
-        "title": "Mijloace electronice de comunicare. SMS-ul (Электронные средства связи. SMS)",
+        "title": "Электронные средства связи. SMS",
         "pages": "с. 54–55",
         "explain": "Девиз: «Comunicarea electronică trebuie să fie la fel de politicoasă ca cea verbală» (Электронное общение должно быть таким же вежливым, как устное). В стихотворении Аркадие Сучевяну «Greierul care s-cri-cri-e» сверчок говорит: сегодня никто не пишет чернилами, все работают в Word.\n\nКак передавали сообщения: porumbel — голубь, mesager — гонец, poștaș — почтальон, sticlă — бутылка (письмо в бутылке), telefon fix — стационарный телефон, computer, smartphone, tabletă. Электронно сообщение можно отправить по e-mail, через chat или SMS. E-mailul — отправка и получение сообщений через интернет; первое письмо отправил в 1971 году программист Рой Томлинсон; знак @ по-румынски читается «a rond» и значит «la». Chatul — программа для онлайн-разговоров. SMS-ul — короткие сообщения между мобильными телефонами.\n\nФормулы для телефона: приветствие — bună ziua, bună dimineața, bună seara, salut, noroc; благодарность — vă sunt recunoscător, îți mulțumesc anticipat, pentru puțin, cu plăcere, îmi face plăcere, e foarte drăguț din partea ta / dumneavoastră; прощание — la revedere, pe mâine, pe curând, adio, pa, rămâi cu bine, rămâi sănătos / sănătoasă.\n\nСлова: a expedia — отправить (a trimite prin poștă), a utiliza — использовать (a folosi), a permite — разрешить (a lăsa, a da voie). Антонимы: a prescurta — a lungi (сократить — удлинить), responsabil — iresponsabil, minunat — obișnuit (чудесный — обычный). Эмоции: încântare — восторг, uimire — удивление, tristețe — грусть, amuzament — веселье, furie — ярость, teamă — страх; emoție, emoticon, a se emoționa, emoționat.",
         "examples": [
@@ -1479,11 +1486,12 @@
          "furie; teamă.",
          "Eu nu comunic nimănui parolele."
         ],
-        "emoji": "📱"
+        "emoji": "📱",
+        "orig": "Mijloace electronice de comunicare. SMS-ul"
        },
        {
         "id": "l-ro-p056",
-        "title": "Eticheta comunicării (Этикет общения)",
+        "title": "Этикет общения",
         "pages": "с. 56–57",
         "explain": "SMS состоит из трёх частей (părțile componente ale SMS-ului):\n• Introducere (вступление) — приветствие и обращение: Noroc, bună ziua / bine te-am găsit.\n• Cuprins (основная часть) — сама информация: Vă / te anunț…, aș vrea să-ți / să vă comunic că…, este important…, aș vrea să precizez că…\n• Încheiere (заключение) — прощальная формула и имя отправителя: Pe curând! Cele bune! Sănătate! Ne vedem în curând!\n\nОшибка в SMS Валерии: приветствие и имя перепутаны местами. Правильно: сначала «Salut, Ioana!», в конце «Pe curând, Valeria».\n\nПравила этикета (дети соблюдают этикет, когда): не проверяют всё время телефон, когда с кем-то говорят; не прерывают разговор, чтобы проверить сообщение; не пишут сообщения, когда находятся в кругу друзей; отправляют сообщения в подходящее время; следят за «тоном» сообщения; используют вежливые слова; не используют неприличные слова; соблюдают правила письма и пунктуации; не сокращают слова; хорошо думают, прежде чем нажать «Trimite».\n\nКак согласиться и объяснить: Eu sunt de acord cu această afirmație, căci, după părerea mea, noi trebuie să fim politicoși întotdeauna. (Я согласен с этим утверждением, потому что, по-моему, мы всегда должны быть вежливыми.)",
         "examples": [
@@ -1583,11 +1591,12 @@
          "Salut, Mihai! Vreau să-ți spun că am primit cartea. Pe curând, Ana.",
          "Îmi cer scuze de la prieten și citesc mesajul (или: ignor mesajul și continui discuția)."
         ],
-        "emoji": "✉️"
+        "emoji": "✉️",
+        "orig": "Eticheta comunicării"
        },
        {
         "id": "l-ro-p057",
-        "title": "Verbul. Verbele reflexive la prezent în modele de vorbire (Глагол. Возвратные глаголы в настоящем времени)",
+        "title": "Глагол. Возвратные глаголы в настоящем времени",
         "pages": "с. 57–58",
         "explain": "Сравни: a verifica — проверить, a se verifica — проверяться; a întrerupe — прерывать, a se întrerupe — прерываться; a prescurta — сокращать, a se prescurta — сокращаться; a folosi — использовать, a se folosi — использоваться; a respecta — соблюдать, a se respecta — соблюдаться. Глаголы с se называются verbe reflexive (возвратные) — как русские глаголы на -ся.\n\nВ настоящем времени возвратные глаголы получают показатели mă, te, se, ne, vă, se:\nEu mă bucur, tu te bucuri, el / ea se bucură, noi ne bucurăm, voi vă bucurați, ei / ele se bucură.\n\nВажная модель речи: о правилах часто говорят с se, не называя, кто делает действие: «Un SMS nu se scrie în zilele de lucru după ora 21.00» (SMS не пишут в будни после 21:00); «Într-un SMS se respectă regulile de scriere» (В SMS соблюдаются правила письма); «SMS-urile nu se citesc când iei masa cu cineva» (SMS не читают, когда ешь с кем-то).\n\nПревращение: Nu verifici telefonul… → Telefonul nu se verifică… Если предмет во множественном числе, глагол тоже во мн. ч.: mesajele se trimit, regulile se respectă.",
         "examples": [
@@ -1678,11 +1687,12 @@
          "Regulile de scriere se respectă.",
          "Нужно «eu mă întorc»: Mâine eu mă întorc devreme acasă."
         ],
-        "emoji": "🔁"
+        "emoji": "🔁",
+        "orig": "Verbul. Verbele reflexive la prezent în modele de vorbire"
        },
        {
         "id": "l-ro-p058",
-        "title": "Facem cumpărături (Делаем покупки)",
+        "title": "Делаем покупки",
         "pages": "с. 58–60",
         "explain": "Девиз: «Ai grijă, nu toate în viață pot fi cumpărate!» (Помни: не всё в жизни можно купить!). Дифтонги [ea], [oa], [ia]: de dimineață, toată piața, coacăză proaspătă, ceapă iute. В стихотворении Паулы Кожокару мальчик с мамой идёт на рынок (piață) за свежими овощами: ridichi (редиска), ceapă (лук), salată (салат), spanac (шпинат), pătrunjel (петрушка) — «că au multe vitamine» (потому что в них много витаминов).\n\nСлова: a procura = a cumpăra (приобрести, купить), autohton = local (местный), a susține = a ajuta (поддерживать), producător — производитель, produse — продукты, cumpărător — покупатель, cumpărături — покупки, aglomerat — переполненный (plin de oameni, de mașini), ofertă specială — специальное предложение, preț vechi / preț nou — старая / новая цена, raionul de legume și fructe / de produse lactate / de produse congelate / de panificație — отдел овощей и фруктов / молочных / замороженных / хлебных продуктов.\n\nAstă-seară — сегодня вечером (în seara zilei de azi), astă-noapte, astă-dimineață. Пишутся через дефис, а в начале предложения после них ставим запятую: Astă-seară, eu …\n\nDestul — достаточно; меняется как прилагательное: destul suc, destulă smântână, destui castraveți, destule roșii. А «destul de» + прилагательное: roșiile sunt destul de proaspete (proaspăt / proaspătă / proaspeți / proaspete), gustos, scump, ieftin. Вопрос «ce fel de?» (какой?): lapte proaspăt, pâine neagră.",
         "examples": [
@@ -1790,11 +1800,12 @@
          "a produce, producător, produse; floare, florar, a înflori.",
          "Diferența de preț este de 4 lei."
         ],
-        "emoji": "🛒"
+        "emoji": "🛒",
+        "orig": "Facem cumpărături"
        },
        {
         "id": "l-ro-p061",
-        "title": "Cumpărăturile în familie (Покупки в семье)",
+        "title": "Покупки в семье",
         "pages": "с. 61–63",
         "explain": "Четыре рассказа о том, где члены семьи делают покупки. Bunica (бабушка) ходит на рынок каждую субботу в 7 утра, когда мало людей; покупает овощи для супа и салата и яблоки для пирога, потому что вечером придут внуки. Unchiul (дядя) ходит на рынок раз в неделю: там всё свежее, прямо от местных производителей — 1 kg de roșii, 1 kg de ardei, 2 kg de cartofi, 1 kg de struguri, а детям ещё prune și pere (сливы и груши).\n\nMătușa (тётя) не любит рынок — там очень людно; но сегодня ей нужны цветы на день рождения: на рынке ромашки (romanițe), гвоздики (garoafe), а она хочет розы (trandafiri). Verișorul (двоюродный брат) любит супермаркет: там всё в одном месте — молочные продукты (lactate), колбасы (mezeluri), овощи, фрукты, моющее средство, и часто бывают спецпредложения.\n\nОбращение (звательная форма): bunico, mătușo, unchiule, verișorule. Обращения выделяются запятыми: Bunico, unde mergi în fiecare sâmbătă? Ai cumpărat, unchiule, și mere?\n\nВ магазине. Продавец: Ce doriți? Cu ce vă pot ajuta? Doriți fructe de sezon? Totul este foarte proaspăt. Покупатель: Dați-mi, vă rog, 2 kg de mere. Aveți castraveți și ardei? Cât costă 1 kg de roșii? Doresc un buchet de trandafiri.\n\nВосхищение: Fantastic! Superb! Minunat! Extraordinar! Nemaipomenit! Uimitor! Excelent! Magnific! Felicitări! Например: «Mămico, echipa noastră a câștigat meciul! E nemaipomenit!»",
         "examples": [
@@ -1893,11 +1904,12 @@
          "Dați-mi, vă rog, 2 kg de cartofi.",
          "Pentru că este mai practic: totul este într-un loc (și deseori sunt oferte speciale)."
         ],
-        "emoji": "🧺"
+        "emoji": "🧺",
+        "orig": "Cumpărăturile în familie"
        },
        {
         "id": "l-ro-p063",
-        "title": "Substantivul. Genul și numărul (Существительное. Род и число)",
+        "title": "Существительное. Род и число",
         "pages": "с. 63–65",
         "explain": "Род существительных проверяем словами один / два:\n• masculin (мужской): un — doi (un cartof — doi cartofi);\n• feminin (женский): o — două (o banană — două banane);\n• neutru (средний): un — două (un măr — două mere).\nСредний род в единственном числе ведёт себя как мужской (un), а во множественном — как женский (două).\n\nМножественное число (numărul substantivelor):\n• M → -i: un leu — doi lei, un ardei — doi ardei, un pantof — doi pantofi, un biscuit — doi biscuiți, un pieton — doi pietoni, un verișor — doi verișori.\n• F → -e, -i, -le: o caisă — două caise, o cană — două căni, o floare — două flori, o carte — două cărți, o lalea — două lalele, o cafea — două cafele.\n• N → -uri, -e, -i: un suc — două sucuri, un suvenir — două suveniruri, un buchet — două buchete, un măr — două mere, un fotoliu — două fotolii.\n\nКак спросить цену: Cât costă 1 kg de bomboane? — 1 kg de bomboane costă 50 de lei. (Сколько стоит 1 кг конфет? — 1 кг конфет стоит 50 леев.)",
         "examples": [
@@ -2007,11 +2019,12 @@
          "-uri, -e, -i (sucuri, mere, fotolii).",
          "Cât costă 1 kg de pere? 1 kg de pere costă 25 de lei."
         ],
-        "emoji": "⚖️"
+        "emoji": "⚖️",
+        "orig": "Substantivul. Genul și numărul"
        },
        {
         "id": "l-ro-p065",
-        "title": "Consumăm fructe și legume (Едим фрукты и овощи)",
+        "title": "Едим фрукты и овощи",
         "pages": "с. 65–68",
         "explain": "Девиз: «Cheia sănătății este respectarea regulii: consumă zilnic câte cinci fructe și legume» (Ключ к здоровью — правило: ешь каждый день по пять фруктов и овощей). Стихи «Mulțumim» (Ianoș Țurcanu) — осень принесла в дар фрукты, и «Cântecul legumelor» (Anca Ciobanu): «Vitaminele, măi frate, / Ne dau multă sănătate!»\n\nÎmi place / îmi plac (мне нравится / нравятся): с единственным числом — place, с множественным — plac.\n(Mie) îmi, (Ție) îți, (Lui) îi, (Ei) îi, (Nouă) ne, (Vouă) vă, (Lor) le + place para, mărul, ardeiul, strugurele;\n… + plac perele, merele, ardeii, strugurii, castraveții.\n\nСлова из загадок об овощах: Eu cresc în pământ (расту в земле), am formă alungită / rotundă (продолговатая / круглая форма), sunt crocant (хрустящий), conțin vitamina A (содержу витамин А), întăresc sistemul imunitar / oasele / sistemul digestiv (укрепляю иммунитет / кости / пищеварительную систему). Piramida alimentației — пирамида питания.\n\nСинонимы: prețios = valoros = important (ценный, важный), numeros = mare (многочисленный), curajos = viteaz (смелый, храбрый), puteri = forțe (силы), armată = oaste (войско). Женский род: prețios — prețioasă, valoros — valoroasă, numeros — numeroasă, curajos — curajoasă. Семьи слов: număr, a număra, numeros; preț, a prețui, prețios; oaste, ostaș; a apăra, apărători; a produce, producător, produs.\n\nПриставка re- показывает, что действие повторяется: a începe → a reîncepe, a scrie → a rescrie, a citi → a reciti, a deschide → a redeschide, a programa → a reprograma. Новые слова: cârd — стая, a înconjura — окружить, ostaș — воин, cioc — клюв, barză (cocostârc) — аист, struguri — виноград, boabe de struguri — виноградины.",
         "examples": [
@@ -2132,11 +2145,12 @@
          "a reciti — перечитать, a rescrie — переписать.",
          "viteaz = curajos; oaste = armată; forțe = puteri."
         ],
-        "emoji": "🥦"
+        "emoji": "🥦",
+        "orig": "Consumăm fructe și legume"
        },
        {
         "id": "l-ro-p069",
-        "title": "Strugurii salvatori (Спасительный виноград)",
+        "title": "Спасительный виноград",
         "pages": "с. 69–70",
         "explain": "Легенда: во времена Штефана Великого (Ștefan cel Mare) многочисленное войско татар окружило Сорокскую крепость (Cetatea Soroca). После многих дней боёв у защитников закончились продукты. Без еды и воды воины с каждым днём теряли силы и надежду.\n\nНо однажды утром над крепостью появилась стая белых аистов (un cârd de berze albe). В клювах они несли виноград и бросали его во двор крепости. Виноградины дали силы защитникам, а ценная помощь птиц подняла дух воинов. Молдавские храбрецы снова начали бой и победили татар. С тех пор, в знак благодарности, белый аист с гроздью винограда в клюве стал одним из символов Молдовы.\n\nСловарик: hrană — пища, pe zi ce trecea — с каждым днём, spirit — дух, a învinge — победить, semn de recunoștință — знак благодарности, a înconjura — окружить, apărători — защитники, viteji — храбрецы, a reîncepe — возобновить.\n\nЧем полезен виноград (с. 70): sunt o sursă importantă de energie (важный источник энергии); îmbunătățesc memoria și atenția (улучшают память и внимание); ridică spiritul (поднимают дух); întăresc sistemul imunitar (укрепляют иммунитет); protejează organismul de boli de inimă (защищают от болезней сердца); conțin multe minerale pentru oase (содержат минералы для костей).",
         "examples": [
@@ -2239,11 +2253,12 @@
          "Barza albă cu un strugure în cioc.",
          "знак благодарности, победить, пища."
         ],
-        "emoji": "🍇"
+        "emoji": "🍇",
+        "orig": "Strugurii salvatori"
        },
        {
         "id": "l-ro-p070",
-        "title": "Substantivul. Genul și numărul (Существительное. Род и число: фрукты и деревья)",
+        "title": "Существительное. Род и число: фрукты и деревья",
         "pages": "с. 70–71",
         "explain": "Повторяем род на фруктах:\n• Un — doi (м.р.): strugure — struguri, pepene verde — pepeni verzi.\n• O — două (ж.р.): piersică — piersici, pară — pere, prună — prune.\n• Un — două (ср.р.): măr — mere, kiwi — kiwi.\n\nНО (DAR): названия деревьев — мужского рода! Un piersic — doi piersici (персиковые деревья), un păr — doi peri (груши-деревья), un prun — doi pruni (сливы-деревья). Так же: un măr (яблоня) — doi meri, un cais — doi caiși, un gutui — doi gutui, un vișin — doi vișini, un cireș — doi cireși.\n\nПоэтому важно различать: mere — яблоки (фрукты), meri — яблони; pere — груши (фрукты), peri — грушевые деревья; prune — сливы, pruni — сливовые деревья; cireșe — черешни (ягоды), cireși — деревья; vișine — вишни (ягоды), vișini — деревья; caise — абрикосы, caiși — абрикосовые деревья.\n\nСтихотворение «Mărul» (Elena Bejenaru) с прилагательными: rotunjor (кругленький), roșu, verde, gălbior (жёлтенький), parfumat (душистый), gustos (вкусный), sănătos. «Cei mai buni doctori» (лучшие врачи): apa, somnul, sportul, natura, soarele, fructele, legumele, hrana sănătoasă.",
         "examples": [
@@ -2350,11 +2365,12 @@
          "Pomi: meri, peri, cireși; fructe: caise, prune.",
          "Prunul a înflorit în aprilie."
         ],
-        "emoji": "🌳"
+        "emoji": "🌳",
+        "orig": "Substantivul. Genul și numărul"
        },
        {
         "id": "l-ro-p072",
-        "title": "Evaluare. Test de cunoștințe și capacități (Оценивание. Тест знаний и умений)",
+        "title": "Оценивание. Тест знаний и умений",
         "pages": "с. 72",
         "explain": "Итоговый тест модуля «Copilul în societate». Задания: 1) переписать текст, поставив глаголы в настоящее время (a ști, a fi, a face, a se opri, a se asigura, a veni, a păși, a se uita, a merge) — текст о том, как Сергей правильно переходит улицу без светофора; 2) подобрать эмоции к смайликам (teamă, amuzament, tristețe, încântare, furie, uimire); 3) написать другу SMS-приглашение в гости по структуре (introducere — cuprins — încheiere).\n\nДальше — рецепт «Prăjitură cu struguri» (пирог с виноградом): нужно ответить пятью предложениями, что сделала мама (в perfectul compus: Mama a pus cuptorul la 180°C…), и выразить восхищение двумя предложениями (Fantastic! Superb! Nemaipomenit!…). Слова рецепта: ouă — яйца, zahăr — сахар, făină — мука, ulei — масло, coajă de lămâie — лимонная цедра, albușuri — белки, gălbenușuri — желтки, cuptor — духовка, a coace — печь.\n\nПоследнее задание — закончить совет доктора: «Pentru o viață sănătoasă, consumați zilnic 5 fructe și legume, pentru că / fiindcă / deoarece / căci …» (все четыре слова значат «потому что»).\n\nПовтори перед тестом: настоящее время (с. 51), возвратные глаголы mă, te, se, ne, vă, se (с. 57), perfectul compus (с. 42), части SMS (с. 56), выражение восхищения (с. 63).",
         "examples": [
@@ -2455,9 +2471,11 @@
          "Mama a pus strugurii deasupra și a copt prăjitura.",
          "Например: …căci ele ne dau energie și ne ajută să creștem sănătoși."
         ],
-        "emoji": "🏁"
+        "emoji": "🏁",
+        "orig": "Evaluare. Test de cunoștințe și capacități"
        }
-      ]
+      ],
+      "orig": "Copilul în societate"
      }
     ]
    }
@@ -3371,12 +3389,12 @@
     "book": "Limba și literatura română, alolingvi, 3 класс (2020)",
     "units": [
      {
-      "title": "Toamna (Осень) — модуль «Copilul și natura» (Ребёнок и природа)",
+      "title": "Осень (модуль «Ребёнок и природа»)",
       "note": "Тема «Toamna» — часть модуля «Copilul și natura» (с. 65–120); взят раздел «Toamna» по оглавлению (с. 77–91), т.к. он заканчивается своей самопроверкой и итоговой проверкой. Смещение: индекс PDF (с 0) = печатная страница + 1. Д/з 01.12: с. 86, упр. 1–2 (урок «Păsările călătoare»). Сомнения: в словаре с. 81 нет перевода к nori, udă, grâu, plouă — переводы (тучи, поливает, пшеница, идёт дождь) добавлены от себя. На карте с. 86 стрелка скворцов ведёт в Индию, а в тексте с. 84 сказано, что скворцы зимуют на юге Италии — в уроках использовано то, что написано на каждой странице. Факт «ворона живёт 200 лет» (с. 85) взят из учебника как есть. Направления на карте (жаворонок, аист, кукушка → Африка; ласточка, соловей → Франция) прочитаны по стрелкам рисунка.",
       "lessons": [
        {
         "id": "a-ro-p077",
-        "title": "Semnele toamnei (Приметы осени)",
+        "title": "Приметы осени",
         "pages": "с. 77–80",
         "explain": "Эта тема про осень. В учебнике есть рассказ: пришла богатая осень — «A venit toamna bogată». Осенние месяцы: septembrie (сентябрь), octombrie (октябрь), noiembrie (ноябрь). Листья становятся разноцветными: galbene (жёлтые), roșii (красные), aurii (золотистые). Осенью созревают фрукты, овощи и виноград.\n\nНовые слова: toamnă — осень, frunze — листья, pomi — фруктовые деревья, multicolore — разноцветные, struguri — виноград, recoltă — урожай, a aștepta (așteaptă) — ждать (ждут), a împărți (împarte) — раздавать (раздаёт), zână — фея, darnică — щедрая. Осень в тексте сравнивают с щедрой феей: «Ea e ca o zână darnică».\n\nСравни: по-румынски dar — подарок (как русское «дар»), a dărui — дарить.\n\nГлавная грамматика — глагол a plăcea (нравиться). Кому нравится, говорим так: mie îmi (мне), ție îți (тебе), lui/ei îi (ему/ей), nouă ne (нам), vouă vă (вам), lor le (им). Если нравится одна вещь — place, если много вещей — plac: «Mie îmi place mărul» (мне нравится яблоко), «Mie îmi plac merele» (мне нравятся яблоки). Отрицание коротко: nu-mi place (мне не нравится), nu-ți place (тебе не нравится).\n\nЕщё в теме: одно — много. un măr — mere (яблоко — яблоки), o pară — pere (груша — груши).",
         "examples": [
@@ -3492,11 +3510,12 @@
          "1 — в (zână — фея), 2 — г (darnică — щедрая), 3 — б (struguri — виноград), 4 — а (frunze — листья).",
          "Toamna, frunzele sunt multicolore: galbene, roșii, aurii. (Осенью листья разноцветные: жёлтые, красные, золотистые.)"
         ],
-        "emoji": "🍂"
+        "emoji": "🍂",
+        "orig": "Semnele toamnei"
        },
        {
         "id": "a-ro-p081",
-        "title": "Cum e vremea? (Какая погода?)",
+        "title": "Какая погода?",
         "pages": "с. 81–83",
         "explain": "Эта тема про погоду в конце осени. В тексте учебника: в конце осени холодно, природа хмурая, тучи закрывают небо, утром туман, дует ветер, листья опали, в ноябре много дождей. Дождь поливает уставшую землю.\n\nНовые слова: la sfârșit — в конце, nor — туча, nori — тучи, a acoperi (acoperă) — покрывать (покрывают), înnorat — облачный, пасмурный, ceață — туман, bate vântul — дует ветер, plouă — идёт дождь, ploaie — дождь, a uda (udă) — поливать, мочить (поливает), obosit — уставший, rece — холодно, natură — природа, posomorât — хмурый, ploios — дождливый, senin — ясный.\n\nЗапомни: сегодня — «azi plouă» (идёт дождь), вчера — «ieri a plouat» (шёл дождь). Слово nouă имеет два значения: «девять» (nouă) и «новая» (rochie nouă — новое платье, lună nouă — новая луна), а ещё «нам» (Dar nouă?! — А нам?!).\n\nГрамматика — глагол a face (делать): eu fac, tu faci, el/ea face, noi facem, voi faceți, ei/ele fac. Чтобы спросить, что делают тучи или дождь: «Ce fac norii?» — «Norii acoperă cerul». «Ce face ploaia?» — «Ploaia udă pământul».",
         "examples": [
@@ -3609,11 +3628,12 @@
          "1 — в (ceață — туман), 2 — а (nori — тучи), 3 — г (înnorat — пасмурный), 4 — б (rece — холодно).",
          "În noiembrie plouă mult. (В ноябре много дождей.)"
         ],
-        "emoji": "🌧️"
+        "emoji": "🌧️",
+        "orig": "Cum e vremea?"
        },
        {
         "id": "a-ro-p084",
-        "title": "Despre păsări (О птицах)",
+        "title": "О птицах",
         "pages": "с. 84–85",
         "explain": "Эта тема про птиц. Названия птиц: ciocănitoare — дятел, porumbel — голубь, cioară — ворона, pițigoi — синица, vrabie — воробей, graur — скворец, ciocârlie — жаворонок, cuc — кукушка, cocostârc — аист, rândunică — ласточка, cocor — журавль. Ещё слова: a ciripi — чирикать, cioc — клюв, cuib — гнездо, pene / penaj — перья, оперение.\n\nИнтересное из учебника: «Ciocănitoarea este medicul pădurii» — дятел — лесной доктор. «Vrabia sare în două picioare» — воробей прыгает на двух ногах. «Pițigoiul are pene verzi, galbene, negre, albe» — у синицы зелёные, жёлтые, чёрные и белые перья. Слово ciocănitoare похоже на ciocan (молоток) и на звук «cioc! cioc!» — дятел стучит.\n\nВ тексте «Graurii» (Скворцы): скворцы зимуют на юге Италии (iarnă — зима, iernează — зимует), прилетают к нам в конце февраля, едят червей и насекомых и улетают в тёплые края в октябре.\n\nГде птицы строят гнёзда: «Rândunica își face cuibul lângă casă» — ласточка вьёт гнездо возле дома; в дереве (în copac); в дупле (în scorbură) — как дятел.\n\nЧисла из учебника: o sută — două sute (сто — двести), o mie — două mii (тысяча — две тысячи), un milion — două milioane (миллион — два миллиона). Например: «Cioara trăiește 200 de ani» — ворона живёт 200 лет (так написано в учебнике).",
         "examples": [
@@ -3724,11 +3744,12 @@
          "Ciocănitoarea este medicul pădurii.",
          "Vrabia. (Воробей — «Vrabia sare în două picioare».)"
         ],
-        "emoji": "🐦"
+        "emoji": "🐦",
+        "orig": "Despre păsări"
        },
        {
         "id": "a-ro-p086",
-        "title": "Păsările călătoare (Перелётные птицы)",
+        "title": "Перелётные птицы",
         "pages": "с. 86–89",
         "explain": "Эта тема про перелётных птиц — тех, кто осенью улетает в тёплые страны, а весной возвращается. На карте в учебнике показано, куда они летят: в Африку (Africa), во Францию (Franța), в Индию (India).\n\nСловарик со с. 86: cioc — клюв, a ciripi — чирикать, ciocârlie — жаворонок, cocor — журавль, privighetoare — соловей, pupăză — удод, rândunică — ласточка, graur — скворец, a cânta — петь. Ещё: cocostârc — аист, cuc — кукушка, pasăre călătoare — перелётная птица.\n\nЧто рассказывает учебник о каждой птице: «Rândunica are coada ca o foarfecă» — у ласточки хвост как ножницы. «Cocostârcul are picioarele lungi» — у аиста длинные ноги. «Privighetoarea cântă cel mai frumos» — соловей поёт красивее всех. «Cucul nu are familie» — у кукушки нет семьи. «Cocorii aduc primăvara» — журавли приносят весну. «Pupăza este ceasornicul pădurii» — удод — лесные часы. «Graurii cântă și pe timp posomorât» — скворцы поют и в хмурую погоду. «Ciocârlia zboară în înaltul cerului» — жаворонок летает высоко в небе.\n\nГрамматика. Куда улетает птица: pleacă / zboară / se duc + în + страна: «Ciocârlia pleacă în Africa». Глагол a-și face (делать себе, строить): eu îmi fac, tu îți faci, el/ea își face, noi ne facem, voi vă faceți, ei/ele își fac — «Rândunica își face cuibul lângă casă». Глагол a se întoarce (возвращаться): eu mă întorc, tu te întorci, el/ea se întoarce, noi ne întoarcem, voi vă întoarceți, ei/ele se întorc.",
         "examples": [
@@ -3855,11 +3876,12 @@
          "Rândunica pleacă în Franța. (Ласточка улетает во Францию.)",
          "Например (как в учебнике): Privighetoarea este o pasăre călătoare. E mică. Are penele de culoare cenușie. Cântă cel mai frumos. (Соловей — перелётная птица. Он маленький. У него серые перья. Поёт красивее всех.)"
         ],
-        "emoji": "🕊️"
+        "emoji": "🕊️",
+        "orig": "Păsările călătoare"
        },
        {
         "id": "a-ro-p090",
-        "title": "Autoevaluare. Evaluare sumativă (Самопроверка. Итоговая проверка)",
+        "title": "Самопроверка. Итоговая проверка",
         "pages": "с. 90–91",
         "explain": "Это повторение всей темы «Осень». На с. 90 — список того, что ты должна уметь: использовать новые слова, читать правильно, задавать вопросы и отвечать, описывать осеннюю природу и погоду, описывать знакомую птицу, говорить, нравится тебе что-то или нет.\n\nНа с. 91 — итоговая проверка. Там нужно: закончить предложения про осень (листья, фрукты, погода); превратить предложения с a plăcea в отрицательные и обратно; вставить правильные формы a plăcea; написать 3–4 предложения про осень — про листья, погоду, людей.\n\nВспомни главное: «Mie îmi place toamna» → отрицание «Mie nu-mi place toamna». «Fratelui meu îi plac strugurii» → «Fratelui meu nu-i plac strugurii». Одна вещь — place, много — plac.",
         "examples": [
@@ -3940,9 +3962,11 @@
          "a) plac — Nouă ne plac zilele de odihnă. b) place — Bunicului meu îi place pădurea.",
          "Например: Toamna frunzele sunt galbene și roșii. Timpul este ploios și rece. Oamenii așteaptă toamna cu bucurie. (Осенью листья жёлтые и красные. Погода дождливая и холодная. Люди ждут осень с радостью.)"
         ],
-        "emoji": "⭐"
+        "emoji": "⭐",
+        "orig": "Autoevaluare. Evaluare sumativă"
        }
-      ]
+      ],
+      "orig": "Toamna · Copilul și natura"
      }
     ]
    }
