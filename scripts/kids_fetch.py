@@ -172,7 +172,13 @@ def merge(old: dict, new: dict) -> dict:
     seen = {(g["date"], g["subject"], g["grade"]) for g in new["grades"]}
     grades = new["grades"] + [g for g in old.get("grades", []) if (g["date"], g["subject"], g["grade"]) not in seen]
     grades.sort(key=lambda g: g["date"], reverse=True)
-    return {**new, "homework": dict(sorted(hw.items())), "grades": grades[:KEEP_GRADES]}
+    out = {**new, "homework": dict(sorted(hw.items())), "grades": grades[:KEEP_GRADES]}
+    # задания, переписанные из бумажного дневника учителя: на сайте их нет или там ошибка;
+    # для своего дня они важнее сайта, скрипт их только хранит (старше KEEP_DAYS — убирает)
+    teacher = {d: t for d, t in (old.get("teacher") or {}).items() if d >= cutoff}
+    if teacher:
+        out["teacher"] = teacher
+    return out
 
 
 def main():

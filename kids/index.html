@@ -58,6 +58,7 @@ header.top .upd{color:var(--muted);font-size:14px}
 .day{margin:0 0 18px}
 .day h3{margin:0 0 8px;font-size:17px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
 .day h3 .prog{font-size:14px;color:var(--muted);font-weight:600}
+.day h3 .src{font-size:12px;font-weight:700;color:var(--c);background:var(--soft);border-radius:8px;padding:1px 8px;vertical-align:middle}
 .task{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;cursor:pointer;transition:background .15s}
 .task:hover{background:#F6F8FB}
 .task input{appearance:none;flex:0 0 24px;height:24px;border:2px solid var(--c);border-radius:7px;margin:1px 0 0;cursor:pointer;display:grid;place-items:center;background:#fff}
@@ -309,22 +310,29 @@ const subjRu = name => {
 };
 
 /* Домашка */
+// Задания по дням: с сайта, но если учитель прислал свой дневник на этот день — берём его
+function hwOf(k){
+  const kid = D.kids[k], out = { ...(kid.homework || {}) };
+  Object.entries(kid.teacher || {}).forEach(([d, t]) => { out[d] = t; });
+  return out;
+}
+const fromTeacher = (k, d) => !!(D.kids[k].teacher || {})[d];
 const hwKey = (k, d, i, t) => `${k}|${d}|${i}|${t.subject}|${t.task}`.slice(0, 300);
 function openTasks(k){
   const t = todayIso(); let n = 0;
-  Object.entries(D.kids[k].homework || {}).forEach(([d, tasks]) => { if (d >= t) tasks.forEach((x, i) => { if (!S.hw[hwKey(k, d, i, x)]) n++; }); });
+  Object.entries(hwOf(k)).forEach(([d, tasks]) => { if (d >= t) tasks.forEach((x, i) => { if (!S.hw[hwKey(k, d, i, x)]) n++; }); });
   return n;
 }
 function dayHtml(k, d, tasks){
   const done = tasks.filter((x, i) => S.hw[hwKey(k, d, i, x)]).length;
-  return `<div class="day"><h3><span>${esc(dayLabel(d))}</span><span class="prog">${done} из ${tasks.length}</span></h3>
+  return `<div class="day"><h3><span>${esc(dayLabel(d))}${fromTeacher(k, d) ? ` <span class="src">по дневнику учителя</span>` : ""}</span><span class="prog">${done} из ${tasks.length}</span></h3>
     ${done === tasks.length && tasks.length ? `<div class="alldone">Всё сделано — молодец!</div>` : ""}
     ${tasks.map((x, i) => { const key = hwKey(k, d, i, x), on = !!S.hw[key];
       return `<label class="task ${on ? "done" : ""}"><input type="checkbox" data-key="${esc(key)}" ${on ? "checked" : ""}>
         <span><span class="subj" title="${esc(x.subject)}">${esc(subjRu(x.subject))}</span><br><span class="txt">${esc(x.task)}</span></span></label>`; }).join("")}</div>`;
 }
 function renderHomework(k){
-  const hw = D.kids[k].homework || {}, t = todayIso();
+  const hw = hwOf(k), t = todayIso();
   const days = Object.keys(hw).sort();
   const coming = days.filter(d => d >= t), past = days.filter(d => d < t).reverse();
   const p = $("#panel-" + k);
