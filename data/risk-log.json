@@ -5958,5 +5958,66 @@
     },
     "overall_score": 0.4,
     "day_summary": "Есть сигналы по: Пограничная/авиационная обстановка. Общий индекс: 0.4."
+  },
+  {
+    "date": "2026-12-01",
+    "factors": {
+      "transnistria_military": {
+        "score": 1,
+        "reasoning": "Найдено 1 новых релевантных статей, сработавшие термины: учения. Взвешенный балл за сегодня: 1.2.",
+        "sources": [
+          {
+            "title": "(ФОТО) В Молдове проходят военные учения со стрельбой из систем ATMOS",
+            "url": "https://newsmaker.md/ru/foto-v-moldove-prohodyat-voennye-ucheniya-so-strelboi-iz-sistem-atmos"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 1,
+        "days_since_last_signal": 0
+      },
+      "russian_rhetoric": {
+        "score": 0,
+        "reasoning": "Нет новых данных 5 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 5
+      },
+      "border_aviation": {
+        "score": 3,
+        "reasoning": "Найдено 2 новых релевантных статей, сработавшие термины: dronă, spațiul aerian. Взвешенный балл за сегодня: 9.0.",
+        "sources": [
+          {
+            "title": "Informează!",
+            "url": "https://www.army.md/index.php/ro/comunicate-de-presa/informeaza-44"
+          },
+          {
+            "title": "Germania sprijină dezvoltarea apărării antiaeriene a Republicii Moldova...",
+            "url": "https://www.army.md/index.php/ro/comunicate-de-presa/germania-sprijina-dezvoltarea-apararii-antiaeriene-republicii-moldova"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 3,
+        "days_since_last_signal": 0
+      },
+      "economic": {
+        "score": 0,
+        "reasoning": "Нет новых данных 8 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 8
+      },
+      "travel_advisories": {
+        "score": 0,
+        "reasoning": "Нет новых данных 34 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 3,
+        "days_since_last_signal": 34
+      }
+    },
+    "overall_score": 0.8,
+    "day_summary": "Есть сигналы по: Военная активность в Приднестровье, Пограничная/авиационная обстановка. Общий индекс: 0.8."
   }
 ]
