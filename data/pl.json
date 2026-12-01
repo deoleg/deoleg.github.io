@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:39:44.294929+02:00",
+  "updatedAt": "2026-12-02T01:34:10.959779+02:00",
   "season": "English Premier League Season 2026/2027",
   "standings": [
     {
@@ -212,6 +212,22 @@
     },
     {
       "position": 14,
+      "team": "Coventry City",
+      "shortName": "Coventry",
+      "abbr": "COV",
+      "crest": "t9",
+      "played": 13,
+      "won": 5,
+      "drawn": 0,
+      "lost": 8,
+      "gf": 15,
+      "ga": 24,
+      "gd": -9,
+      "points": 15,
+      "qualification": null
+    },
+    {
+      "position": 15,
       "team": "Nottingham Forest",
       "shortName": "Nott'm Forest",
       "abbr": "NFO",
@@ -227,34 +243,18 @@
       "qualification": null
     },
     {
-      "position": 15,
+      "position": 16,
       "team": "Ipswich Town",
       "shortName": "Ipswich",
       "abbr": "IPS",
       "crest": "t40",
-      "played": 12,
+      "played": 13,
       "won": 3,
       "drawn": 3,
-      "lost": 6,
+      "lost": 7,
       "gf": 17,
-      "ga": 24,
-      "gd": -7,
-      "points": 12,
-      "qualification": null
-    },
-    {
-      "position": 16,
-      "team": "Coventry City",
-      "shortName": "Coventry",
-      "abbr": "COV",
-      "crest": "t9",
-      "played": 12,
-      "won": 4,
-      "drawn": 0,
-      "lost": 8,
-      "gf": 13,
-      "ga": 24,
-      "gd": -11,
+      "ga": 26,
+      "gd": -9,
       "points": 12,
       "qualification": null
     },
@@ -324,17 +324,6 @@
     }
   ],
   "fixtures": [
-    {
-      "gameweek": 13.0,
-      "kickoff": "2026-12-01T22:00:00+02:00",
-      "kickoffLabel": "Вт, 1 декабря, 22:00",
-      "home": "Coventry City",
-      "homeCrest": "t9",
-      "away": "Ipswich Town",
-      "awayCrest": "t40",
-      "ground": "Coventry Building Society Arena",
-      "status": "U"
-    },
     {
       "gameweek": 13.0,
       "kickoff": "2026-12-02T21:30:00+02:00",
