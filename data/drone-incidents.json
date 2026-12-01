@@ -5334,6 +5334,22 @@
     "detected_at": "2026-11-30T07:00:53.992227+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "Informează!",
+    "url": "https://www.army.md/index.php/ro/comunicate-de-presa/informeaza-44",
+    "excerpt": "În contextul atacurilor masive ale Federației Ruse asupra Ucrainei, Centrul Operații Aeriene al Armatei Naționale informează despre un zbor neautorizat în spațiul aerian național, la ora 14:58, în proximitatea localității Crocmaz, raionul Ștefan Vodă. La ora 15:00, aparatul de zbor fără pilot a pără",
+    "confidence": "high",
+    "detected_at": "2026-12-01T07:00:53.613799+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Germania sprijină dezvoltarea apărării antiaeriene a Republicii Moldova...",
+    "url": "https://www.army.md/index.php/ro/comunicate-de-presa/germania-sprijina-dezvoltarea-apararii-antiaeriene-republicii-moldova",
+    "excerpt": "Republica Moldova și Republica Federală Germania au semnat o scrisoare de intenție cu privire la implementarea proiectului ce vizează dotarea Armatei Naționale cu capabilități anti-dronă de ultimă generație. După ce la începutul acestei săptămâni, Președinta Republicii Moldova, Maia Sandu, a avut di",
+    "confidence": "high",
+    "detected_at": "2026-12-01T07:00:53.613799+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
