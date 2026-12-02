@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Тайный Санта</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fbf6ee;
+      --paper: #ffffff;
+      --ink: #2b211c;
+      --muted: #7a6b60;
+      --line: #eadfce;
+      --red: #b3262e;
+      --red-dark: #8f1d24;
+      --green: #1f5c3f;
+      --green-soft: #e6f0ea;
+      --gold: #c99a3b;
+      --gold-soft: #f8eed8;
+      --radius: 18px;
+      --shadow: 0 1px 2px rgba(60, 30, 10, .05), 0 8px 28px rgba(60, 30, 10, .07);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.55 Manrope, system-ui, sans-serif;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    /* Гирлянда-полоска сверху */
+    body::before {
+      content: ""; position: fixed; inset: 0 0 auto 0; height: 6px; z-index: 5;
+      background: repeating-linear-gradient(90deg, var(--red) 0 28px, var(--gold) 28px 56px, var(--green) 56px 84px);
+    }
+    .snow { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+    .snow i {
+      position: absolute; top: -12px; color: #d9cbb4; font-style: normal;
+      animation: fall linear infinite;
+    }
+    @keyframes fall { to { transform: translateY(110vh) rotate(240deg); } }
+    @media (prefers-reduced-motion: reduce) { .snow { display: none; } }
+
+    main { position: relative; z-index: 1; max-width: 640px; margin: 0 auto; padding: 48px 16px 64px; }
+    header { text-align: center; margin-bottom: 28px; }
+    .tree { font-size: 44px; line-height: 1; }
+    h1 {
+      font-family: Lora, Georgia, serif; font-weight: 700; color: var(--red);
+      font-size: clamp(34px, 8vw, 46px); margin: 10px 0 4px; letter-spacing: -.01em;
+    }
+    .sub { color: var(--muted); margin: 0; }
+
+    .card {
+      background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+      box-shadow: var(--shadow); padding: 22px; margin-bottom: 18px;
+    }
+    .card h2 {
+      font-family: Lora, Georgia, serif; font-size: 21px; margin: 0 0 14px; color: var(--green);
+      display: flex; align-items: center; gap: 8px;
+    }
+    label { display: block; font-weight: 600; margin: 14px 0 6px; }
+    label small { font-weight: 500; color: var(--muted); }
+    textarea, input[type=password], input[type=text] {
+      width: 100%; font: inherit; color: inherit; background: #fffdf9;
+      border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px;
+      transition: border-color .15s, box-shadow .15s;
+    }
+    textarea { min-height: 96px; resize: vertical; }
+    textarea:focus, input:focus { outline: none; border-color: var(--green); box-shadow: 0 0 0 3px var(--green-soft); }
+
+    .btn {
+      appearance: none; border: 0; cursor: pointer; font: inherit; font-weight: 700;
+      background: var(--red); color: #fff; border-radius: 999px; padding: 12px 22px;
+      transition: background .15s, transform .1s;
+    }
+    .btn:hover { background: var(--red-dark); }
+    .btn:active { transform: scale(.98); }
+    .btn:disabled { background: #cdbfb3; cursor: not-allowed; }
+    .btn.green { background: var(--green); }
+    .btn.green:hover { background: #17482f; }
+    .link { background: none; border: 0; color: var(--muted); font: inherit; text-decoration: underline; cursor: pointer; padding: 0; }
+    .row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 16px; }
+    .status { color: var(--muted); font-size: 14px; }
+    .status.ok { color: var(--green); }
+    .status.err { color: var(--red); }
+
+    .names { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    @media (max-width: 420px) { .names { grid-template-columns: repeat(2, 1fr); } }
+    .name-btn {
+      font: inherit; font-weight: 600; cursor: pointer; padding: 12px 8px; border-radius: 12px;
+      border: 1px solid var(--line); background: #fffdf9; color: var(--ink);
+    }
+    .name-btn[aria-pressed=true] { border-color: var(--red); background: #fbecec; color: var(--red); }
+
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { padding: 6px 12px; border-radius: 999px; font-size: 14px; font-weight: 600; background: #f3ece2; color: var(--muted); }
+    .chip.done { background: var(--green-soft); color: var(--green); }
+
+    .budget { display: inline-flex; gap: 8px; align-items: center; background: var(--gold-soft); color: #7a5a17; border-radius: 999px; padding: 6px 14px; font-weight: 600; font-size: 14px; }
+
+    .reveal { border: 2px solid var(--gold); background: linear-gradient(180deg, #fffaf0, #fff); text-align: center; }
+    .reveal .who { font-family: Lora, Georgia, serif; font-size: clamp(32px, 9vw, 44px); color: var(--red); font-weight: 700; margin: 4px 0 16px; }
+    .wish { text-align: left; border-radius: 12px; padding: 12px 14px; margin-top: 10px; white-space: pre-wrap; }
+    .wish b { display: block; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 4px; }
+    .wish.yes { background: var(--green-soft); } .wish.yes b { color: var(--green); }
+    .wish.no { background: #fbecec; } .wish.no b { color: var(--red); }
+
+    .admin { border-style: dashed; }
+    .hello { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 0 4px 14px; }
+    .hello strong { font-family: Lora, Georgia, serif; font-size: 22px; }
+    .hint { color: var(--muted); font-size: 14px; margin: 6px 0 0; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="snow" aria-hidden="true" id="snow"></div>
+
+  <main>
+    <header>
+      <div class="tree" aria-hidden="true">🎄</div>
+      <h1>Тайный Санта</h1>
+      <p class="sub">Рождество 2026 · шесть друзей · один круг подарков</p>
+    </header>
+
+    <div id="notReady" class="card" hidden>
+      <h2>⏳ Страница настраивается</h2>
+      <p class="hint" style="margin:0">Скоро всё заработает — загляните чуть позже.</p>
+    </div>
+
+    <!-- Вход -->
+    <section id="login" class="card" hidden>
+      <h2>🔔 Кто ты?</h2>
+      <div class="names" id="nameList" role="group" aria-label="Выбери своё имя"></div>
+      <form id="loginForm">
+        <label for="pass">Пароль</label>
+        <input id="pass" type="password" autocomplete="current-password" required>
+        <div class="row">
+          <button class="btn" type="submit" id="loginBtn">Войти</button>
+          <span class="status" id="loginStatus"></span>
+        </div>
+      </form>
+    </section>
+
+    <!-- После входа -->
+    <section id="app" hidden>
+      <div class="hello">
+        <strong id="helloName"></strong>
+        <button class="link" id="logout" type="button">Выйти</button>
+      </div>
+
+      <div class="card reveal" id="reveal" hidden>
+        <h2 style="justify-content:center">🎁 Ты — Тайный Санта для</h2>
+        <div class="who" id="targetName"></div>
+        <div id="budgetReveal"></div>
+        <div class="wish yes"><b>Что дарить</b><span id="tGive"></span></div>
+        <div class="wish no"><b>Что НЕ дарить</b><span id="tAvoid"></span></div>
+        <p class="hint">Никому не говори! Получатель не знает, кто его Санта.</p>
+      </div>
+
+      <form class="card" id="wishForm">
+        <h2>✍️ Мои пожелания</h2>
+        <p class="hint" style="margin:0">Их увидит только твой Тайный Санта.</p>
+        <label for="give">Что дарить <small>— идеи, хобби, размеры</small></label>
+        <textarea id="give" maxlength="1000" placeholder="Например: книги, тёплые носки, хороший чай…"></textarea>
+        <label for="avoid">Что НЕ дарить</label>
+        <textarea id="avoid" maxlength="1000" placeholder="Например: сладкое, свечи, сувениры-пылесборники…"></textarea>
+        <div class="row">
+          <button class="btn green" type="submit" id="saveBtn">Сохранить</button>
+          <span class="status" id="saveStatus"></span>
+        </div>
+      </form>
+
+      <div class="card">
+        <h2>⭐ Кто уже заполнил</h2>
+        <div class="chips" id="filled"></div>
+        <p class="hint" id="drawInfo"></p>
+        <div id="budgetLine" style="margin-top:12px"></div>
+      </div>
+
+      <div class="card admin" id="admin" hidden>
+        <h2>🎅 Для организатора</h2>
+        <label for="budget">Бюджет подарка</label>
+        <div class="row" style="margin-top:0">
+          <input id="budget" type="text" maxlength="80" placeholder="Например: до 300 лей" style="flex:1;min-width:180px">
+          <button class="btn green" type="button" id="budgetBtn">Сохранить</button>
+        </div>
+        <div class="row">
+          <button class="btn" type="button" id="drawBtn">Провести жеребьёвку</button>
+          <span class="status" id="drawStatus"></span>
+        </div>
+        <p class="hint" id="drawHint">Все шестеро образуют один общий круг: каждый дарит следующему, последний — первому. Кто кому дарит, не увидит никто, даже организатор.</p>
+        <p class="hint" id="redoWrap" hidden><button class="link" type="button" id="redoBtn">Провести жеребьёвку заново</button></p>
+      </div>
+    </section>
+  </main>
+
+<script>
+const SCRIPT_URL = 'REPLACE_WITH_SANTA_SCRIPT_URL';
+const NAMES = ["Артем", "Женя", "Андрей", "Лиза", "Карина", "Олег"];
+const AUTH_KEY = "santa_auth_2026";
+
+const $ = s => document.querySelector(s);
+const store = {
+  get() { try { return JSON.parse(localStorage.getItem(AUTH_KEY)); } catch (e) { return null; } },
+  set(v) { try { v ? localStorage.setItem(AUTH_KEY, JSON.stringify(v)) : localStorage.removeItem(AUTH_KEY); } catch (e) {} }
+};
+let auth = store.get();
+let chosen = auth ? auth.name : null;
+let state = null;
+
+// Снег
+(function () {
+  const box = $("#snow"), n = window.innerWidth < 600 ? 18 : 34;
+  for (let i = 0; i < n; i++) {
+    const f = document.createElement("i");
+    f.textContent = Math.random() < .5 ? "❄" : "•";
+    f.style.left = Math.random() * 100 + "vw";
+    f.style.fontSize = (8 + Math.random() * 12) + "px";
+    f.style.opacity = .35 + Math.random() * .5;
+    f.style.animationDuration = (9 + Math.random() * 14) + "s";
+    f.style.animationDelay = (-Math.random() * 20) + "s";
+    box.appendChild(f);
+  }
+})();
+
+async function api(action, extra) {
+  const res = await fetch(SCRIPT_URL, {
+    method: "POST",
+    body: JSON.stringify(Object.assign({ action, name: auth.name, pass: auth.pass }, extra || {}))
+  });
+  const data = await res.json();
+  if (!data.ok) throw new Error(data.error || "error");
+  return data;
+}
+
+function setStatus(el, text, kind) {
+  el.textContent = text;
+  el.className = "status" + (kind ? " " + kind : "");
+}
+
+function renderNames() {
+  const box = $("#nameList");
+  box.innerHTML = "";
+  NAMES.forEach(n => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "name-btn"; b.textContent = n;
+    b.setAttribute("aria-pressed", String(n === chosen));
+    b.onclick = () => { chosen = n; renderNames(); $("#pass").focus(); };
+    box.appendChild(b);
+  });
+}
+
+function showLogin(msg) {
+  $("#app").hidden = true;
+  $("#login").hidden = false;
+  renderNames();
+  setStatus($("#loginStatus"), msg || "", msg ? "err" : "");
+}
+
+function render(s) {
+  state = s;
+  $("#login").hidden = true;
+  $("#app").hidden = false;
+  $("#helloName").textContent = "Привет, " + s.me + "!";
+
+  const g = $("#give"), a = $("#avoid");
+  if (document.activeElement !== g) g.value = s.mine.give || "";
+  if (document.activeElement !== a) a.value = s.mine.avoid || "";
+
+  const chips = $("#filled");
+  chips.innerHTML = "";
+  s.names.forEach(n => {
+    const c = document.createElement("span");
+    const done = s.filled.includes(n);
+    c.className = "chip" + (done ? " done" : "");
+    c.textContent = (done ? "✓ " : "… ") + n;
+    chips.appendChild(c);
+  });
+  const left = s.names.length - s.filled.length;
+  $("#drawInfo").textContent = s.drawn
+    ? "Жеребьёвка проведена. Пожелания можно дополнять — Санта увидит изменения."
+    : left ? `Ждём ещё ${left} из ${s.names.length}. Жеребьёвка — когда заполнят все.`
+           : "Все заполнили! Ждём жеребьёвку.";
+
+  const budgetHTML = s.budget ? `<span class="budget">💰 Бюджет: ${esc(s.budget)}</span>` : "";
+  $("#budgetLine").innerHTML = budgetHTML;
+  $("#budgetReveal").innerHTML = budgetHTML ? `<div style="margin:-6px 0 6px">${budgetHTML}</div>` : "";
+
+  $("#reveal").hidden = !s.drawn;
+  if (s.drawn) {
+    $("#targetName").textContent = s.target;
+    $("#tGive").textContent = s.targetWishes.give || "— пока не написал(а)";
+    $("#tAvoid").textContent = s.targetWishes.avoid || "— пока не написал(а)";
+  }
+
+  $("#admin").hidden = !s.admin;
+  if (s.admin) {
+    const bud = $("#budget");
+    if (document.activeElement !== bud) bud.value = s.budget || "";
+    $("#drawBtn").hidden = s.drawn;
+    $("#redoWrap").hidden = !s.drawn;
+    $("#drawHint").hidden = s.drawn;
+    if (s.drawn) setStatus($("#drawStatus"), "", "");
+  }
+}
+
+function esc(t) { const d = document.createElement("div"); d.textContent = t; return d.innerHTML; }
+
+async function refresh() {
+  try { render(await api("view")); }
+  catch (e) {
+    if (e.message === "auth") { store.set(null); auth = null; showLogin("Неверный пароль."); }
+    else showLogin("Не удалось связаться с сервером. Попробуй ещё раз.");
+  }
+}
+
+$("#loginForm").onsubmit = async e => {
+  e.preventDefault();
+  if (!chosen) return setStatus($("#loginStatus"), "Выбери своё имя.", "err");
+  const btn = $("#loginBtn");
+  btn.disabled = true; setStatus($("#loginStatus"), "Проверяем…");
+  auth = { name: chosen, pass: $("#pass").value.trim() };
+  try { const s = await api("view"); store.set(auth); $("#pass").value = ""; render(s); }
+  catch (err) {
+    auth = null;
+    setStatus($("#loginStatus"), err.message === "auth" ? "Неверный пароль." : "Сервер не отвечает, попробуй позже.", "err");
+  }
+  btn.disabled = false;
+};
+
+$("#wishForm").onsubmit = async e => {
+  e.preventDefault();
+  const btn = $("#saveBtn");
+  btn.disabled = true; setStatus($("#saveStatus"), "Сохраняем…");
+  try {
+    render(await api("save", { give: $("#give").value, avoid: $("#avoid").value }));
+    setStatus($("#saveStatus"), "Сохранено ✓", "ok");
+  } catch (err) { setStatus($("#saveStatus"), "Не сохранилось, попробуй ещё раз.", "err"); }
+  btn.disabled = false;
+};
+
+$("#budgetBtn").onclick = async () => {
+  try { render(await api("budget", { budget: $("#budget").value })); setStatus($("#drawStatus"), "Бюджет сохранён ✓", "ok"); }
+  catch (err) { setStatus($("#drawStatus"), "Не сохранилось.", "err"); }
+};
+
+async function doDraw(redo) {
+  const missing = state.names.filter(n => !state.filled.includes(n));
+  const q = redo
+    ? "Провести жеребьёвку заново? У всех поменяются получатели."
+    : missing.length ? `Ещё не заполнили: ${missing.join(", ")}. Всё равно провести жеребьёвку?`
+                     : "Провести жеребьёвку? Отменить её потом нельзя (только провести заново).";
+  if (!confirm(q)) return;
+  setStatus($("#drawStatus"), "Тянем жребий…");
+  try { render(await api("draw", { redo: !!redo })); window.scrollTo({ top: 0, behavior: "smooth" }); }
+  catch (err) { setStatus($("#drawStatus"), "Не получилось: " + err.message, "err"); }
+}
+$("#drawBtn").onclick = () => doDraw(false);
+$("#redoBtn").onclick = () => doDraw(true);
+
+$("#logout").onclick = () => { store.set(null); auth = null; chosen = null; showLogin(); };
+
+if (SCRIPT_URL.startsWith("REPLACE")) $("#notReady").hidden = false;
+else if (auth) refresh();
+else showLogin();
+</script>
+</body>
+</html>
