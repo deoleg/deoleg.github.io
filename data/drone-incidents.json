@@ -5350,6 +5350,38 @@
     "detected_at": "2026-12-01T07:00:53.613799+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "В Брянской области три человека погибли из-за удара дрона по машине09:05",
+    "url": "https://ria.ru/20261202/bryansk-2135387243.html",
+    "excerpt": "",
+    "confidence": "low",
+    "detected_at": "2026-12-02T07:00:53.060788+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Комбинированная ракетно-дроновая атака на Киев: 5 погибших и 37 раненых",
+    "url": "https://ipn.md/ru/kombinirovannaya-raketno-dronovaya-ataka-na-kiev-5-pogibshih-i-37-ranenyh/",
+    "excerpt": "Комбинированная ракетно-дроновая атака на Киев: 5 погибших и 37 раненых18:05",
+    "confidence": "low",
+    "detected_at": "2026-12-02T07:00:53.060788+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Посол Румынии: Молдове нужно расширить возможности по обнаружению дронов",
+    "url": "https://point.md/ru/novosti/obschestvo/posol-rumynii-moldove-nuzhno-rasshirit-vozmozhnosti-po-obnaruzheniiu-dronov/",
+    "excerpt": "Расширение возможностей по обнаружению и отслеживанию беспилотников, защита критической инфраструктуры и модернизация оборонного оборудован…",
+    "confidence": "medium",
+    "detected_at": "2026-12-02T07:00:53.060788+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Amenințări aeriene în creștere: în noiembrie, Republica Moldova a înregistra...",
+    "url": "https://www.army.md/ro/comunicate-de-presa/amenintari-aeriene-crestere-noiembrie-republica-moldova-inregistrat-cel-mai",
+    "excerpt": "Pe parcursul lunii noiembrie, Federația Rusă a continuat atacurile masive asupra Ucrainei, provocând distrugeri și victime în rândul populației civile și generând în continuare riscuri de securitate pentru Republica Moldova. Potrivit datelor Centrului Operații Aeriene al Armatei Naționale, în perioa",
+    "confidence": "high",
+    "detected_at": "2026-12-02T07:00:53.060788+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
