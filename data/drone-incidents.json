@@ -5382,6 +5382,30 @@
     "detected_at": "2026-12-02T07:00:53.060788+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "Носатый о предложении Усатого привлечь Румынию к сбиванию дронов: Звучит популистски",
+    "url": "https://point.md/ru/novosti/politika/nosatyi-o-predlozhenii-usatogo-privlech-rumyniiu-k-sbivaniiu-dronov-zvuchit-populistski/",
+    "excerpt": "Любая инициатива, касающаяся привлечения внешних партнеров к защите воздушного пространства Молдовы, должна основываться на тщательном анал…",
+    "confidence": "medium",
+    "detected_at": "2026-12-03T07:00:56.888991+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Ткачук: Российские дроны укрепляют имидж молдавской власти",
+    "url": "https://point.md/ru/novosti/politika/tkachuk-rossiiskie-drony-ukrepliaiut-imidzh-moldavskoi-vlasti/",
+    "excerpt": "Депутат Марк Ткачук прокомментировал инциденты с беспилотниками в воздушном пространстве Молдовы. Он заявил, что не располагает данными о п…",
+    "confidence": "high",
+    "detected_at": "2026-12-03T07:00:56.888991+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Рютте: НАТО учится у Украины бороться с российскими дронами",
+    "url": "https://point.md/ru/novosti/v-mire/riutte-nato-uchitsia-u-ukrainy-borot-sia-s-rossiiskimi-dronami/",
+    "excerpt": "НАТО учится у Украины противодействию российским дронам на фоне нарушений Россией воздушного пространства стран-членов.",
+    "confidence": "low",
+    "detected_at": "2026-12-03T07:00:56.888991+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
