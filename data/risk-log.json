@@ -6071,5 +6071,70 @@
     },
     "overall_score": 0.4,
     "day_summary": "Есть сигналы по: Пограничная/авиационная обстановка. Общий индекс: 0.4."
+  },
+  {
+    "date": "2026-12-03",
+    "factors": {
+      "transnistria_military": {
+        "score": 1,
+        "reasoning": "Найдено 2 новых релевантных статей, сработавшие термины: приднестровье. Взвешенный балл за сегодня: 2.0.",
+        "sources": [
+          {
+            "title": "В Приднестровье водитель получил пять штрафов за чужие нарушения ПДД",
+            "url": "https://point.md/ru/novosti/proisshestviya/v-pridnestrov-e-voditel-poluchil-piat-shtrafov-za-chuzhie-narusheniia-pdd/"
+          },
+          {
+            "title": "В Приднестровье водитель получил пять штрафов за чужие нарушения ПДД",
+            "url": "https://point.md/ru/novosti/proisshestviya/v-pridnestrov-e-voditel-poluchil-piat-shtrafov-za-chuzhie-narusheniia-pdd/"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 1,
+        "days_since_last_signal": 0
+      },
+      "russian_rhetoric": {
+        "score": 0,
+        "reasoning": "Нет новых данных 7 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 7
+      },
+      "border_aviation": {
+        "score": 1,
+        "reasoning": "Найдено 2 новых релевантных статей, сработавшие термины: дрон. Взвешенный балл за сегодня: 2.0.",
+        "sources": [
+          {
+            "title": "Носатый о предложении Усатого привлечь Румынию к сбиванию дронов: Звучит популистски",
+            "url": "https://point.md/ru/novosti/politika/nosatyi-o-predlozhenii-usatogo-privlech-rumyniiu-k-sbivaniiu-dronov-zvuchit-populistski/"
+          },
+          {
+            "title": "Ткачук: Российские дроны укрепляют имидж молдавской власти",
+            "url": "https://point.md/ru/novosti/politika/tkachuk-rossiiskie-drony-ukrepliaiut-imidzh-moldavskoi-vlasti/"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 1,
+        "days_since_last_signal": 0
+      },
+      "economic": {
+        "score": 0,
+        "reasoning": "Нет новых данных 10 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 10
+      },
+      "travel_advisories": {
+        "score": 0,
+        "reasoning": "Нет новых данных 36 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 3,
+        "days_since_last_signal": 36
+      }
+    },
+    "overall_score": 0.4,
+    "day_summary": "Есть сигналы по: Военная активность в Приднестровье, Пограничная/авиационная обстановка. Общий индекс: 0.4."
   }
 ]
