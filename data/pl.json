@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:46:39.261659+02:00",
+  "updatedAt": "2026-12-05T16:04:19.848206+02:00",
   "season": "English Premier League Season 2026/2027",
   "standings": [
     {
@@ -333,7 +333,7 @@
       "away": "Liverpool",
       "awayCrest": "t14",
       "ground": "Stamford Bridge",
-      "status": "U"
+      "status": "L"
     },
     {
       "gameweek": 14.0,
