@@ -6197,5 +6197,66 @@
     },
     "overall_score": 0.8,
     "day_summary": "Есть сигналы по: Официальная риторика РФ по Молдове, Пограничная/авиационная обстановка. Общий индекс: 0.8."
+  },
+  {
+    "date": "2026-12-05",
+    "factors": {
+      "transnistria_military": {
+        "score": 1,
+        "reasoning": "Найдено 2 новых релевантных статей, сработавшие термины: приднестровье, тирасполь. Взвешенный балл за сегодня: 2.2.",
+        "sources": [
+          {
+            "title": "Евросоюз не признает так называемые выборы в Приднестровье, намеченные на 13 декабря",
+            "url": "https://newsmaker.md/ru/evrosoyuz-ne-priznaet-tak-nazyvaemye-vybory-v-pridnestrove-namechennye-na-13-dekabrya"
+          },
+          {
+            "title": "Кишинев и Тирасполь возобновили очные встречи по правоохранительным вопросам",
+            "url": "https://point.md/ru/novosti/obschestvo/kishinev-i-tiraspol-vozobnovili-ochnye-vstrechi-po-pravookhranitel-nym-voprosam/"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 1,
+        "days_since_last_signal": 0
+      },
+      "russian_rhetoric": {
+        "score": 1,
+        "reasoning": "Нет новых данных 1 дн. подряд — значение пока держится (2 дн. без изменений перед началом затухания).",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 1
+      },
+      "border_aviation": {
+        "score": 1,
+        "reasoning": "Найдено 1 новых релевантных статей, сработавшие термины: дрон. Взвешенный балл за сегодня: 1.0.",
+        "sources": [
+          {
+            "title": "Анатолий Носатый: Система противодействия дронам будет внедрена при поддержке Германии в первой половине 2027 года",
+            "url": "https://ipn.md/ru/anatolij-nosatyj-sistema-protivodejstviya-dronam-budet-vnedrena-pri-podderzhke-germanii-v-pervoj-polovine-2027-goda/"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 1,
+        "days_since_last_signal": 0
+      },
+      "economic": {
+        "score": 0,
+        "reasoning": "Нет новых данных 12 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 12
+      },
+      "travel_advisories": {
+        "score": 0,
+        "reasoning": "Нет новых данных 38 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 3,
+        "days_since_last_signal": 38
+      }
+    },
+    "overall_score": 0.6,
+    "day_summary": "Есть сигналы по: Военная активность в Приднестровье, Пограничная/авиационная обстановка. Общий индекс: 0.6."
   }
 ]
