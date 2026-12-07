@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:14:16.951908+02:00",
+  "updatedAt": "2026-12-07T18:43:50.457878+02:00",
   "season": "English Premier League Season 2026/2027",
   "teams": [
     {
@@ -1086,23 +1086,23 @@
     {
       "home": "Everton",
       "away": "Fulham",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false
+      "homeScore": 2,
+      "awayScore": 2,
+      "played": true
     },
     {
       "home": "Newcastle United",
       "away": "Sunderland",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false
+      "homeScore": 0,
+      "awayScore": 1,
+      "played": true
     },
     {
       "home": "Tottenham Hotspur",
       "away": "Arsenal",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false
+      "homeScore": 1,
+      "awayScore": 1,
+      "played": true
     },
     {
       "home": "Fulham",

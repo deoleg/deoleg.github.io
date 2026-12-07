@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:14:16.951908+02:00",
+  "updatedAt": "2026-12-07T18:43:50.457878+02:00",
   "season": "English Premier League Season 2026/2027",
   "standings": [
     {
@@ -8,14 +8,14 @@
       "shortName": "Arsenal",
       "abbr": "ARS",
       "crest": "t3",
-      "played": 13,
+      "played": 14,
       "won": 9,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 1,
-      "gf": 20,
-      "ga": 10,
+      "gf": 21,
+      "ga": 11,
       "gd": 10,
-      "points": 30,
+      "points": 31,
       "qualification": "EU_CL"
     },
     {
@@ -152,34 +152,18 @@
       "shortName": "Spurs",
       "abbr": "TOT",
       "crest": "t6",
-      "played": 13,
+      "played": 14,
       "won": 5,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 4,
-      "gf": 15,
-      "ga": 12,
+      "gf": 16,
+      "ga": 13,
       "gd": 3,
-      "points": 19,
+      "points": 20,
       "qualification": null
     },
     {
       "position": 11,
-      "team": "Newcastle United",
-      "shortName": "Newcastle",
-      "abbr": "NEW",
-      "crest": "t4",
-      "played": 13,
-      "won": 5,
-      "drawn": 4,
-      "lost": 4,
-      "gf": 18,
-      "ga": 19,
-      "gd": -1,
-      "points": 19,
-      "qualification": null
-    },
-    {
-      "position": 12,
       "team": "Aston Villa",
       "shortName": "Aston Villa",
       "abbr": "AVL",
@@ -195,19 +179,35 @@
       "qualification": null
     },
     {
+      "position": 12,
+      "team": "Newcastle United",
+      "shortName": "Newcastle",
+      "abbr": "NEW",
+      "crest": "t4",
+      "played": 14,
+      "won": 5,
+      "drawn": 4,
+      "lost": 5,
+      "gf": 18,
+      "ga": 20,
+      "gd": -2,
+      "points": 19,
+      "qualification": null
+    },
+    {
       "position": 13,
       "team": "Everton",
       "shortName": "Everton",
       "abbr": "EVE",
       "crest": "t11",
-      "played": 13,
+      "played": 14,
       "won": 4,
-      "drawn": 5,
+      "drawn": 6,
       "lost": 4,
-      "gf": 14,
-      "ga": 17,
+      "gf": 16,
+      "ga": 19,
       "gd": -3,
-      "points": 17,
+      "points": 18,
       "qualification": null
     },
     {
@@ -248,14 +248,14 @@
       "shortName": "Fulham",
       "abbr": "FUL",
       "crest": "t54",
-      "played": 13,
+      "played": 14,
       "won": 2,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 5,
-      "gf": 13,
-      "ga": 16,
+      "gf": 15,
+      "ga": 18,
       "gd": -3,
-      "points": 12,
+      "points": 13,
       "qualification": null
     },
     {
@@ -276,6 +276,22 @@
     },
     {
       "position": 18,
+      "team": "Sunderland",
+      "shortName": "Sunderland",
+      "abbr": "SUN",
+      "crest": "t56",
+      "played": 14,
+      "won": 3,
+      "drawn": 3,
+      "lost": 8,
+      "gf": 10,
+      "ga": 21,
+      "gd": -11,
+      "points": 12,
+      "qualification": "EN_CH"
+    },
+    {
+      "position": 19,
       "team": "Manchester United",
       "shortName": "Man Utd",
       "abbr": "MUN",
@@ -288,22 +304,6 @@
       "ga": 30,
       "gd": -12,
       "points": 11,
-      "qualification": "EN_CH"
-    },
-    {
-      "position": 19,
-      "team": "Sunderland",
-      "shortName": "Sunderland",
-      "abbr": "SUN",
-      "crest": "t56",
-      "played": 13,
-      "won": 2,
-      "drawn": 3,
-      "lost": 8,
-      "gf": 9,
-      "ga": 21,
-      "gd": -12,
-      "points": 9,
       "qualification": "EN_CH"
     },
     {
@@ -324,39 +324,6 @@
     }
   ],
   "fixtures": [
-    {
-      "gameweek": 14.0,
-      "kickoff": "2026-12-06T16:00:00+02:00",
-      "kickoffLabel": "Вс, 6 декабря, 16:00",
-      "home": "Everton",
-      "homeCrest": "t11",
-      "away": "Fulham",
-      "awayCrest": "t54",
-      "ground": "Hill Dickinson Stadium",
-      "status": "L"
-    },
-    {
-      "gameweek": 14.0,
-      "kickoff": "2026-12-06T16:00:00+02:00",
-      "kickoffLabel": "Вс, 6 декабря, 16:00",
-      "home": "Newcastle United",
-      "homeCrest": "t4",
-      "away": "Sunderland",
-      "awayCrest": "t56",
-      "ground": "St. James' Park",
-      "status": "L"
-    },
-    {
-      "gameweek": 14.0,
-      "kickoff": "2026-12-06T18:30:00+02:00",
-      "kickoffLabel": "Вс, 6 декабря, 18:30",
-      "home": "Tottenham Hotspur",
-      "homeCrest": "t6",
-      "away": "Arsenal",
-      "awayCrest": "t3",
-      "ground": "Tottenham Hotspur Stadium",
-      "status": "U"
-    },
     {
       "gameweek": 15.0,
       "kickoff": "2026-12-12T17:00:00+02:00",
@@ -433,6 +400,28 @@
       "awayCrest": "t17",
       "ground": "Stadium of Light",
       "status": "U"
+    },
+    {
+      "gameweek": 15.0,
+      "kickoff": "2026-12-13T18:30:00+02:00",
+      "kickoffLabel": "Вс, 13 декабря, 18:30",
+      "home": "Coventry City",
+      "homeCrest": "t9",
+      "away": "Aston Villa",
+      "awayCrest": "t7",
+      "ground": "Coventry Building Society Arena",
+      "status": "U"
+    },
+    {
+      "gameweek": 15.0,
+      "kickoff": "2026-12-13T21:00:00+02:00",
+      "kickoffLabel": "Вс, 13 декабря, 21:00",
+      "home": "Crystal Palace",
+      "homeCrest": "t31",
+      "away": "Manchester United",
+      "awayCrest": "t1",
+      "ground": "Selhurst Park",
+      "status": "U"
     }
   ],
   "facts": [
@@ -445,6 +434,16 @@
       "note": "лучший бомбардир «Arsenal» в этом сезоне — 4 гола",
       "wikiFact": "Кай Лу́кас Ха́верц (нем. Kai Lukas Havertz; род. 11 июня 1999, Ахен, Германия) — немецкий футболист, нападающий английского клуба «Арсенал» и сборной Германии. Участник чемпионатов Европы 2020, 2024 годов и чемпионатов мира 2022, 2026 годов.",
       "wikiUrl": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%B2%D0%B5%D1%80%D1%86%2C_%D0%9A%D0%B0%D0%B9"
+    },
+    {
+      "team": "Aston Villa",
+      "player": "Nicolas Jackson",
+      "position": "Нападающий",
+      "nationality": "Senegal",
+      "age": "25",
+      "note": "лучший бомбардир «Aston Villa» в этом сезоне — 6 голов",
+      "wikiFact": "Николас Джексон (англ. и фр. Nicolas Jackson; род. 20 июня 2001, Банжул, Гамбия) — сенегальский футболист, центральный нападающий английского клуба «Астон Вилла» и сборной Сенегала. Участник чемпионатов мира 2022 и 2026 годов.",
+      "wikiUrl": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D0%BA%D1%81%D0%BE%D0%BD%2C_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D1%81"
     },
     {
       "team": "Bournemouth",
@@ -487,12 +486,32 @@
       "wikiUrl": "https://ru.wikipedia.org/wiki/%D0%96%D1%83%D0%B0%D0%BD_%D0%9F%D0%B5%D0%B4%D1%80%D0%BE_%28%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D0%B8%D1%81%D1%82%2C_2001%29"
     },
     {
+      "team": "Coventry City",
+      "player": "Jack Rudoni",
+      "position": "Полузащитник",
+      "nationality": "England",
+      "age": "25",
+      "note": "лучший бомбардир «Coventry City» в этом сезоне — 4 гола",
+      "wikiFact": "Джек Э́двард Рудо́ни (англ. Jack Edward Rudoni; род. 14 июня 2001) — английский футболист, полузащитник клуба «Ковентри Сити».",
+      "wikiUrl": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D0%B4%D0%BE%D0%BD%D0%B8%2C_%D0%94%D0%B6%D0%B5%D0%BA"
+    },
+    {
+      "team": "Crystal Palace",
+      "player": "Jean-Philippe Mateta",
+      "position": "Нападающий",
+      "nationality": "France",
+      "age": "29",
+      "note": "лучший бомбардир «Crystal Palace» в этом сезоне — 3 гола",
+      "wikiFact": "Жан-Фили́пп Матета́ (фр. Jean-Philippe Mateta; род. 28 июня 1997 года, Севран) — французский футболист, центральный нападающий английского клуба «Кристал Пэлас» и сборной Франции. Серебряный призёр Олимпийских игр 2024 года. Участник чемпионата мира 2026 года.",
+      "wikiUrl": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D0%B5%D1%82%D0%B0%2C_%D0%96%D0%B0%D0%BD-%D0%A4%D0%B8%D0%BB%D0%B8%D0%BF%D0%BF"
+    },
+    {
       "team": "Everton",
       "player": "Thierno Barry",
       "position": "Нападающий",
       "nationality": "France",
       "age": "24",
-      "note": "лучший бомбардир «Everton» в этом сезоне — 6 голов",
+      "note": "лучший бомбардир «Everton» в этом сезоне — 7 голов",
       "wikiFact": "Тьерно́ Мамаду́ Барри́ (фр. Thierno Mamadou Barry; род. 21 октября 2002, Лион) — французский футболист, нападающий клуба «Эвертон».",
       "wikiUrl": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%80%D1%80%D0%B8%2C_%D0%A2%D1%8C%D0%B5%D1%80%D0%BD%D0%BE_%28%D1%84%D1%80%D0%B0%D0%BD%D1%86%D1%83%D0%B7%D1%81%D0%BA%D0%B8%D0%B9_%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D0%B8%D1%81%D1%82%29"
     },
@@ -547,6 +566,16 @@
       "wikiUrl": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%BB%D0%B0%D0%BD%D0%BD%2C_%D0%AD%D1%80%D0%BB%D0%B8%D0%BD%D0%B3"
     },
     {
+      "team": "Manchester United",
+      "player": "Bruno Fernandes",
+      "position": "Полузащитник",
+      "nationality": "Portugal",
+      "age": "32",
+      "note": "лучший бомбардир «Manchester United» в этом сезоне — 5 голов",
+      "wikiFact": "В составе национальной сборной принял участие в трёх чемпионатов мира (2018, 2022 и 2026) и двух чемпионатов Европы (2020 и 2024), а также в летних Олимпийских играх 2016 года. Победитель первого в истории розыгрыша Лиги наций УЕФА.",
+      "wikiUrl": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D1%80%D0%BD%D0%B0%D0%BD%D0%B4%D0%B5%D1%88%2C_%D0%91%D1%80%D1%83%D0%BD%D1%83"
+    },
+    {
       "team": "Newcastle United",
       "player": "Harvey Barnes",
       "position": "Полузащитник",
@@ -575,16 +604,6 @@
       "note": "лучший бомбардир «Sunderland» в этом сезоне — 3 гола",
       "wikiFact": "Брайан Эбенезер Аджей Бробби (нид. Brian Ebenezer Adjei Brobbey; род. 1 февраля 2002, Амстердам) — нидерландский футболист, нападающий клуба «Сандерленд» и сборной Нидерландов. Бронзовый призёр чемпионата Европы 2024. Участник чемпионата мира 2026 года.",
       "wikiUrl": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%BE%D0%B1%D0%B1%D0%B8%2C_%D0%91%D1%80%D0%B0%D0%B9%D0%B0%D0%BD"
-    },
-    {
-      "team": "Tottenham Hotspur",
-      "player": "James Maddison",
-      "position": "Полузащитник",
-      "nationality": "England",
-      "age": "30",
-      "note": "лучший бомбардир «Tottenham Hotspur» в этом сезоне — 3 гола",
-      "wikiFact": "Джеймс Дэ́ниел Мэ́ддисон (англ. James Daniel Maddison; родился 23 ноября 1996, Ковентри, Англия) — английский футболист, полузащитник клуба «Тоттенхэм Хотспур» и национальной сборной Англии.",
-      "wikiUrl": "https://ru.wikipedia.org/wiki/%D0%9C%D1%8D%D0%B4%D0%B4%D0%B8%D1%81%D0%BE%D0%BD%2C_%D0%94%D0%B6%D0%B5%D0%B9%D0%BC%D1%81"
     }
   ]
 }
