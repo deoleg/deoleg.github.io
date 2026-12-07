@@ -6310,5 +6310,57 @@
     },
     "overall_score": 0.6,
     "day_summary": "Есть сигналы по: Военная активность в Приднестровье. Общий индекс: 0.6."
+  },
+  {
+    "date": "2026-12-07",
+    "factors": {
+      "transnistria_military": {
+        "score": 1,
+        "reasoning": "Найдено 1 новых релевантных статей, сработавшие термины: приднестровье. Взвешенный балл за сегодня: 1.0.",
+        "sources": [
+          {
+            "title": "В Приднестровье проходит досрочное голосование на президентских выборах09:16",
+            "url": "https://ria.ru/20261207/pridnestrove-2136602397.html"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 1,
+        "days_since_last_signal": 0
+      },
+      "russian_rhetoric": {
+        "score": 0,
+        "reasoning": "Нет новых данных 3 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 3
+      },
+      "border_aviation": {
+        "score": 1,
+        "reasoning": "Нет новых данных 2 дн. подряд — значение пока держится (2 дн. без изменений перед началом затухания).",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 2
+      },
+      "economic": {
+        "score": 0,
+        "reasoning": "Нет новых данных 14 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 14
+      },
+      "travel_advisories": {
+        "score": 0,
+        "reasoning": "Нет новых данных 40 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 3,
+        "days_since_last_signal": 40
+      }
+    },
+    "overall_score": 0.4,
+    "day_summary": "Есть сигналы по: Военная активность в Приднестровье. Общий индекс: 0.4."
   }
 ]
