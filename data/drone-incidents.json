@@ -5526,6 +5526,30 @@
     "detected_at": "2026-12-07T07:00:54.553527+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "Два беспилотника незаконно пролетели над Молдовы. Один исчез с радаров, на севере страны закрыли воздушное пространство",
+    "url": "https://newsmaker.md/ru/dva-bespilotnika-nezakonno-proleteli-nad-moldovy-odin-ischez-s-radarov-na-severe-strany-zakryli-vozdushnoe-prostranstvo",
+    "excerpt": "",
+    "confidence": "medium",
+    "detected_at": "2026-12-09T07:00:54.130804+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Зеленский призвал партнеров сбивать российские ракеты и дроны над Украиной",
+    "url": "https://point.md/ru/novosti/v-mire/zelenskii-prizval-partnerov-sbivat-rossiiskie-rakety-i-drony-nad-ukrainoi/",
+    "excerpt": "Президент Владимир Зеленский выступил за то, чтобы страны-партнеры сбивали российские ракеты и дроны над территорией Украины. Об этом украи…",
+    "confidence": "low",
+    "detected_at": "2026-12-09T07:00:54.130804+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "В машине мужчины в столичном секторе Ботаника обнаружили мефедрон и «соль»",
+    "url": "https://point.md/ru/novosti/proisshestviya/v-mashine-muzhchiny-v-stolichnom-sektore-botanika-obnaruzhili-mefedron-i-sol/",
+    "excerpt": "Полицейские и прокуроры столичного сектора Ботаника изъяли из незаконного оборота синтетические наркотики на сумму свыше 100 тысяч леев.",
+    "confidence": "low",
+    "detected_at": "2026-12-09T07:00:54.130804+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
@@ -5772,6 +5796,22 @@
     "excerpt": "Российский беспилотник, нарушивший воздушное пространство Молдовы 8 сентября, мог лететь в направлении самолета президента Украины Владимир…",
     "confidence": "medium",
     "detected_at": "2026-09-10T07:01:43.528369+00:00"
+  },
+  {
+    "date_mentioned": "9 декабря",
+    "title": "Два дрона нарушили воздушное пространство Молдовы",
+    "url": "https://point.md/ru/novosti/proisshestviya/dva-drona-narushili-vozdushnoe-prostranstvo-moldovy-2/",
+    "excerpt": "Утром 9 декабря в воздушном пространстве Молдовы зафиксировали два несанкционированных полета. Об этом сообщил Центр воздушных операций Нац…",
+    "confidence": "medium",
+    "detected_at": "2026-12-09T07:00:54.130804+00:00"
+  },
+  {
+    "date_mentioned": "9 декабря",
+    "title": "Два дрона нарушили воздушное пространство Молдовы",
+    "url": "https://point.md/ru/novosti/proisshestviya/dva-drona-narushili-vozdushnoe-prostranstvo-moldovy-2/",
+    "excerpt": "Утром 9 декабря в воздушном пространстве Молдовы зафиксировали два несанкционированных полета. Об этом сообщил Центр воздушных операций Нац…",
+    "confidence": "medium",
+    "detected_at": "2026-12-09T07:00:54.130804+00:00"
   },
   {
     "date_mentioned": "9 сентября",
