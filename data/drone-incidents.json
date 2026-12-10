@@ -5550,6 +5550,54 @@
     "detected_at": "2026-12-09T07:00:54.130804+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "Минобороны Польши заявило, что найденные на пляже обломки принадлежат их дрону09:23",
+    "url": "https://ria.ru/20261210/polsha-2137391197.html",
+    "excerpt": "",
+    "confidence": "low",
+    "detected_at": "2026-12-10T07:00:51.665609+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Бойцы \"Севера\" провели дрон из пенопласта на 70 километров в тыл ВСУ06:38",
+    "url": "https://ria.ru/20261210/dron-2137379016.html?rcmd_alg=slotter",
+    "excerpt": "",
+    "confidence": "low",
+    "detected_at": "2026-12-10T07:00:51.665609+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Завод по производству дронов и научный комплекс в российском Таганроге подверглись ракетному удару Украины",
+    "url": "https://ipn.md/ru/zavod-po-proizvodstvu-dronov-i-nauchnyj-kompleks-v-rossijskom-taganroge-podverglis-raketnomu-udaru-ukrainy/",
+    "excerpt": "Завод по производству дронов и научный комплекс в российском Таганроге подверглись ракетному удару Украины09.12.202617:18",
+    "confidence": "low",
+    "detected_at": "2026-12-10T07:00:51.665609+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Обломки, обнаруженные в Тырнова Единецкого района, принадлежат модифицированной версии дрона типа «Герань»",
+    "url": "https://ipn.md/ru/oblomki-obnaruzhennye-v-tyrnova-edineczkogo-rajona-prinadlezhat-modificzirovannoj-versii-drona-tipa-geran/",
+    "excerpt": "Обломки, обнаруженные в Тырнова Единецкого района, принадлежат модифицированной версии дрона типа «Герань»16:24",
+    "confidence": "low",
+    "detected_at": "2026-12-10T07:00:51.665609+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Вертолет президента Колумбии атаковали дроны",
+    "url": "https://point.md/ru/novosti/v-mire/vertolet-prezidenta-kolumbii-atakovali-drony/",
+    "excerpt": "Беспилотник был направлен на вертолет президента Колумбии Абелардо де ла Эсприельи, но промахнулся. В результате атаки погибла одна женщина…",
+    "confidence": "low",
+    "detected_at": "2026-12-10T07:00:51.665609+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Informează!",
+    "url": "https://www.army.md/ro/comunicate-de-presa/informeaza-45",
+    "excerpt": "UPDATE:În contextul atacurilor masive ale Federației Ruse asupra Ucrainei, Centrul Operații Aeriene al Armatei Naționale informează despre două aparate de zbor care au survolat neautorizat spațiul aerian național, în această dimineață, în intervalul de timp6:43-6:50. Primul obiect de zbor fără pilot",
+    "confidence": "high",
+    "detected_at": "2026-12-10T07:00:51.665609+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
@@ -5812,6 +5860,22 @@
     "excerpt": "Утром 9 декабря в воздушном пространстве Молдовы зафиксировали два несанкционированных полета. Об этом сообщил Центр воздушных операций Нац…",
     "confidence": "medium",
     "detected_at": "2026-12-09T07:00:54.130804+00:00"
+  },
+  {
+    "date_mentioned": "9 декабря",
+    "title": "Исчезнувший с радаров беспилотник обнаружили в Единецком районе",
+    "url": "https://point.md/ru/novosti/proisshestviya/ischeznuvshii-s-radarov-bespilotnik-obnaruzhili-v-edinetskom-raione/",
+    "excerpt": "Беспилотник, незаконно проникший в воздушное пространство Молдовы утром 9 декабря и исчезнувший с радаров в Единецком районе, обнаружили за…",
+    "confidence": "medium",
+    "detected_at": "2026-12-10T07:00:51.665609+00:00"
+  },
+  {
+    "date_mentioned": "9 декабря",
+    "title": "Два дрона нарушили воздушное пространство Молдовы",
+    "url": "https://point.md/ru/novosti/proisshestviya/dva-drona-narushili-vozdushnoe-prostranstvo-moldovy-3/",
+    "excerpt": "Утром 9 декабря в воздушном пространстве Молдовы зафиксировали два несанкционированных полета. Об этом сообщил Центр воздушных операций Нац…",
+    "confidence": "medium",
+    "detected_at": "2026-12-10T07:00:51.665609+00:00"
   },
   {
     "date_mentioned": "9 сентября",
