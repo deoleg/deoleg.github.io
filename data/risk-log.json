@@ -6474,5 +6474,65 @@
     },
     "overall_score": 1.2,
     "day_summary": "Есть сигналы по: Пограничная/авиационная обстановка, Официальные travel advisories. Общий индекс: 1.2."
+  },
+  {
+    "date": "2026-12-10",
+    "factors": {
+      "transnistria_military": {
+        "score": 0,
+        "reasoning": "Нет новых данных 3 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 3
+      },
+      "russian_rhetoric": {
+        "score": 0,
+        "reasoning": "Нет новых данных 6 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 6
+      },
+      "border_aviation": {
+        "score": 4,
+        "reasoning": "Найдено 3 новых релевантных статей, сработавшие термины: spațiul aerian, воздушное пространство молдовы, дрон. Взвешенный балл за сегодня: 11.0.",
+        "sources": [
+          {
+            "title": "Informează!",
+            "url": "https://www.army.md/ro/comunicate-de-presa/informeaza-45"
+          },
+          {
+            "title": "Два дрона нарушили воздушное пространство Молдовы",
+            "url": "https://point.md/ru/novosti/proisshestviya/dva-drona-narushili-vozdushnoe-prostranstvo-moldovy-3/"
+          },
+          {
+            "title": "Исчезнувший с радаров беспилотник обнаружили в Единецком районе",
+            "url": "https://point.md/ru/novosti/proisshestviya/ischeznuvshii-s-radarov-bespilotnik-obnaruzhili-v-edinetskom-raione/"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 4,
+        "days_since_last_signal": 0
+      },
+      "economic": {
+        "score": 0,
+        "reasoning": "Нет новых данных 17 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 17
+      },
+      "travel_advisories": {
+        "score": 2,
+        "reasoning": "Нет новых данных 1 дн. подряд — значение пока держится (2 дн. без изменений перед началом затухания).",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 2,
+        "days_since_last_signal": 1
+      }
+    },
+    "overall_score": 1.2,
+    "day_summary": "Есть сигналы по: Пограничная/авиационная обстановка. Общий индекс: 1.2."
   }
 ]
