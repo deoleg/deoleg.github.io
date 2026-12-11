@@ -16,6 +16,14 @@
     "detected_at": "2026-10-12T07:00:45.591734+00:00"
   },
   {
+    "date_mentioned": "11 декабря",
+    "title": "В Днепре в результате российских ударов погибли два человека",
+    "url": "https://point.md/ru/novosti/v-mire/v-dnepre-v-rezul-tate-rossiiskikh-udarov-pogibli-dva-cheloveka/",
+    "excerpt": "Два человека погибли и четверо пострадали в результате ударов российских дронов по Днепру утром 11 декабря, сообщил глава областной админис…",
+    "confidence": "low",
+    "detected_at": "2026-12-11T07:00:59.028064+00:00"
+  },
+  {
     "date_mentioned": "11 ноября",
     "title": "Две крылатые ракеты пересекли воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/dve-krylatye-rakety-peresekli-vozdushnoe-prostranstvo-moldovy/",
@@ -30,6 +38,14 @@
     "excerpt": "Две крылатые ракеты «Бандероль», запущенные во время массированных атак России на Украину, утром 11 ноября пересекли воздушное пространство…",
     "confidence": "medium",
     "detected_at": "2026-11-11T07:00:54.024713+00:00"
+  },
+  {
+    "date_mentioned": "15 декабря",
+    "title": "Летающие ковры Павла Браила: выставка в Кишинёве после участия в Венецианской биеннале",
+    "url": "https://ipn.md/ru/letayushhie-kovry-pavla-braila-vystavka-v-kishinyove-posle-uchastiya-v-veneczianskoj-biennale/",
+    "excerpt": "ОбществоЛетающие ковры Павла Браила: выставка в Кишинёве после участия в Венецианской биенналеbyMilena Macarciuc09.12.2026Выставка «В тысяча вторую ночь», объединяющая традиции молдавского ковроткачества с технологиями дронов, откроется в Кишинёве 15 декабря. Инсталляция художника Павла Брэила ознам",
+    "confidence": "medium",
+    "detected_at": "2026-12-11T07:00:59.028064+00:00"
   },
   {
     "date_mentioned": "15 октября",
@@ -5596,6 +5612,30 @@
     "excerpt": "UPDATE:În contextul atacurilor masive ale Federației Ruse asupra Ucrainei, Centrul Operații Aeriene al Armatei Naționale informează despre două aparate de zbor care au survolat neautorizat spațiul aerian național, în această dimineață, în intervalul de timp6:43-6:50. Primul obiect de zbor fără pilot",
     "confidence": "high",
     "detected_at": "2026-12-10T07:00:51.665609+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "При атаке БПЛА на центр Брянска пострадали пять человек00:45",
+    "url": "https://ria.ru/20261211/bryansk-2137660880.html",
+    "excerpt": "",
+    "confidence": "low",
+    "detected_at": "2026-12-11T07:00:59.028064+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Президентский вертолет в Колумбии стал целью атаки беспилотника. Один человек погиб",
+    "url": "https://ipn.md/ru/prezidentskij-vertolet-v-kolumbii-stal-czelyu-ataki-bespilotnika-odin-chelovek-pogib/",
+    "excerpt": "Президентский вертолет в Колумбии стал целью атаки беспилотника. Один человек погиб14:01",
+    "confidence": "low",
+    "detected_at": "2026-12-11T07:00:59.028064+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Informează!",
+    "url": "https://www.army.md/index.php/ro/comunicate-de-presa/informeaza-45",
+    "excerpt": "UPDATE:În contextul atacurilor masive ale Federației Ruse asupra Ucrainei, Centrul Operații Aeriene al Armatei Naționale informează despre două aparate de zbor care au survolat neautorizat spațiul aerian național, în această dimineață, în intervalul de timp6:43-6:50. Primul obiect de zbor fără pilot",
+    "confidence": "high",
+    "detected_at": "2026-12-11T07:00:59.028064+00:00"
   },
   {
     "date_mentioned": "21 сентября",
