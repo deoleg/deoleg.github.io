@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:45:20.408311+02:00",
+  "updatedAt": "2026-12-12T22:28:55.371210+02:00",
   "season": "English Premier League Season 2026/2027",
   "teams": [
     {
@@ -1107,30 +1107,30 @@
     {
       "home": "Fulham",
       "away": "Brentford",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false
+      "homeScore": 0,
+      "awayScore": 2,
+      "played": true
     },
     {
       "home": "Ipswich Town",
       "away": "Newcastle United",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false
+      "homeScore": 0,
+      "awayScore": 3,
+      "played": true
     },
     {
       "home": "Liverpool",
       "away": "Leeds United",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false
+      "homeScore": 0,
+      "awayScore": 0,
+      "played": true
     },
     {
       "home": "Manchester City",
       "away": "Chelsea",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false
+      "homeScore": 3,
+      "awayScore": 3,
+      "played": true
     },
     {
       "home": "Arsenal",
