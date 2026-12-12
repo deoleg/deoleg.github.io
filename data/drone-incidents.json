@@ -5638,6 +5638,30 @@
     "detected_at": "2026-12-11T07:00:59.028064+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "Собянин рассказал об отраженной атаке дронов на Московский регион08:09",
+    "url": "https://ria.ru/20261212/bpla-2137913290.html",
+    "excerpt": "",
+    "confidence": "low",
+    "detected_at": "2026-12-12T07:00:50.794775+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Боец \"Севера\" рассказал, как пенопластовый дрон обманул радары ВСУ06:33",
+    "url": "https://ria.ru/20261212/spetsoperatsiya-2137908243.html?rcmd_alg=slotter",
+    "excerpt": "",
+    "confidence": "low",
+    "detected_at": "2026-12-12T07:00:50.794775+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Două incidente de survolare neautorizată a spațiului aerian național, în...",
+    "url": "https://www.army.md/ro/comunicate-de-presa/doua-incidente-de-survolare-neautorizata-spatiului-aerian-national-inregistrate",
+    "excerpt": "Federația Rusă continuă atacurile cu drone și rachete asupra Ucrainei, soldate cu victime în rândul populației civile și distrugeri ale infrastructurii civile și energetice. În acest context, situația de securitate din regiune rămâne gravă, iar efectele războiului generează riscuri și pentru statele",
+    "confidence": "high",
+    "detected_at": "2026-12-12T07:00:50.794775+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
