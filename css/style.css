@@ -1356,3 +1356,147 @@ strong {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* =========================
+   NEWSLETTER SIGNUP (inline Mailchimp form)
+========================= */
+.nl-form {
+  display: grid;
+  gap: 12px;
+  max-width: 560px;
+  margin-top: 8px;
+}
+
+.nl-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.nl-form-row--submit {
+  grid-template-columns: 1fr auto;
+  align-items: end;
+}
+
+.nl-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #4a4f60;
+}
+
+.nl-field input {
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--navy);
+  background: #fff;
+  border: 1.5px solid #d6d8de;
+  border-radius: 6px;
+  padding: 12px 14px;
+  min-height: 50px;
+  width: 100%;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nl-field input::placeholder {
+  color: #a3a6b0;
+}
+
+.nl-field input:hover {
+  border-color: #b9bcc6;
+}
+
+.nl-field input:focus {
+  outline: none;
+  border-color: var(--navy);
+  box-shadow: 0 0 0 3px rgba(249, 182, 37, 0.45);
+}
+
+.nl-field input[aria-invalid="true"] {
+  border-color: #c0392b;
+}
+
+.nl-form .btn-gold {
+  min-height: 50px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.nl-form .btn-gold:disabled {
+  opacity: 0.6;
+  cursor: default;
+  transform: none;
+  box-shadow: none;
+}
+
+.nl-form-trap {
+  position: absolute;
+  left: -5000px;
+}
+
+.nl-form p.nl-form-status {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.nl-form-status[data-kind="ok"] {
+  color: #2d7d46;
+}
+
+.nl-form-status[data-kind="error"] {
+  color: #c0392b;
+}
+
+.nl-form p.nl-form-note {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #7a7e8a;
+}
+
+.nl-form.is-done .nl-form-row {
+  display: none;
+}
+
+.page-partner .nl-form {
+  max-width: none;
+}
+
+/* Ministry page signup block */
+.ministry-subscribe {
+  padding: 90px 8% 100px;
+  background: var(--paper-soft);
+}
+
+.ministry-subscribe-inner {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.ministry-subscribe h2 {
+  margin: 0 0 12px;
+}
+
+.ministry-subscribe p {
+  margin: 0 0 20px;
+}
+
+@media (max-width: 600px) {
+  .nl-form-row,
+  .nl-form-row--submit {
+    grid-template-columns: 1fr;
+  }
+
+  .nl-form .btn-gold {
+    width: 100%;
+  }
+
+  .ministry-subscribe {
+    padding: 60px 6% 70px;
+  }
+}
