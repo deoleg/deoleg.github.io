@@ -2,7 +2,8 @@
 // Posts through Mailchimp's JSONP endpoint so the visitor never leaves the page.
 // Without JavaScript the form still works: it posts to the regular hosted endpoint.
 (function () {
-  const ENDPOINT = 'https://cru.us7.list-manage.com/subscribe/post-json';
+  // Mailchimp retired /subscribe/post-json (404); /subscribe/post answers JSONP when given c=.
+  const ENDPOINT = 'https://cru.us7.list-manage.com/subscribe/post';
   const U = '4fe5bace086fac1b7d2576725';
   const LIST = '6d88944e7d';
   // Value written to the hidden "Аудитории" field (MERGE6) for every website signup.
