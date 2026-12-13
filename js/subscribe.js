@@ -8,7 +8,7 @@
   const LIST = '6d88944e7d';
   // Value written to the hidden "Аудитории" field (MERGE6) for every website signup.
   // Leave empty to keep the field blank.
-  const AUDIENCE_VALUE = '';
+  const AUDIENCE_VALUE = 'EN';
   const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
   function jsonp(params) {
