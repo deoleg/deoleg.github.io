@@ -219,7 +219,6 @@ strong {
 
 .page-home .hero-photo {
   background: url("/assets/images/croped/home_desktop.jpg") center center / cover no-repeat;
-  filter: grayscale(100%);
 }
 
 .page-home .hero-content h1 {
@@ -790,7 +789,6 @@ strong {
   width: 100%;
   height: auto;
   display: block;
-  filter: grayscale(100%);
 }
 
 .active-need-content {
@@ -1019,7 +1017,7 @@ strong {
 
   .page-home .hero-photo {
     height: 0;
-    padding-bottom: 133%;
+    padding-bottom: 108%;
     background-image: url("/assets/images/croped/home_mobile.jpg");
     background-position: top center;
   }
@@ -1049,7 +1047,7 @@ strong {
     display: block;
     width: 100%;
     height: 0;
-    padding-bottom: 133%;
+    padding-bottom: 108%;
     background: url("/assets/images/croped/ministry_mobile.jpg") top center / cover no-repeat;
   }
 
@@ -1100,7 +1098,7 @@ strong {
     display: block;
     width: 100%;
     height: 0;
-    padding-bottom: 133%;
+    padding-bottom: 108%;
     background: url("/assets/images/croped/partner_mobile.jpg") top center / cover no-repeat;
   }
 
@@ -1498,5 +1496,314 @@ strong {
 
   .ministry-subscribe {
     padding: 60px 6% 70px;
+  }
+}
+
+/* =========================
+   HOME — sections below the hero
+========================= */
+.home-wrap {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.home-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  color: var(--navy);
+  text-decoration: none;
+  border-bottom: 2px solid var(--gold);
+  padding-bottom: 2px;
+  transition: gap 0.2s var(--ease), color 0.2s ease;
+}
+
+.home-link:hover {
+  gap: 10px;
+}
+
+.home-eyebrow {
+  margin: 0 0 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #9a7a2a;
+}
+
+/* Facts strip */
+.home-strip {
+  background: var(--navy);
+  color: #fff;
+  padding: 56px 8%;
+}
+
+.home-strip-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.home-fact {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-left: 20px;
+  border-left: 2px solid rgba(249, 182, 37, 0.7);
+}
+
+.home-fact-num {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 1.5rem + 1.6vw, 2.8rem);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--gold);
+}
+
+.home-fact-label {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.82);
+  max-width: 24ch;
+}
+
+/* Steps */
+.home-steps {
+  padding: 110px 8% 100px;
+}
+
+.home-steps h2 {
+  margin: 0 0 40px;
+}
+
+.home-steps-list {
+  list-style: none;
+  margin: 0 0 40px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1fr;
+  gap: 40px;
+}
+
+.home-steps-list li {
+  padding-top: 22px;
+  border-top: 1px solid rgba(26, 31, 54, 0.14);
+}
+
+.home-steps-list li:first-child {
+  border-top: 3px solid var(--gold);
+}
+
+.home-step-n {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: #9a7a2a;
+}
+
+.home-steps-list h3 {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  margin: 0 0 10px;
+}
+
+.home-steps-list p {
+  margin: 0;
+}
+
+/* Moldova map */
+.home-moldova {
+  background: var(--paper-soft);
+  padding: 100px 8%;
+}
+
+.home-moldova-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+}
+
+.home-moldova h2 {
+  margin: 0 0 18px;
+}
+
+.home-moldova p {
+  max-width: 46ch;
+}
+
+.home-map {
+  margin: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fbfaf7;
+  box-shadow: var(--shadow-sm);
+}
+
+.home-map img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Story */
+.home-story {
+  padding: 110px 8%;
+}
+
+.home-story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: clamp(32px, 6vw, 80px);
+  align-items: center;
+}
+
+.home-story-grid > img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: var(--shadow-md);
+}
+
+.home-story h2 {
+  margin: 0 0 22px;
+}
+
+.home-story blockquote {
+  margin: 0 0 26px;
+  padding-left: 24px;
+  border-left: 3px solid var(--gold);
+}
+
+.home-story blockquote p {
+  font-size: 1.12rem;
+  margin: 0 0 10px;
+}
+
+.home-story cite {
+  font-style: normal;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--navy);
+}
+
+/* Join */
+.home-join {
+  background: var(--navy);
+  background-image: radial-gradient(90% 120% at 0% 0%, rgba(249, 182, 37, 0.12), transparent 55%);
+  padding: 100px 8%;
+  color: #fff;
+}
+
+.home-join-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 6vw, 80px);
+  align-items: center;
+}
+
+.home-join h2 {
+  color: #fff;
+  margin: 0 0 16px;
+}
+
+.home-join p {
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 44ch;
+}
+
+.home-join-actions {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+}
+
+.home-join .home-link {
+  color: #fff;
+}
+
+.home-join-form {
+  background: #fff;
+  color: var(--ink);
+  border-radius: 14px;
+  padding: 32px;
+  box-shadow: var(--shadow-lg);
+}
+
+.home-join-form h3 {
+  font-family: var(--font-display);
+  margin: 0 0 8px;
+}
+
+.home-join-form .nl-form {
+  max-width: none;
+}
+
+.home-join-form p.nl-form-note {
+  color: #7a7e8a;
+}
+
+.home-join-form p.nl-form-status[data-kind="ok"] {
+  color: #2d7d46;
+}
+
+.home-join-form p.nl-form-status[data-kind="error"] {
+  color: #c0392b;
+}
+
+/* Scroll reveal (only when JS is on and motion is allowed) */
+.js-reveal .reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+}
+
+.js-reveal .reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (max-width: 900px) {
+  .home-strip-inner,
+  .home-steps-list,
+  .home-moldova-grid,
+  .home-story-grid,
+  .home-join-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-strip {
+    padding: 44px 6%;
+  }
+
+  .home-strip-inner {
+    gap: 24px;
+  }
+
+  .home-steps,
+  .home-story {
+    padding: 70px 6%;
+  }
+
+  .home-moldova,
+  .home-join {
+    padding: 70px 6%;
+  }
+
+  .home-steps-list {
+    gap: 28px;
+  }
+
+  .home-join-form {
+    padding: 24px;
   }
 }

@@ -174,7 +174,7 @@ def render_block(rows: list) -> str:
         body = "\n".join(blocks)
     return (
         f"{START_MARKER}\n"
-        f'    <section class="newsletter-archive" aria-label="Newsletter archive">\n'
+        f'    <section class="newsletter-archive" id="archive" aria-label="Newsletter archive">\n'
         f"      <h2>Catch up with us</h2>\n"
         f"{body}\n"
         f'      <p class="nl-updated">Updated automatically from our Mailchimp newsletter.</p>\n'
