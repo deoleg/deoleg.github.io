@@ -66,7 +66,7 @@
         const msg = String(res && res.msg || '');
         if (res && res.result === 'success') {
           form.classList.add('is-done');
-          setStatus(form, 'ok', 'Almost done. Please check your inbox and confirm your subscription.');
+          setStatus(form, 'ok', 'Thank you. You’re subscribed, and our next update will come to your inbox.');
           if (window.gtag) window.gtag('event', 'subscribe_submit', { event_category: 'engagement', event_label: form.dataset.source || 'site' });
         } else if (/already subscribed/i.test(msg)) {
           setStatus(form, 'ok', 'You are already on our list. Thank you for following along.');
