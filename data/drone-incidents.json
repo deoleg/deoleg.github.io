@@ -5662,6 +5662,30 @@
     "detected_at": "2026-12-12T07:00:50.794775+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "Чемезов рассказал об интересе зарубежных заказчиков к БПЛА \"Дань-Т\"02:55",
+    "url": "https://ria.ru/20261213/bpla-2138036158.html?rcmd_alg=slotter",
+    "excerpt": "",
+    "confidence": "low",
+    "detected_at": "2026-12-13T07:00:52.367829+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Погибшие, раненые и материальный ущерб в нескольких регионах Украины в результате российских обстрелов",
+    "url": "https://ipn.md/ru/pogibshie-ranenye-i-materialnyj-ushherb-v-neskolkih-regionah-ukrainy-v-rezultate-rossijskih-obstrelov/",
+    "excerpt": "ПолитикаПогибшие, раненые и материальный ущерб в нескольких регионах Украины в результате российских обстреловbyBolohan Maxim11.12.2026В результате российских обстрелов, нанесённых по Украине в четверг вечером, погибли по меньшей мере шесть человек, ещё 57 получили ранения. Беспилотники и баллистиче",
+    "confidence": "low",
+    "detected_at": "2026-12-13T07:00:52.367829+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Două incidente de survolare neautorizată a spațiului aerian na...",
+    "url": "https://www.army.md/index.php/ro/comunicate-de-presa/doua-incidente-de-survolare-neautorizata-spatiului-aerian-national-inregistrate",
+    "excerpt": "Federația Rusă continuă atacurile cu drone și rachete asupra Ucrainei, soldate cu victime în rândul populației civile și distrugeri ale infrastructurii civile și energetice. În acest context, situația de securitate din regiune rămâne gravă, iar efectele războiului generează riscuri și pentru statele",
+    "confidence": "high",
+    "detected_at": "2026-12-13T07:00:52.367829+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
