@@ -6699,5 +6699,65 @@
     },
     "overall_score": 0.8,
     "day_summary": "Есть сигналы по: Военная активность в Приднестровье, Пограничная/авиационная обстановка. Общий индекс: 0.8."
+  },
+  {
+    "date": "2026-12-14",
+    "factors": {
+      "transnistria_military": {
+        "score": 2,
+        "reasoning": "Найдено 3 новых релевантных статей, сработавшие термины: приднестровье, тирасполь. Взвешенный балл за сегодня: 3.4.",
+        "sources": [
+          {
+            "title": "Красносельский о положительном и отрицательном отношении к выборам в Приднестровье: «Они нас не знают или нагнетают негатив»",
+            "url": "https://newsmaker.md/ru/krasnoselskii-o-polojitelnom-i-otriczatelnom-otnoshenii-v-vyboram-v-pridnestrove-oni-nas-ne-znayut-ili-nagnetayut-negativ"
+          },
+          {
+            "title": "В Приднестровье последний день недельного голосования за лидера непризнанной ПМР",
+            "url": "https://newsmaker.md/ru/v-pridnestrove-poslednii-den-nedelnogo-golosovaniya-za-lidera-nepriznannoi-pmr"
+          },
+          {
+            "title": "Тираспольский режим проводит так называемые президентские выборы",
+            "url": "https://ipn.md/ru/tiraspolskij-rezhim-provodit-tak-nazyvaemye-prezidentskie-vybory/"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 2,
+        "days_since_last_signal": 0
+      },
+      "russian_rhetoric": {
+        "score": 0,
+        "reasoning": "Нет новых данных 10 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 10
+      },
+      "border_aviation": {
+        "score": 3,
+        "reasoning": "Нет новых данных 1 дн. подряд — значение пока держится (2 дн. без изменений перед началом затухания).",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 3,
+        "days_since_last_signal": 1
+      },
+      "economic": {
+        "score": 0,
+        "reasoning": "Нет новых данных 21 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 21
+      },
+      "travel_advisories": {
+        "score": 0,
+        "reasoning": "Нет новых данных 5 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 2,
+        "days_since_last_signal": 5
+      }
+    },
+    "overall_score": 1.0,
+    "day_summary": "Есть сигналы по: Военная активность в Приднестровье. Общий индекс: 1.0."
   }
 ]
