@@ -5726,6 +5726,30 @@
     "detected_at": "2026-12-14T07:00:52.871573+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "Воздушное пространство Молдовы вновь нарушили. Дрон 12 минут летел над Приднестровьем",
+    "url": "https://newsmaker.md/ru/vozdushnoe-prostranstvo-moldovy-vnov-narushili-dron-12-minut-letel-nad-pridnestrovem",
+    "excerpt": "",
+    "confidence": "medium",
+    "detected_at": "2026-12-16T07:00:54.854839+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Беспилотник в течение 12 минут находился в воздушном пространстве Республики Молдова",
+    "url": "https://ipn.md/ru/bespilotnik-v-techenie-12-minut-nahodilsya-v-vozdushnom-prostranstve-respubliki-moldova/",
+    "excerpt": "Беспилотник в течение 12 минут находился в воздушном пространстве Республики Молдова20:17",
+    "confidence": "medium",
+    "detected_at": "2026-12-16T07:00:54.854839+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Un zbor neautorizat, înregistrat în spațiul aerian al Republicii Moldova",
+    "url": "https://www.army.md/ro/comunicate-de-presa/un-zbor-neautorizat-inregistrat-spatiul-aerian-al-republicii-moldova",
+    "excerpt": "În contextul atacurilor masive ale Federației Ruse asupra Ucrainei, Centrul Operații Aeriene al Armatei Naționale informează despre înregistrarea unui caz de survolare neautorizată a spațiului aerian al Republicii Moldova. Potrivit datelor monitorizării, la ora 18:16, un obiect de zbor fără pilot a ",
+    "confidence": "high",
+    "detected_at": "2026-12-16T07:00:54.854839+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
