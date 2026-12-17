@@ -6877,5 +6877,57 @@
     },
     "overall_score": 0.8,
     "day_summary": "Есть сигналы по: Военная активность в Приднестровье, Пограничная/авиационная обстановка. Общий индекс: 0.8."
+  },
+  {
+    "date": "2026-12-17",
+    "factors": {
+      "transnistria_military": {
+        "score": 1,
+        "reasoning": "Найдено 1 новых релевантных статей, сработавшие термины: приднестровье. Взвешенный балл за сегодня: 1.0.",
+        "sources": [
+          {
+            "title": "В Приднестровье водитель сбил пешехода и увёз его с места ДТП в багажнике",
+            "url": "https://point.md/ru/novosti/proisshestviya/v-pridnestrov-e-voditel-sbil-peshekhoda-i-uvioz-ego-s-mesta-dtp-v-bagazhnike/"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 1,
+        "days_since_last_signal": 0
+      },
+      "russian_rhetoric": {
+        "score": 0,
+        "reasoning": "Нет новых данных 13 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 13
+      },
+      "border_aviation": {
+        "score": 3,
+        "reasoning": "Нет новых данных 1 дн. подряд — значение пока держится (2 дн. без изменений перед началом затухания).",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 3,
+        "days_since_last_signal": 1
+      },
+      "economic": {
+        "score": 0,
+        "reasoning": "Нет новых данных 24 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 24
+      },
+      "travel_advisories": {
+        "score": 0,
+        "reasoning": "Нет новых данных 8 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 2,
+        "days_since_last_signal": 8
+      }
+    },
+    "overall_score": 0.8,
+    "day_summary": "Есть сигналы по: Военная активность в Приднестровье. Общий индекс: 0.8."
   }
 ]
