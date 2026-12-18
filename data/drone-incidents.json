@@ -5758,6 +5758,14 @@
     "detected_at": "2026-12-17T07:00:50.825514+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "Cu sprijinul Uniunii Europene, Armata Națională a Republicii Moldova va f...",
+    "url": "https://www.army.md/ro/comunicate-de-presa/cu-sprijinul-uniunii-europene-armata-nationala-republicii-moldova-va-fi-dotata",
+    "excerpt": "Ministerul Apărării și Compania Suedeză în domeniul Aerospațial, al Apărării și Securității (SAAB) au încheiat astăzi contractul de achiziționare a sistemelor de apărare antiaeriană cu rază scurtă de acțiune, destinate pentru dotarea Armatei Naționale. Este primul contract de achiziție a unui asemen",
+    "confidence": "high",
+    "detected_at": "2026-12-18T07:00:49.051371+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
@@ -5772,6 +5780,14 @@
     "excerpt": "Неустановленный воздушный объект в ночь на 21 сентября пересёк воздушное пространство Молдовы. Об этом сообщила Служба воздушных операций.",
     "confidence": "medium",
     "detected_at": "2026-09-21T07:00:52.820937+00:00"
+  },
+  {
+    "date_mentioned": "23 декабря",
+    "title": "В учебных заведениях Молдовы проведут учения на случай падения дронов",
+    "url": "https://point.md/ru/novosti/obschestvo/v-uchebnykh-zavedeniiakh-moldovy-provedut-ucheniia-na-sluchai-padeniia-dronov/",
+    "excerpt": "Учения пройдут до 23 декабря 2026 года на основании совместного приказа Министерства внутренних дел и Министерства образования и исследований.",
+    "confidence": "medium",
+    "detected_at": "2026-12-18T07:00:49.051371+00:00"
   },
   {
     "date_mentioned": "23 сентября",
