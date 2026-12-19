@@ -5766,6 +5766,38 @@
     "detected_at": "2026-12-18T07:00:49.051371+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "В Ростовской области при атаке БПЛА пострадали три человека07:32",
+    "url": "https://ria.ru/20261219/ataka-2139669549.html",
+    "excerpt": "",
+    "confidence": "low",
+    "detected_at": "2026-12-19T07:00:51.013333+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "СМИ: В территориальных водах Румынии дрон атаковал танкер, следовавший в Украину",
+    "url": "https://point.md/ru/novosti/v-mire/smi-v-territorial-nykh-vodakh-rumynii-dron-atakoval-tanker-sledovavshii-v-ukrainu/",
+    "excerpt": "Танкер-химовоз Oris Sofi под флагом Панамы, вероятно, был атакован дроном в территориальных водах Румынии.",
+    "confidence": "low",
+    "detected_at": "2026-12-19T07:00:51.013333+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "În perioada 12–18 decembrie, a fost înregistrat un survol neautorizat al sp...",
+    "url": "https://www.army.md/ro/comunicate-de-presa/perioada-12-18-decembrie-fost-inregistrat-un-survol-neautorizat-al-spatiului",
+    "excerpt": "Federația Rusă continuă atacurile cu drone și rachete asupra teritoriului Ucrainei, provocând pierderi de vieți omenești și pagube materiale semnificative. Printre obiectivele afectate se numără locuințe, instituții medicale și infrastructura energetică, inclusiv în regiunile Odesa și Vinița, situat",
+    "confidence": "high",
+    "detected_at": "2026-12-19T07:00:51.013333+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "За неделю зафиксировано одно нарушение воздушного пространства Молдовы",
+    "url": "https://point.md/ru/novosti/proisshestviya/za-nedeliu-zafiksirovano-odno-narushenie-vozdushnogo-prostranstva-moldovy/",
+    "excerpt": "Российская Федерация продолжает наносить удары беспилотниками и ракетами по территории Украины, приводящие к человеческим жертвам и значите…",
+    "confidence": "medium",
+    "detected_at": "2026-12-19T07:00:51.013333+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
