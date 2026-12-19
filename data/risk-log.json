@@ -6986,5 +6986,62 @@
     },
     "overall_score": 0.4,
     "day_summary": "Есть сигналы по: Военная активность в Приднестровье, Пограничная/авиационная обстановка. Общий индекс: 0.4."
+  },
+  {
+    "date": "2026-12-19",
+    "factors": {
+      "transnistria_military": {
+        "score": 1,
+        "reasoning": "Найдено 1 новых релевантных статей, сработавшие термины: приднестровье. Взвешенный балл за сегодня: 1.2.",
+        "sources": [
+          {
+            "title": "Гросу обратился к силовикам в Приднестровье: «Господа, бросайте эту работу»",
+            "url": "https://newsmaker.md/ru/grosu-obratilsya-k-silovikam-v-pridnestrove-gospoda-brosaite-etu-rabotu"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 1,
+        "days_since_last_signal": 0
+      },
+      "russian_rhetoric": {
+        "score": 0,
+        "reasoning": "Нет новых данных 15 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 15
+      },
+      "border_aviation": {
+        "score": 4,
+        "reasoning": "Найдено 1 новых релевантных статей, сработавшие термины: spațiul aerian, survol neautorizat. Взвешенный балл за сегодня: 12.0.",
+        "sources": [
+          {
+            "title": "În perioada 12–18 decembrie, a fost înregistrat un survol neautorizat al sp...",
+            "url": "https://www.army.md/ro/comunicate-de-presa/perioada-12-18-decembrie-fost-inregistrat-un-survol-neautorizat-al-spatiului"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 4,
+        "days_since_last_signal": 0
+      },
+      "economic": {
+        "score": 0,
+        "reasoning": "Нет новых данных 26 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 26
+      },
+      "travel_advisories": {
+        "score": 0,
+        "reasoning": "Нет новых данных 10 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 2,
+        "days_since_last_signal": 10
+      }
+    },
+    "overall_score": 1.0,
+    "day_summary": "Есть сигналы по: Военная активность в Приднестровье, Пограничная/авиационная обстановка. Общий индекс: 1.0."
   }
 ]
