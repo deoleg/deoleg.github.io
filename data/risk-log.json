@@ -7043,5 +7043,70 @@
     },
     "overall_score": 1.0,
     "day_summary": "Есть сигналы по: Военная активность в Приднестровье, Пограничная/авиационная обстановка. Общий индекс: 1.0."
+  },
+  {
+    "date": "2026-12-20",
+    "factors": {
+      "transnistria_military": {
+        "score": 1,
+        "reasoning": "Найдено 1 новых релевантных статей, сработавшие термины: приднестровье. Взвешенный балл за сегодня: 1.0.",
+        "sources": [
+          {
+            "title": "Озеров в Тирасполе: Россия никогда не оставит Приднестровье",
+            "url": "https://point.md/ru/novosti/politika/ozerov-v-tiraspole-rossiia-nikogda-ne-ostavit-pridnestrov-e/"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 1,
+        "days_since_last_signal": 0
+      },
+      "russian_rhetoric": {
+        "score": 0,
+        "reasoning": "Нет новых данных 16 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 16
+      },
+      "border_aviation": {
+        "score": 4,
+        "reasoning": "Найдено 3 новых релевантных статей, сработавшие термины: spațiul aerian, дрон. Взвешенный балл за сегодня: 13.2.",
+        "sources": [
+          {
+            "title": "În perioada 12–18 decembrie, a fost înregistrat un survol neautor...",
+            "url": "https://www.army.md/index.php/ro/comunicate-de-presa/perioada-12-18-decembrie-fost-inregistrat-un-survol-neautorizat-al-spatiului"
+          },
+          {
+            "title": "Un zbor neautorizat, înregistrat în spațiul aerian al Republicii Moldova...",
+            "url": "https://www.army.md/index.php/ro/comunicate-de-presa/un-zbor-neautorizat-inregistrat-spatiul-aerian-al-republicii-moldova"
+          },
+          {
+            "title": "«Серьезная угроза региональной безопасности». МИД Молдовы осудил атаки российских дронов на торговые суда у берегов Румынии",
+            "url": "https://newsmaker.md/ru/sereznaya-ugroza-regionalnoi-bezopasnosti-mid-moldovy-osudil-ataki-rossiiskih-dronov-na-torgovye-suda-u-beregov-rumynii"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 4,
+        "days_since_last_signal": 0
+      },
+      "economic": {
+        "score": 0,
+        "reasoning": "Нет новых данных 27 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 27
+      },
+      "travel_advisories": {
+        "score": 0,
+        "reasoning": "Нет новых данных 11 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 2,
+        "days_since_last_signal": 11
+      }
+    },
+    "overall_score": 1.0,
+    "day_summary": "Есть сигналы по: Военная активность в Приднестровье, Пограничная/авиационная обстановка. Общий индекс: 1.0."
   }
 ]
