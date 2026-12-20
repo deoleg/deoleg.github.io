@@ -5798,6 +5798,78 @@
     "detected_at": "2026-12-19T07:00:51.013333+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "В Архангельской области объявили опасность атаки БПЛА08:29",
+    "url": "https://ria.ru/20261220/arkhangelsk-2139820376.html?rcmd_alg=slotter",
+    "excerpt": "",
+    "confidence": "low",
+    "detected_at": "2026-12-20T07:00:49.662040+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "«Серьезная угроза региональной безопасности». МИД Молдовы осудил атаки российских дронов на торговые суда у берегов Румынии",
+    "url": "https://newsmaker.md/ru/sereznaya-ugroza-regionalnoi-bezopasnosti-mid-moldovy-osudil-ataki-rossiiskih-dronov-na-torgovye-suda-u-beregov-rumynii",
+    "excerpt": "",
+    "confidence": "high",
+    "detected_at": "2026-12-20T07:00:49.662040+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "У берегов Румынии дроны атаковали три торговых судна. Бухарест обвинил Россию в эскалации",
+    "url": "https://newsmaker.md/ru/u-beregov-rumynii-drony-atakovali-tri-torgovyh-sudna-buharest-obvinil-rossiyu-v-eskalaczii",
+    "excerpt": "",
+    "confidence": "low",
+    "detected_at": "2026-12-20T07:00:49.662040+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Никушор Дан: Дроны, атаковавшие три коммерческих судна, Россия запустила из Крыма",
+    "url": "https://point.md/ru/novosti/v-mire/nikushor-dan-drony-atakovavshie-tri-kommercheskikh-sudna-rossiia-zapustila-iz-kryma/",
+    "excerpt": "Дроны, которые в пятницу атаковали три коммерческих судна в Чёрном море недалеко от Румынии, были российскими, и РФ запустила их из Крыма.",
+    "confidence": "low",
+    "detected_at": "2026-12-20T07:00:49.662040+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Румыния установила в портах камеры для обнаружения морских дронов",
+    "url": "https://point.md/ru/novosti/v-mire/rumyniia-ustanovila-v-portakh-kamery-dlia-obnaruzheniia-morskikh-dronov/",
+    "excerpt": "Президент Румынии Никушор Дан после совещания по вопросам безопасности в МВД рассказал о мерах, принятых в румынских портах на фоне усилени…",
+    "confidence": "low",
+    "detected_at": "2026-12-20T07:00:49.662040+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "МИД Молдовы осудил атаки беспилотников на торговые суда в Черном море",
+    "url": "https://point.md/ru/novosti/politika/mid-moldovy-osudil-ataki-bespilotnikov-na-torgovye-suda-v-chernom-more/",
+    "excerpt": "Министерство иностранных дел РМ осудило атаки с использованием беспилотников на торговые суда в Черном море, у румынского побережья, и выра…",
+    "confidence": "high",
+    "detected_at": "2026-12-20T07:00:49.662040+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "În perioada 12–18 decembrie, a fost înregistrat un survol neautor...",
+    "url": "https://www.army.md/index.php/ro/comunicate-de-presa/perioada-12-18-decembrie-fost-inregistrat-un-survol-neautorizat-al-spatiului",
+    "excerpt": "Federația Rusă continuă atacurile cu drone și rachete asupra teritoriului Ucrainei, provocând pierderi de vieți omenești și pagube materiale semnificative. Printre obiectivele afectate se numără locuințe, instituții medicale și infrastructura energetică, inclusiv în regiunile Odesa și Vinița, situat",
+    "confidence": "high",
+    "detected_at": "2026-12-20T07:00:49.662040+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Cu sprijinul Uniunii Europene, Armata Națională a Republicii Mo...",
+    "url": "https://www.army.md/index.php/ro/comunicate-de-presa/cu-sprijinul-uniunii-europene-armata-nationala-republicii-moldova-va-fi-dotata",
+    "excerpt": "Ministerul Apărării și Compania Suedeză în domeniul Aerospațial, al Apărării și Securității (SAAB) au încheiat astăzi contractul de achiziționare a sistemelor de apărare antiaeriană cu rază scurtă de acțiune, destinate pentru dotarea Armatei Naționale. Este primul contract de achiziție a unui asemen",
+    "confidence": "high",
+    "detected_at": "2026-12-20T07:00:49.662040+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Un zbor neautorizat, înregistrat în spațiul aerian al Republicii Moldova...",
+    "url": "https://www.army.md/index.php/ro/comunicate-de-presa/un-zbor-neautorizat-inregistrat-spatiul-aerian-al-republicii-moldova",
+    "excerpt": "În contextul atacurilor masive ale Federației Ruse asupra Ucrainei, Centrul Operații Aeriene al Armatei Naționale informează despre înregistrarea unui caz de survolare neautorizată a spațiului aerian al Republicii Moldova. Potrivit datelor monitorizării, la ora 18:16, un obiect de zbor fără pilot a ",
+    "confidence": "high",
+    "detected_at": "2026-12-20T07:00:49.662040+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
