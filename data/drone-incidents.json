@@ -5910,6 +5910,30 @@
     "detected_at": "2026-12-22T07:00:55.107079+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "Компании из IT Park Молдовы могут получить право на производство дронов",
+    "url": "https://ipn.md/ru/kompanii-iz-it-park-moldovy-mogut-poluchit-pravo-na-proizvodstvo-dronov/",
+    "excerpt": "Компании из IT Park Молдовы могут получить право на производство дронов11:32",
+    "confidence": "medium",
+    "detected_at": "2026-12-23T07:00:50.578077+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Reuters: НАТО направляет в Румынию оборудование для борьбы с дронами",
+    "url": "https://ipn.md/ru/reuters-nato-napravlyaet-v-rumyniyu-oborudovanie-dlya-borby-s-dronami/",
+    "excerpt": "Reuters: НАТО направляет в Румынию оборудование для борьбы с дронами11:22",
+    "confidence": "low",
+    "detected_at": "2026-12-23T07:00:50.578077+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Причиной взрывов на заводе в Сербии могла стать атака дронов, за которой стоит ГРУ",
+    "url": "https://point.md/ru/novosti/v-mire/prichinoi-vzryvov-na-zavode-v-serbii-mogla-stat-ataka-dronov-za-kotoroi-stoit-gru/",
+    "excerpt": "Западные разведслужбы полагают, что взрыв на сербском оборонном заводе произошел в результате атаки беспилотников. Об этом The New York Tim…",
+    "confidence": "low",
+    "detected_at": "2026-12-23T07:00:50.578077+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
