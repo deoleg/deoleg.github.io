@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="../assets/images/favicon.png">
+<title>Рождественская викторина</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1a15);--ink:light-dark(#1d1a17,#f3ede2);--mute:light-dark(#5f5850,#b9b1a4);
+--red:#8e1b2a;--red2:#6e1220;--pine:light-dark(#1f5a3d,#5fae84);--gold:#d9a640;
+--card:light-dark(#ffffff,#15241d);--line:light-dark(#e6dfd4,#2a3d33);--soft:light-dark(#f7f2ea,#1b2d24);
+--ok:light-dark(#1f6b45,#6fcf97);--okbg:light-dark(#e5f3ea,#173a28);--no:light-dark(#a3202f,#ff8a93);--nobg:light-dark(#fbe7e9,#3d1a1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+header{position:relative;background:linear-gradient(#2a0a12,var(--red) 70%);color:#fff;overflow:hidden}
+header svg{display:block;width:100%;height:clamp(170px,30vh,300px)}
+.ttl{position:absolute;left:0;right:0;bottom:0;padding:0 max(5vw,16px) clamp(14px,3vh,28px);max-width:1240px;margin:auto}
+h1{font:400 clamp(32px,5.4vw,52px)/1.05 Prata,Georgia,serif;margin:0}
+.sub{margin:.4em 0 0;color:#f4dcc0;font-size:16px}
+main{max-width:860px;margin:0 auto;padding:clamp(18px,3vw,36px) max(5vw,16px) 48px}
+.bar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin-bottom:14px;color:var(--mute);font-size:15px}
+.dots{display:flex;flex-wrap:wrap;gap:5px;width:100%}
+.dots i{flex:1 1 0;height:6px;border-radius:3px;background:var(--line)}
+.dots i.d{background:var(--pine)}.dots i.c{background:var(--gold)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,40px);box-shadow:0 12px 32px -18px rgba(60,20,20,.35)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tag{font-size:14px;padding:3px 11px;border-radius:999px;background:var(--soft);color:var(--mute)}
+.tag.lv{background:var(--red);color:#fff}
+.q{font:400 clamp(23px,3.4vw,32px)/1.25 Prata,Georgia,serif;margin:0 0 22px;text-wrap:pretty}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}
+.opt{font:inherit;color:inherit;text-align:left;min-height:56px;padding:12px 16px;border-radius:12px;border:2px solid var(--line);background:var(--bg);cursor:pointer;display:flex;gap:12px;align-items:center}
+.opt b{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--soft);font-size:15px}
+.opt:hover:not(:disabled){border-color:var(--pine)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}.opt.ok b{background:var(--ok);color:var(--bg)}
+.opt.no{border-color:var(--no);background:var(--nobg)}
+.opt.dim{opacity:.55}
+.tf .opt{justify-content:center;font-weight:700;font-size:19px}
+.ans{margin-top:22px;padding:18px 20px;border-radius:12px;background:var(--soft);border-left:5px solid var(--gold)}
+.ans h3{margin:0 0 6px;font:400 22px/1.25 Prata,Georgia,serif;color:var(--pine)}
+.ans p{margin:0 0 8px}
+.src{font-size:15px;color:var(--mute);margin:0!important}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;align-items:center}
+button.btn{font:500 17px/1 "Golos Text",system-ui,sans-serif;min-height:48px;padding:0 22px;border-radius:12px;border:0;cursor:pointer;background:var(--red);color:#fff}
+button.btn:hover{background:var(--red2)}
+button.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+button.ghost:hover{background:var(--soft)}
+.sp{flex:1}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hint{font-size:14px;color:var(--mute);margin-top:18px}
+.end{text-align:center}
+.end .big{font:400 clamp(56px,12vw,96px)/1 Prata,Georgia,serif;color:var(--red);margin:6px 0}
+:root[data-theme=dark] .end .big{color:var(--gold)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .end .big{color:var(--gold)}}
+.end blockquote{font:400 20px/1.4 Prata,Georgia,serif;margin:22px auto 0;max-width:34em;color:var(--mute)}
+.end .row{justify-content:center}
+.intro p{margin:0 0 12px}
+.intro ul{margin:0 0 4px;padding-left:20px}
+.snow circle{animation:fall linear infinite}
+@keyframes fall{from{transform:translateY(-20px)}to{transform:translateY(320px)}}
+@media (prefers-reduced-motion:reduce){.snow circle{animation:none}}
+</style>
+</head>
+<body>
+<header>
+<svg viewBox="0 0 1200 300" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".9"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
+<linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a1220"/><stop offset="1" stop-color="#4a0f1b"/></linearGradient>
+</defs>
+<g fill="#fff" opacity=".7">
+<circle cx="120" cy="40" r="1.4"/><circle cx="260" cy="90" r="1"/><circle cx="380" cy="30" r="1.6"/><circle cx="520" cy="70" r="1"/><circle cx="700" cy="25" r="1.2"/><circle cx="860" cy="60" r="1.5"/><circle cx="990" cy="35" r="1"/><circle cx="1100" cy="85" r="1.4"/><circle cx="60" cy="120" r="1"/><circle cx="640" cy="110" r="1"/><circle cx="1150" cy="20" r="1.1"/>
+</g>
+<g transform="translate(905 70)">
+<circle r="90" fill="url(#glow)"/>
+<path d="M0-46 6-6 46 0 6 6 0 46-6 6-46 0-6-6Z" fill="#fff4cf"/>
+<path d="M0-22 3-3 22 0 3 3 0 22-3 3-22 0-3-3Z" fill="#fff" transform="rotate(45)"/>
+<path d="M0 46 L-60 300 L60 300Z" fill="#ffe9a8" opacity=".08"/>
+</g>
+<path d="M0 230 Q200 180 420 215 T820 205 T1200 195 V300 H0Z" fill="#6a1626" opacity=".85"/>
+<g fill="#3a0a14">
+<path d="M0 260 Q240 228 480 250 T960 240 T1200 246 V300 H0Z"/>
+<rect x="770" y="214" width="46" height="40"/><rect x="822" y="200" width="34" height="54"/><path d="M822 200 l17-16 17 16Z"/>
+<rect x="862" y="222" width="58" height="32"/><path d="M856 222 h70 l-35-24Z"/>
+<rect x="930" y="190" width="26" height="64"/><path d="M928 190 a15 15 0 0 1 30 0Z"/>
+<rect x="962" y="216" width="50" height="38"/><rect x="1018" y="226" width="40" height="28"/>
+<rect x="690" y="228" width="72" height="26"/>
+</g>
+<g fill="#ffcf6b"><rect x="783" y="226" width="7" height="9"/><rect x="834" y="214" width="6" height="9"/><rect x="884" y="232" width="8" height="8"/><rect x="938" y="206" width="6" height="9"/><rect x="980" y="228" width="7" height="8"/><rect x="712" y="236" width="7" height="8"/></g>
+<g class="snow" fill="#fff" opacity=".55">
+<circle cx="80" cy="0" r="2" style="animation-duration:14s"/><circle cx="230" cy="0" r="1.5" style="animation-duration:18s;animation-delay:-6s"/><circle cx="420" cy="0" r="2.2" style="animation-duration:16s;animation-delay:-3s"/><circle cx="560" cy="0" r="1.6" style="animation-duration:20s;animation-delay:-11s"/><circle cx="1050" cy="0" r="2" style="animation-duration:15s;animation-delay:-8s"/><circle cx="1160" cy="0" r="1.5" style="animation-duration:19s;animation-delay:-2s"/><circle cx="330" cy="0" r="1.8" style="animation-duration:17s;animation-delay:-13s"/>
+</g>
+</svg>
+<div class="ttl">
+<h1>Рождественская викторина</h1>
+<p class="sub">20 вопросов по Евангелиям и книге Тимоти Келлера «Скрытое Рождество»</p>
+</div>
+</header>
+<main id="app"></main>
+
+<script>
+{
+const Q=[
+// Разминка
+{lv:1,t:'mc',q:'В каком городе родился Иисус?',o:['Назарет','Иерусалим','Вифлеем','Капернаум'],a:2,
+ e:'Иосиф и Мария пришли в Вифлеем, «город Давидов», и там Мария родила Сына.',s:'Лк 2:4–7; Мф 2:1'},
+{lv:1,t:'tf',q:'Мария положила новорождённого Иисуса в ясли, потому что не было места в гостинице.',a:true,
+ e:'«И родила Сына своего Первенца, и спеленала Его, и положила Его в ясли, потому что не было им места в гостинице».',s:'Лк 2:7'},
+{lv:1,t:'open',q:'Как звали ангела, который пришёл к Марии и сказал, что она родит Сына?',a:'Гавриил',
+ e:'«В шестой же месяц послан был Ангел Гавриил от Бога в город Галилейский, называемый Назарет».',s:'Лк 1:26–27'},
+{lv:1,t:'mc',q:'Кому ангел первым возвестил о рождении Спасителя в ту ночь?',o:['Волхвам','Пастухам','Священникам в храме','Царю Ироду'],a:1,
+ e:'Пастухам, стерегущим ночью стадо: «Не бойтесь; я возвещаю вам великую радость».',s:'Лк 2:8–11'},
+{lv:1,t:'open',q:'Какие три дара принесли волхвы Младенцу?',a:'Золото, ладан и смирну',
+ e:'«И, открыв сокровища свои, принесли Ему дары: золото, ладан и смирну».',s:'Мф 2:11'},
+{lv:1,t:'tf',q:'В Евангелии сказано, что волхвов было трое.',a:false,
+ e:'Число волхвов в Библии не названо. «Трое» появилось позже — по числу даров.',s:'Мф 2:1–11'},
+{lv:1,t:'mc',q:'Что означает имя Эммануил?',o:['Свет миру','С нами Бог','Бог спасает','Царь мира'],a:1,
+ e:'«Се, Дева во чреве примет и родит Сына, и нарекут имя Ему: Эммануил, что значит: с нами Бог».',s:'Мф 1:23; Ис 7:14'},
+// Посложнее
+{lv:2,t:'open',q:'Как звали родственницу Марии, мать Иоанна Крестителя?',a:'Елисавета',
+ e:'Когда Мария пришла к ней, младенец взыграл во чреве Елисаветы, и она исполнилась Святого Духа.',s:'Лк 1:36, 39–42'},
+{lv:2,t:'mc',q:'Что случилось со священником Захарией, когда он не поверил словам ангела?',o:['Ослеп','Онемел до рождения сына','Заболел проказой','Ему запретили служить в храме'],a:1,
+ e:'«И вот, ты будешь молчать и не будешь иметь возможности говорить до того дня, как это сбудется».',s:'Лк 1:18–20, 64'},
+{lv:2,t:'mc',q:'Почему Иосиф с Марией отправились из Назарета в Вифлеем?',o:['На праздник Пасхи','Спасаясь от Ирода','На перепись по указу кесаря Августа','Чтобы навестить Елисавету'],a:2,
+ e:'Вышло повеление от кесаря Августа сделать перепись. Иосиф был «из дома и рода Давидова», поэтому пошёл записаться в Вифлеем.',s:'Лк 2:1–5'},
+{lv:2,t:'tf',q:'Волхвы нашли Младенца в хлеву у яслей, рядом с пастухами.',a:false,
+ e:'Пастухи нашли Младенца в яслях. А волхвы, «войдя в дом, увидели Младенца с Мариею».',s:'Мф 2:11; Лк 2:16'},
+{lv:2,t:'open',q:'Почему ангел велел Иосифу назвать Младенца именем Иисус?',a:'«Ибо Он спасёт людей Своих от грехов их»',
+ e:'Имя Иисус (Иешуа) значит «Господь спасает».',s:'Мф 1:21'},
+{lv:2,t:'mc',q:'Куда Иосиф увёл Марию и Младенца, спасаясь от Ирода?',o:['В Египет','В Вавилон','В Галилею','В Дамаск'],a:0,
+ e:'Ангел явился Иосифу во сне: «Встань, возьми Младенца и Матерь Его, и беги в Египет».',s:'Мф 2:13–15; Келлер, гл. 3'},
+{lv:2,t:'tf',q:'Евангелие от Марка начинается с рассказа о рождении Иисуса.',a:false,
+ e:'О рождении рассказывают Матфей и Лука. Марк начинает сразу со служения Иоанна Крестителя, а Иоанн — со слов «В начале было Слово».',s:'Мк 1:1–4; Ин 1:1'},
+// Для знатоков
+{lv:3,t:'open',q:'В каком Евангелии нет ни пастухов, ни волхвов, но о Рождестве сказано: «И Слово стало плотию и обитало с нами»?',a:'В Евангелии от Иоанна',
+ e:'Келлер: ни одна другая религия не говорит, что Бог стал плотью. Через Христа мы видим славу Божью.',s:'Ин 1:14; Келлер, гл. 8'},
+{lv:3,t:'mc',q:'Сколько женщин упомянуто в родословии Иисуса в Евангелии от Матфея?',o:['Ни одной','Две','Пять','Двенадцать'],a:2,
+ e:'Фамарь, Раав, Руфь, «бывшая за Уриею» и Мария. Келлер замечает: в древних родословиях женщин почти не упоминали, а здесь среди них ещё и язычницы.',s:'Мф 1:3–16; Келлер, гл. 2'},
+{lv:3,t:'mc',q:'Какого имени НЕТ среди имён Младенца в пророчестве Исаии «Ибо младенец родился нам»?',o:['Чудный Советник','Бог крепкий','Лев от колена Иудина','Князь мира'],a:2,
+ e:'«И нарекут имя Ему: Чудный, Советник, Бог крепкий, Отец вечности, Князь мира». «Лев от колена Иудина» — из Откровения.',s:'Ис 9:6; Откр 5:5; Келлер, гл. 1'},
+{lv:3,t:'open',q:'Как звали праведного старца, который взял Младенца на руки в храме и сказал: «Ныне отпускаешь раба Твоего, Владыко»?',a:'Симеон',
+ e:'Он же сказал Марии: «И Тебе Самой оружие пройдёт душу». Отсюда название главы у Келлера — «Оружие, пронзающее душу».',s:'Лк 2:25–35; Келлер, гл. 7'},
+{lv:3,t:'tf',q:'По Келлеру, Евангелие — это прежде всего добрый совет о том, как правильно жить.',a:false,
+ e:'Келлер: «Евангелие — это благая весть, а не просто добрый совет». Совет говорит, что нужно сделать тебе. Весть сообщает, что Кто-то другой уже всё совершил.',s:'Келлер, гл. 2'},
+{lv:3,t:'open',q:'Кто из будущих учеников Иисуса, узнав, откуда Он, удивился: «Из Назарета может ли быть что доброе?»',a:'Нафанаил',
+ e:'Келлер: Бог устроил так, что Мессия вырос в презираемом захолустье. Мир всегда смотрел свысока на людей «не из тех мест».',s:'Ин 1:46; Келлер, гл. 4'}
+];
+const LV=['','Разминка','Посложнее','Для знатоков'];
+const TP={mc:'Выбор ответа',tf:'Правда или ложь',open:'Без вариантов'};
+const KEY='xmas-quiz-v1';
+const app=document.getElementById('app');
+let S;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+
+function view(){
+  save();
+  if(S.i<0) return intro();
+  if(S.i>=Q.length) return finish();
+  const q=Q[S.i],r=S.r[S.i];
+  const shown=r!==undefined&&r!==null;
+  const dots=Q.map((_,k)=>`<i class="${k<S.i?'d':k===S.i?'c':''}"></i>`).join('');
+  let body='';
+  if(q.t==='mc') body=`<div class="opts">${q.o.map((o,k)=>{
+      let c='';if(shown){if(k===q.a)c='ok';else if(k===r.pick)c='no';else c='dim'}
+      return `<button class="opt ${c}" data-k="${k}" ${shown?'disabled':''}><b>${'АБВГ'[k]}</b><span>${esc(o)}</span></button>`}).join('')}</div>`;
+  if(q.t==='tf') body=`<div class="opts tf">${[true,false].map(v=>{
+      let c='';if(shown){if(v===q.a)c='ok';else if(v===r.pick)c='no';else c='dim'}
+      return `<button class="opt ${c}" data-v="${v}" ${shown?'disabled':''}>${v?'Правда':'Ложь'}</button>`}).join('')}</div>`;
+  const ansTitle=q.t==='mc'?q.o[q.a]:q.t==='tf'?(q.a?'Правда':'Ложь'):q.a;
+  const verdict=shown&&r.pick!==undefined&&q.t!=='open'?(r.ok?'Верно! ':'Не совсем. '):'';
+  const ans=shown?`<div class="ans" id="ans"><h3>${verdict}${esc(ansTitle)}</h3><p>${esc(q.e)}</p><p class="src">${esc(q.s)}</p></div>`:'';
+  const judge=shown&&q.t==='open'&&r.ok===undefined?`<button class="btn ghost" id="yes">Ответили верно</button><button class="btn ghost" id="nope">Не ответили</button>`:'';
+  app.innerHTML=`
+  <div class="bar"><span>Вопрос ${S.i+1} из ${Q.length}</span><span>Верных ответов: ${score()}</span><div class="dots">${dots}</div></div>
+  <section class="card">
+    <div class="tags"><span class="tag lv">${LV[q.lv]}</span><span class="tag">${TP[q.t]}</span></div>
+    <h2 class="q">${esc(q.q)}</h2>
+    ${body}${ans}
+    <div class="row">
+      <button class="btn ghost" id="prev" ${S.i===0?'disabled':''}>Назад</button>
+      <span class="sp"></span>${judge}
+      ${shown?`<button class="btn" id="next">${S.i===Q.length-1?'Итоги':'Следующий вопрос'}</button>`:`<button class="btn" id="show">Показать ответ</button>`}
+    </div>
+  </section>
+  <p class="hint">Клавиши: пробел — показать ответ или дальше, ← назад.</p>`;
+  bind();
+  const f=document.getElementById(shown?'next':'show');f&&f.focus({preventScroll:true});
+}
+function score(){return S.r.filter(x=>x&&x.ok).length}
+function reveal(pick){
+  const q=Q[S.i];const r={};
+  if(pick!==undefined){r.pick=pick;r.ok=pick===q.a}
+  S.r[S.i]=r;view();
+}
+function go(d){S.i=Math.max(-1,Math.min(Q.length,S.i+d));view();window.scrollTo({top:0,behavior:'smooth'})}
+function bind(){
+  app.querySelectorAll('.opt[data-k]').forEach(b=>b.onclick=()=>reveal(+b.dataset.k));
+  app.querySelectorAll('.opt[data-v]').forEach(b=>b.onclick=()=>reveal(b.dataset.v==='true'));
+  const on=(id,fn)=>{const e=document.getElementById(id);if(e)e.onclick=fn};
+  on('show',()=>reveal());on('next',()=>go(1));on('prev',()=>go(-1));
+  on('yes',()=>{S.r[S.i].ok=true;view()});on('nope',()=>{S.r[S.i].ok=false;view()});
+  on('start',()=>{S={i:0,r:[]};view()});on('again',()=>{S={i:0,r:[]};view()});
+  on('cont',()=>{S.i=S.last||0;view()});
+}
+function intro(){
+  const has=S.r.some(Boolean);
+  app.innerHTML=`<section class="card intro">
+  <h2 class="q">Как играть</h2>
+  <p>Ведущий читает вопрос и открывает ответ. Вопросы идут от простых к сложнее: семь для разминки, семь посложнее и шесть для знатоков.</p>
+  <ul><li>Выбор ответа — нажмите вариант, и верный подсветится.</li><li>Правда или ложь — нажмите «Правда» или «Ложь».</li><li>Без вариантов — пусть ответят вслух, потом «Показать ответ».</li></ul>
+  <p>К каждому ответу есть ссылка на Писание или главу книги Келлера.</p>
+  <div class="row">${has?`<button class="btn" id="cont">Продолжить</button><button class="btn ghost" id="start">Начать заново</button>`:`<button class="btn" id="start">Начать викторину</button>`}</div></section>`;
+  bind();
+}
+function finish(){
+  app.innerHTML=`<section class="card end">
+  <p>Верных ответов</p><div class="big">${score()} из ${Q.length}</div>
+  <blockquote>«Слава в вышних Богу, и на земле мир, в человеках благоволение!»<br><span class="src">Лк 2:14</span></blockquote>
+  <div class="row"><button class="btn ghost" id="prev">Назад</button><button class="btn" id="again">Сыграть ещё раз</button></div></section>`;
+  bind();
+}
+document.addEventListener('keydown',e=>{
+  if(e.target.closest&&e.target.closest('input,textarea'))return;
+  if(S.i<0||S.i>=Q.length)return;
+  const shown=!!S.r[S.i];
+  if(e.key===' '||e.key==='Enter'||e.key==='ArrowRight'){if(document.activeElement&&document.activeElement.tagName==='BUTTON'&&e.key!=='ArrowRight')return;e.preventDefault();shown?go(1):reveal()}
+  if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}
+});
+function start(d){
+  let saved=null;try{saved=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+  S=(d&&d.r)?d:(saved&&Array.isArray(saved.r)?saved:{i:-1,r:[]});
+  if(S.i>=0&&S.i<Q.length){S.last=S.i}
+  view();
+}
+start({});
+}
+</script>
+</body>
+</html>
