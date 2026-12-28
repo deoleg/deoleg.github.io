@@ -7476,5 +7476,87 @@
     },
     "overall_score": 0.4,
     "day_summary": "Есть сигналы по: Официальная риторика РФ по Молдове. Общий индекс: 0.4."
+  },
+  {
+    "date": "2026-12-28",
+    "factors": {
+      "transnistria_military": {
+        "score": 1,
+        "reasoning": "Найдено 2 новых релевантных статей, сработавшие термины: приднестровье. Взвешенный балл за сегодня: 2.2.",
+        "sources": [
+          {
+            "title": "МИД России ответил на слова Санду о Приднестровье. Захарова обвинила Кишинев в «блокадных мерах»",
+            "url": "https://newsmaker.md/ru/mid-rossii-otvetil-na-slova-sandu-o-pridnestrove-zaharova-obvinila-kishinev-v-blokadnyh-merah"
+          },
+          {
+            "title": "Чернэуцану: Шор находится в России, Нестеровский и Лозован, вероятно, в Приднестровье",
+            "url": "https://point.md/ru/novosti/politika/cherneutsanu-shor-nakhoditsia-v-rossii-nesterovskii-i-lozovan-veroiatno-v-pridnestrov-e/"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 1,
+        "days_since_last_signal": 0
+      },
+      "russian_rhetoric": {
+        "score": 1,
+        "reasoning": "Найдено 1 новых релевантных статей, сработавшие термины: мид россии. Взвешенный балл за сегодня: 1.2.",
+        "sources": [
+          {
+            "title": "МИД России ответил на слова Санду о Приднестровье. Захарова обвинила Кишинев в «блокадных мерах»",
+            "url": "https://newsmaker.md/ru/mid-rossii-otvetil-na-slova-sandu-o-pridnestrove-zaharova-obvinila-kishinev-v-blokadnyh-merah"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 1,
+        "days_since_last_signal": 0
+      },
+      "border_aviation": {
+        "score": 5,
+        "reasoning": "Найдено 10 новых релевантных статей, сработавшие термины: dronă, spațiul aerian, воздушное пространство молдовы, дрон. Взвешенный балл за сегодня: 38.6.",
+        "sources": [
+          {
+            "title": "Informează!",
+            "url": "https://www.army.md/ro/comunicate-de-presa/informeaza-49"
+          },
+          {
+            "title": "Informează!",
+            "url": "https://www.army.md/ro/comunicate-de-presa/informeaza-46"
+          },
+          {
+            "title": "Informează!",
+            "url": "https://www.army.md/ro/comunicate-de-presa/informeaza-48"
+          },
+          {
+            "title": "Informează!",
+            "url": "https://www.army.md/ro/comunicate-de-presa/informeaza-47"
+          },
+          {
+            "title": "В воздушное пространство Молдовы залетели два беспилотника. На севере страны временно ограничивали полеты",
+            "url": "https://newsmaker.md/ru/v-vozdushnoe-prostranstvo-moldovy-zaleteli-dva-bespilotnika-na-severe-strany-vremenno-ogranichivali-polety-2"
+          }
+        ],
+        "carried_forward": false,
+        "peak_score": 5,
+        "days_since_last_signal": 0
+      },
+      "economic": {
+        "score": 0,
+        "reasoning": "Нет новых данных 4 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 1,
+        "days_since_last_signal": 4
+      },
+      "travel_advisories": {
+        "score": 0,
+        "reasoning": "Нет новых данных 19 дн. подряд — значение затухло до 0.",
+        "sources": [],
+        "carried_forward": true,
+        "peak_score": 2,
+        "days_since_last_signal": 19
+      }
+    },
+    "overall_score": 1.4,
+    "day_summary": "Есть сигналы по: Военная активность в Приднестровье, Официальная риторика РФ по Молдове, Пограничная/авиационная обстановка. Общий индекс: 1.4."
   }
 ]
