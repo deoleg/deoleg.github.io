@@ -6174,6 +6174,62 @@
     "detected_at": "2026-12-28T07:00:52.570052+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "В полиции Молдовы создали отдельное подразделение по работе с дронами",
+    "url": "https://point.md/ru/novosti/obschestvo/v-politsii-moldovy-sozdali-otdel-noe-podrazdelenie-po-rabote-s-dronami/",
+    "excerpt": "В Генеральном инспекторате полиции Молдовы появилось отдельное подразделение, которое будет заниматься использованием беспилотников и их пи…",
+    "confidence": "medium",
+    "detected_at": "2026-12-29T07:00:52.684995+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Cinci incidente aeriene în Republica Moldova, în perioada 19–28 decembrie...",
+    "url": "https://www.army.md/index.php/ro/comunicate-de-presa/cinci-incidente-aeriene-republica-moldova-perioada-19-28-decembrie",
+    "excerpt": "După expirarea armistițiului temporar, convenit pentru24–25 decembrie,Federația Rusă a reluat atacurile asupra Ucrainei, vizând infrastructura civilă și energetică. Potrivit autorităților ucrainene, într-o singură săptămână, Rusia a lansat asupra Ucrainei peste 1.750 de drone de atac, aproximativ 1.",
+    "confidence": "high",
+    "detected_at": "2026-12-29T07:00:52.684995+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Informează!",
+    "url": "https://www.army.md/index.php/ro/comunicate-de-presa/informeaza-49",
+    "excerpt": "Centrul Operații Aeriene al Armatei Naționale informează că, la ora 19:28, a fost înregistrat un nou zbor neautorizat în spațiul aerian al Republicii Moldova. O dronă cu propulsie reactivă a traversat frontiera de stat din direcția localității Pavlivka, regiunea Odesa, Ucraina, spre localitatea Carm",
+    "confidence": "high",
+    "detected_at": "2026-12-29T07:00:52.684995+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Informează!",
+    "url": "https://www.army.md/index.php/ro/comunicate-de-presa/informeaza-48",
+    "excerpt": "Centrul Operații Aeriene al Armatei Naționale informează că, la ora 08:51, a fost înregistrat un nou zbor neautorizat în spațiul aerian al Republicii Moldova. Drona a traversat frontiera de stat din direcția localității Mironovka, regiunea Vinița, Ucraina, spre localitatea Rudi, raionul Soroca, cont",
+    "confidence": "high",
+    "detected_at": "2026-12-29T07:00:52.684995+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Informează!",
+    "url": "https://www.army.md/index.php/ro/comunicate-de-presa/informeaza-47",
+    "excerpt": "UPDATE:Centrul Operații Aeriene al Armatei Naționale informează că, la ora 07:54, obiectul aerian a părăsit spațiul aerian al Republicii Moldova, traversând frontiera de stat din direcția localității Larga, raionul Briceni, spre localitatea Chelmențî, regiunea Cernăuți, Ucraina. La ora 07:59, spațiu",
+    "confidence": "high",
+    "detected_at": "2026-12-29T07:00:52.684995+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Informează!",
+    "url": "https://www.army.md/index.php/ro/comunicate-de-presa/informeaza-46",
+    "excerpt": "În contextul atacurilor masive ale Federației Ruse asupra Ucrainei, Centrul Operații Aeriene al Armatei Naționale informează că, în noaptea de 26 spre 27 decembrie, la ora 02:02, a fost înregistrat un zbor neautorizat în spațiul aerian al Republicii Moldova. O dronă cu propulsie reactivă a pătruns î",
+    "confidence": "high",
+    "detected_at": "2026-12-29T07:00:52.684995+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "В аэропорту Кишинева выявили незаконный ввоз деталей для беспилотников",
+    "url": "https://point.md/ru/novosti/proisshestviya/v-aeroportu-kishineva-vyiavili-nezakonnyi-vvoz-detalei-dlia-bespilotnikov/",
+    "excerpt": "В багаже 26-летнего гражданина Украины, прилетевшего из Варшавы, таможенники обнаружили детали для дронов и электронику, спрятанные среди л…",
+    "confidence": "medium",
+    "detected_at": "2026-12-29T07:00:52.684995+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
