@@ -6238,6 +6238,54 @@
     "detected_at": "2026-12-30T07:00:49.828751+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "США изучают российские БПЛА для защиты своих ядерных объектов, пишет WSJ06:57",
+    "url": "https://ria.ru/20261231/ssha-2142649702.html",
+    "excerpt": "",
+    "confidence": "low",
+    "detected_at": "2026-12-31T07:00:50.232941+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "ПВО ночью сбила БПЛА в Ростовской области06:52",
+    "url": "https://ria.ru/20261231/bpla-2142649559.html?rcmd_alg=slotter",
+    "excerpt": "",
+    "confidence": "low",
+    "detected_at": "2026-12-31T07:00:50.232941+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Беспилотник с турбореактивным двигателем незаконно пересёк воздушное пространство Республики Молдова",
+    "url": "https://ipn.md/ru/bespilotnik-s-turboreaktivnym-dvigatelem-nezakonno-peresyok-vozdushnoe-prostranstvo-respubliki-moldova/",
+    "excerpt": "Беспилотник с турбореактивным двигателем незаконно пересёк воздушное пространство Республики Молдова12:50",
+    "confidence": "medium",
+    "detected_at": "2026-12-31T07:00:50.232941+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Un obiect aerian a traversat neautorizat spațiul aerian al Republi...",
+    "url": "https://www.army.md/index.php/ro/comunicate-de-presa/un-obiect-aerian-traversat-neautorizat-spatiul-aerian-al-republicii-moldova",
+    "excerpt": "În contextul atacurilor masive ale Federației Ruse asupra Ucrainei, Centrul Operații Aeriene al Armatei Naționale a confirmat astăzi, la ora 12:11, traversarea neautorizată a spațiului aerian al Republicii Moldova de către o dronă cu propulsie reactivă. Potrivit informațiilor disponibile, obiectul a",
+    "confidence": "high",
+    "detected_at": "2026-12-31T07:00:50.232941+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Cinci incidente aeriene în Republica Moldova, în perioada 19–28 decembrie",
+    "url": "https://www.army.md/ro/comunicate-de-presa/cinci-incidente-aeriene-republica-moldova-perioada-19-28-decembrie",
+    "excerpt": "După expirarea armistițiului temporar, convenit pentru24–25 decembrie,Federația Rusă a reluat atacurile asupra Ucrainei, vizând infrastructura civilă și energetică. Potrivit autorităților ucrainene, într-o singură săptămână, Rusia a lansat asupra Ucrainei peste 1.750 de drone de atac, aproximativ 1.",
+    "confidence": "high",
+    "detected_at": "2026-12-31T07:00:50.232941+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Реактивный дрон пересёк воздушное пространство Молдовы",
+    "url": "https://point.md/ru/novosti/proisshestviya/reaktivnyi-dron-peresiok-vozdushnoe-prostranstvo-moldovy/",
+    "excerpt": "На фоне массированных российских атак на Украину беспилотник с реактивным двигателем несанкционированно пересёк воздушное пространство Респ…",
+    "confidence": "medium",
+    "detected_at": "2026-12-31T07:00:50.232941+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
