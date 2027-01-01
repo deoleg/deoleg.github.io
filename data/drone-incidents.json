@@ -6286,6 +6286,22 @@
     "detected_at": "2026-12-31T07:00:50.232941+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "Европейские города заменяют новогодние фейерверки шоу с использованием дронов и лазеров",
+    "url": "https://ipn.md/ru/evropejskie-goroda-zamenyayut-novogodnie-fejerverki-shou-s-ispolzovaniem-dronov-i-lazerov/",
+    "excerpt": "Европейские города заменяют новогодние фейерверки шоу с использованием дронов и лазеров15:00",
+    "confidence": "low",
+    "detected_at": "2027-01-01T07:00:49.230565+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Un obiect aerian a traversat neautorizat spațiul aerian al Republicii Moldov...",
+    "url": "https://www.army.md/ro/comunicate-de-presa/un-obiect-aerian-traversat-neautorizat-spatiul-aerian-al-republicii-moldova",
+    "excerpt": "În contextul atacurilor masive ale Federației Ruse asupra Ucrainei, Centrul Operații Aeriene al Armatei Naționale a confirmat astăzi, la ora 12:11, traversarea neautorizată a spațiului aerian al Republicii Moldova de către o dronă cu propulsie reactivă. Potrivit informațiilor disponibile, obiectul a",
+    "confidence": "high",
+    "detected_at": "2027-01-01T07:00:49.230565+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
