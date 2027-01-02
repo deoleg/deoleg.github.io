@@ -6302,6 +6302,30 @@
     "detected_at": "2027-01-01T07:00:49.230565+00:00"
   },
   {
+    "date_mentioned": null,
+    "title": "В Курской области рассказали о последствиях атаки дронов ВСУ09:37",
+    "url": "https://ria.ru/20270102/kurskaya-2142916453.html?rcmd_alg=slotter",
+    "excerpt": "",
+    "confidence": "low",
+    "detected_at": "2027-01-02T07:00:50.078299+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Украинец на дельтаплане нарушил воздушную границу Молдовы и приземлился в Румынии",
+    "url": "https://point.md/ru/novosti/proisshestviya/ukrainets-na-del-taplane-narushil-vozdushnuiu-granitsu-moldovy-i-prizemlilsia-v-rumynii/",
+    "excerpt": "Летательный аппарат типа мотодельтаплана незаконно пересёк государственную границу Республики Молдова, войдя в воздушное пространство стран…",
+    "confidence": "medium",
+    "detected_at": "2027-01-02T07:00:50.078299+00:00"
+  },
+  {
+    "date_mentioned": null,
+    "title": "Украинец на дельтаплане нарушил воздушную границу Молдовы и приземлился в Румынии",
+    "url": "https://point.md/ru/novosti/proisshestviya/ukrainets-na-del-taplane-narushil-vozdushnuiu-granitsu-moldovy-i-prizemlilsia-v-rumynii/",
+    "excerpt": "Летательный аппарат типа мотодельтаплана незаконно пересёк государственную границу Республики Молдова, войдя в воздушное пространство стран…",
+    "confidence": "medium",
+    "detected_at": "2027-01-02T07:00:50.078299+00:00"
+  },
+  {
     "date_mentioned": "21 сентября",
     "title": "Неизвестный летательный аппарат пересек воздушное пространство Молдовы",
     "url": "https://point.md/ru/novosti/proisshestviya/neizvestnyi-letatel-nyi-apparat-peresek-vozdushnoe-prostranstvo-moldovy/",
